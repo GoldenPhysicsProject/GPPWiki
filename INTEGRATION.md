@@ -141,3 +141,34 @@ and the generator regenerates the monolith from the extraction and the
 prose files. No CNAME file is set, no Pages source is changed, and no
 DNS record is touched: the lean.goldenphysics.org switch is prepared
 only, and it waits for Daniel's word.
+
+
+## Round 2 prose completion (2026-12-18)
+
+Seven parallel lanes completed conceptual prose for 447 records at the same
+pinned GPPVerify commit: 360 previously generated declaration entries, all 37
+remaining draft declaration entries audited and completed, and 50
+RiemannHypothesis module entries, selected largest value first by recorded
+dependents and module size. Every record was self-audited by its lane against
+the exact statement or module contents and then validated by the coordinator
+for slug existence, schema, provenance label, citation shape, complete
+sentences, and the rule that s = \u0394 is never phrased as conditional; the audit
+marker on each record names that check exactly. Eight author-only attributions
+(Fujisaki, Suzuki, Tate, and P\u00f3lya named without year or title in the record)
+were not counted as citations, and the attribution information was preserved
+in the provenance notes instead. Three entries previously labelled
+gpp-native-novel were downgraded to unclassified-audit-pending because the
+record does not establish novelty, and no new novelty claim was made.
+
+After round 2 the declaration entry states are 17,817 generated, 0 draft, 571
+prose-complete, and 0 audited, and 50 of 1,714 module entries are
+prose-complete. Provenance labels are 32 gpp-native-novel, 80
+gpp-formalization-known, 1 external-imported, 45 classical-transcribed, 4,413
+definition-construction, 30 falsifier-nogo, 6 conjecture-open, 52 stub, 1
+numerical-evidence, and 13,728 unclassified-audit-pending. Citation coverage
+is 204 of 18,388 declarations with 239 citations in total. Three new
+interactive simulations were added under simulations/: the general-dimension
+shadow, the prime sewing weight, and the finite Euler product, each computing
+the actual mathematics, labelled with its exact scope, and never presented as
+a proof. The lean.goldenphysics.org domain was not switched, and no Android
+build was compiled in this round.
