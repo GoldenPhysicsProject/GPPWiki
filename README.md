@@ -29,7 +29,7 @@ An encyclopedia of [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify
 
 ## Design
 
-Professional encyclopedia presentation with a futuristic interface: precise typography, a navigable dependency web, fast full-text and statement search, article pages with statement, explanation, dependencies, and source side by side, and reading paths through the library. No slogans; the content carries it.
+Professional encyclopedia presentation with a futuristic interface: precise typography, a navigable dependency web, fast full-text and statement search, article pages with statement, explanation, dependencies, and source side by side, and reading paths through the library. No slogans; the content carries it. The standard throughout is timeless, clear, descriptive, explanatory professional perfection, with no corners cut on accuracy, citations, labels, or design; entries that do not yet meet it are labelled as drafts.
 
 ## Status
 
