@@ -169,24 +169,26 @@ The release build command `./gradlew bundleRelease` produces an unsigned AAB unt
 
 ## Honest state
 
-This scaffold was written on a machine with **no Java, Gradle, Kotlin
-or Android SDK installed**, so **nothing here has been compiled or run
-yet**. The code is written conservatively against stable Compose
-Material 3 APIs, the sample JSON is machine-validated, and the sync
-script is tested (copy, dry-run, missing-data and invalid-JSON paths),
-but the first real compile may still surface small errors. One fix-up pass at the first build should be budgeted.
-
-Installing the toolchain on that machine was deliberately not done:
-JDK + SDK + Gradle is several gigabytes, and system-layer installs do
-not survive VM replacement in this workspace. The practical build
-routes are Android Studio on a workstation, or a CI job (GitHub Actions
-`setup-java` + `setup-android`) once this project is in a repository.
+The first compile succeeded in GitHub Actions on 2026-12-18
+(run 50317549604): `assembleDebug`, `lintDebug`, and
+`testDebugUnitTest` all passed with no Kotlin compile errors, and the
+workflow in `.github/workflows/android.yml` rebuilds on every change
+under `android/`. The CI build bundles the real encyclopedia data by
+running `tools/build-android-data.py`, which assembles the entries
+from the topic-split files under `data/` when the entries monolith is
+absent, and uploads the debug APK as the `gppwiki-android-debug`
+artifact. The app has not yet been run on an emulator or a device, so
+startup time and memory while parsing the full entry set, the dark
+and light themes, long statements, and search behaviour at real data
+scale remain to be checked on hardware. The local build machine's
+Gradle daemon socket is broken in that environment, so CI is the
+build route of record; Android Studio on a workstation also works.
 
 ## Remaining before release
 
-1. **First compile.** The first compile needs a fix-up pass. The app must be run on an emulator or a device, and the dark and light themes, long statements, and search behaviour at real data scale must be checked. The real data contain thousands of entries. Parsing runs off the main thread, but search is a linear scan, which is acceptable at that scale and must be revisited if it ever ceases to be acceptable.
-2. **Real data.** The generators and `tools/sync-data.sh` must be run, the reading-path slugs must be re-curated, and the counts must be confirmed against the web encyclopedia.
-3. **Signing.** A release keystore must be created, and a `signingConfigs` block must be added that reads credentials from `keystore.properties`, which is gitignored, or from CI secrets. Minification must be enabled, and the shrunk build must be tested.
+1. **Device check.** Run the debug APK on an emulator or a device and check startup time and memory, the dark and light themes, long statements, and search behaviour at real data scale. Parsing runs off the main thread, but search is a linear scan, which is acceptable at that scale and must be revisited if it ever ceases to be acceptable.
+2. **Real data.** CI bundles the real generated data on every build. The reading-path slugs must be re-curated against real slugs, and the counts must be confirmed against the web encyclopedia at each release.
+3. **Signing (Daniel's step).** Create the release keystore once and keep it backed up outside the repository: `keytool -genkeypair -v -keystore gppwiki-release.jks -alias gppwiki -keyalg RSA -keysize 2048 -validity 10000`. Store the keystore and its passwords in the vault, never in git. Then add a `signingConfigs` release block in `app/build.gradle.kts` reading `keystore.properties` (gitignored) locally or the `GPPWIKI_KEYSTORE_BASE64`, `GPPWIKI_KEYSTORE_PASSWORD`, `GPPWIKI_KEY_ALIAS`, and `GPPWIKI_KEY_PASSWORD` secrets in CI, enable minification for release, test the shrunk build, and produce the signed bundle with `./gradlew bundleRelease`. Enrol in Play App Signing at first upload so Google holds the app signing key and the upload key can be reset if it is ever lost.
 4. **Icons.** The launcher icon is a placeholder gold ring drawn as a vector in `res/drawable/ic_launcher_foreground.xml`. It must be replaced with the final artwork, and a monochrome layer must be added for themed icons.
 5. **Play listing.** The store listing text and screenshots, the content rating, the data-safety form, and the privacy policy URL must be prepared, and the closed testing track must be used first. The data-safety form is short because the app collects nothing and has no network permission.
 6. **Versioning.** The `versionCode` and `versionName` in `app/build.gradle.kts` must be increased for each release, and data refreshes must be tied to releases.
@@ -228,8 +230,9 @@ bundled assets total about 39 MB of JSON, and the entries file
 compresses to about 2.8 MB, which Android asset compression carries in
 the APK. The bundle holds 18,388 entries, 1,714 modules, and 46,652
 declaration dependency edges. Parsing loads every entry at startup, so
-the first compile must check startup time and memory on a real device,
-and nothing here has been compiled yet.
+the device check must measure startup time and memory on real
+hardware. The first compile itself succeeded in CI on 2026-12-18, as
+the honest-state section above records.
 
 ## Repository data exclusions and the sync step
 
