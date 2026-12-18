@@ -1,0 +1,1348 @@
+[
+ {
+  "name": "GppConformalShadowPrincipalSeries.conformalShadow_involutive",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "The shadow label map Δ ↦ d−Δ applied twice returns Δ.",
+  "why_it_matters": "The theorem establishes the shadow as an involution pairing spectral points.",
+  "hypotheses": "d real, Δ complex",
+  "search_terms": "shadow involution",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem conformalShadow_involutive (d : ℝ) (Delta : ℂ) : conformalShadow d (conformalShadow d Delta) = Delta"
+ },
+ {
+  "name": "GppConformalShadowPrincipalSeries.conformalShadow_eq_conj_iff",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "Shadow equals complex conjugation exactly when Re Δ = d/2.",
+  "why_it_matters": "The theorem characterizes the principal-series axis as the conjugation locus.",
+  "hypotheses": "d real",
+  "search_terms": "principal series conjugation axis",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   },
+   {
+    "authors": "A. W. Knapp and E. M. Stein",
+    "year": 1971,
+    "title": "Intertwining operators for semisimple groups",
+    "ref": "Ann. of Math. (2) 93 (1971), 489-578"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem conformalShadow_eq_conj_iff (d : ℝ) (Delta : ℂ) : conformalShadow d Delta = (starRingEnd ℂ) Delta ↔ Delta.re = d / 2"
+ },
+ {
+  "name": "GppConformalShadowPrincipalSeries.one_dimensional_shadow_eq_arithmetic",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "At d=1 the shadow is s ↦ 1−s.",
+  "why_it_matters": "The identity identifies the d = 1 celestial shadow with the arithmetic functional-equation reflection.",
+  "hypotheses": "s complex",
+  "search_terms": "d=1 shadow arithmetic reflection",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem one_dimensional_shadow_eq_arithmetic (s : ℂ) : conformalShadow 1 s = 1 - s"
+ },
+ {
+  "name": "GppConformalShadowPrincipalSeries.one_dimensional_shadow_eq_conj_iff",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "At d=1, shadow equals conjugation exactly on Re s = 1/2.",
+  "why_it_matters": "The critical line is the principal-series axis in the d = 1 convention.",
+  "hypotheses": "s complex",
+  "search_terms": "critical line principal series",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem one_dimensional_shadow_eq_conj_iff (s : ℂ) : conformalShadow 1 s = (starRingEnd ℂ) s ↔ s.re = 1 / 2"
+ },
+ {
+  "name": "GppConformalShadowPrincipalSeries.doubled_arithmetic_shadow_eq_two_dimensional",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "Doubling intertwines s↦1−s with the d=2 shadow Δ↦2−Δ.",
+  "why_it_matters": "The identity reconciles the d = 1 and d = 2 conventions so that neither is mistaken for a distinct claim.",
+  "hypotheses": "dictionary Δ=2s (celestialDelta)",
+  "search_terms": "Delta=2s doubling celestial shadow",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski, S.-H. Shao and A. Strominger",
+    "year": 2017,
+    "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+    "ref": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem doubled_arithmetic_shadow_eq_two_dimensional (s : ℂ) : celestialDelta (1 - s) = conformalShadow 2 (celestialDelta s)"
+ },
+ {
+  "name": "GppConformalShadowPrincipalSeries.antiLinearShadow_fixed_iff",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalShadowPrincipalSeries.lean",
+  "explanation": "The anti-linear reflection Δ ↦ d−conj(Δ) fixes exactly Re Δ = d/2 pointwise.",
+  "why_it_matters": "The theorem distinguishes the axis-fixing unitary-interface reflection from the holomorphic shadow pairing.",
+  "hypotheses": "d real",
+  "search_terms": "anti-linear shadow fixed locus",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem antiLinearShadow_fixed_iff (d : ℝ) (Delta : ℂ) : antiLinearShadow d Delta = Delta ↔ Delta.re = d / 2"
+ },
+ {
+  "name": "GppPSSShadowTransform.shadow_translate",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/PSSShadowTransform.lean",
+  "explanation": "The shadow integral operator commutes with translations.",
+  "why_it_matters": "The theorem proves translation covariance of the shadow integral operator as an equality of Lean integrals for every function f.",
+  "hypotheses": "any function f, any translation a",
+  "search_terms": "shadow transform translation covariance",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem shadow_translate (d : ℕ) (Δ : ℂ) (f : (Fin d → ℝ) → ℂ) (a w : Fin d → ℝ) : shadow d Δ (fun z => f (z + a)) w = shadow d Δ f (w + a)"
+ },
+ {
+  "name": "GppPSSShadowTransform.shadow_dilate",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/PSSShadowTransform.lean",
+  "explanation": "For λ > 0, shadow intertwines dilation of weight Δ with dilation of weight d − Δ.",
+  "why_it_matters": "The intertwining identity states that the shadow output transforms as a primary of dimension d − Δ.",
+  "hypotheses": "λ>0, any f",
+  "search_terms": "shadow dilation covariance weight",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem shadow_dilate (d : ℕ) (Δ : ℂ) {lam : ℝ} (hlam : 0 < lam) (f : (Fin d → ℝ) → ℂ) (w : Fin d → ℝ) : shadow d Δ (dilate Δ lam f) w = dilate (shadowDim d Δ) lam (shadow d Δ f) w"
+ },
+ {
+  "name": "GppPSSShadowTransform.shadow_masslessPrimary_of_kernelIdentity",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/PSSShadowTransform.lean",
+  "explanation": "Under the named kernel identity, the massless-primary shadow formula S_{d−Δ}φ_{d−Δ} = (−X²)^(Δ−d/2)φ_Δ holds.",
+  "why_it_matters": "The theorem shows exactly what the open kernel identity would give, with the obligation named rather than assumed silently.",
+  "hypotheses": "ShadowKernelIdentity d (named, unproved); Re Δ<d/2; 0<Re Δ; X forward timelike",
+  "search_terms": "kernel identity massless primary conditional",
+  "provenance_label": "GPP formalization of known result (conditional on named open proposition)",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem shadow_masslessPrimary_of_kernelIdentity {d : ℕ} (hK : ShadowKernelIdentity d) (hd : 1 ≤ d) {Δ : ℂ} (hΔ : Δ.re < (d : ℝ) / 2) (hΔ0 : 0 < Δ.re) {X : Spacetime d} (hX : ForwardTimelike X) (w : Fin d → ℝ) : shadow d ((d : ℂ) - Δ) (masslessPrimary ((d : ℂ) - Δ) X) w = ((-mink X X : ℝ) : ℂ) ^ (Δ - (d : ℂ) / 2) * masslessPrimary Δ X w"
+ },
+ {
+  "name": "GppMellin.power_law_classification",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/MellinKinematics.lean",
+  "explanation": "Continuous multiplicative self-maps of positive reals are exactly power laws ω^α for unique real α.",
+  "why_it_matters": "Power laws are the characters of scale; α positivity is correctly not part of the classification.",
+  "hypotheses": "φ positive and multiplicative on (0,∞), continuous there",
+  "search_terms": "Mellin power law classification scale",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem power_law_classification (φ : ℝ → ℝ) (hpos : ∀ x, 0 < x → 0 < φ x) (hmul : ∀ x y, 0 < x → 0 < y → φ (x * y) = φ x * φ y) (hcont : ContinuousOn φ (Ioi 0)) : ∃! α : ℝ, ∀ x, 0 < x → φ x = x ^ α"
+ },
+ {
+  "name": "GppMellin.scale_shadow_norm_sq",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/MellinKinematics.lean",
+  "explanation": "Half-density scale shadow preserves squared L² mass on (0,∞).",
+  "why_it_matters": "Scale inversion is unitary at half-density weight, the d=1 shadow mechanism.",
+  "hypotheses": "f real function (integral in Lean convention)",
+  "search_terms": "scale shadow L2 unitarity",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem scale_shadow_norm_sq (f : ℝ → ℝ) : ∫ x in Ioi (0:ℝ), scaleShadow f x ^ 2 = ∫ x in Ioi (0:ℝ), f x ^ 2"
+ },
+ {
+  "name": "GppConformalPrimaryWavefunction.mellin_planeWave_eq",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalPrimaryWavefunction.lean",
+  "explanation": "Regularised Mellin transform of the plane wave equals Γ(Δ)(ε−σ i q·X)^(−Δ).",
+  "why_it_matters": "The theorem gives the closed form of the conformal primary wavefunction from its Mellin definition.",
+  "hypotheses": "ε>0, Re Δ>0",
+  "search_terms": "Mellin plane wave conformal primary gamma",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   },
+   {
+    "authors": "S. Pasterski, S.-H. Shao and A. Strominger",
+    "year": 2017,
+    "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+    "ref": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem mellin_planeWave_eq {d : ℕ} (σ : ℝ) {ε : ℝ} (hε : 0 < ε) {Δ : ℂ} (hΔ : 0 < Δ.re) (q X : Spacetime d) : ∫ ω in Ioi (0 : ℝ), (ω : ℂ) ^ (Δ - 1) * planeWave σ ε q X ω = conformalPrimary σ ε Δ q X"
+ },
+ {
+  "name": "GppConformalPrimaryWavefunction.box_conformalPrimary",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ConformalPrimaryWavefunction.lean",
+  "explanation": "The conformal primary wavefunction satisfies the wave equation for null q.",
+  "why_it_matters": "Massless primary wavefunctions are on-shell solutions, as the celestial basis requires.",
+  "hypotheses": "ε>0, q null",
+  "search_terms": "wave equation null primary",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem box_conformalPrimary {d : ℕ} (σ : ℝ) {ε : ℝ} (hε : 0 < ε) (Δ : ℂ) {q : Spacetime d} (hq : mink q q = 0) (X : Spacetime d) : box (conformalPrimary σ ε Δ q) X = 0"
+ },
+ {
+  "name": "GppHalfDensityDilation.norm_eigen_eq_one_iff_shadow",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/HalfDensityDilation.lean",
+  "explanation": "Dilation eigenvalue has unit modulus iff shadow equals conjugation.",
+  "why_it_matters": "The theorem ties dilation unitarity to the principal axis in every dimension.",
+  "hypotheses": "E a real inner-product space (dim E = finrank ℝ E); a>0, a≠1",
+  "search_terms": "half-density dilation unitarity shadow",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski and S.-H. Shao",
+    "year": 2017,
+    "title": "Conformal basis for flat space amplitudes",
+    "ref": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem norm_eigen_eq_one_iff_shadow {a : ℝ} (ha : 0 < a) (ha1 : a ≠ 1) (Δ : ℂ) : ‖eigen E a Δ‖ = 1 ↔ GppConformalShadowPrincipalSeries.conformalShadow (dim E) Δ = (starRingEnd ℂ) Δ"
+ },
+ {
+  "name": "GppArithmeticTemperedPrincipalSeries.centeredTempered_iff_principal",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/ArithmeticTemperedPrincipalSeries.lean",
+  "explanation": "Centered Mellin character is tempered exactly when Re ρ = 1/2.",
+  "why_it_matters": "Temperedness selects the principal axis; no zero location follows without a bridge.",
+  "hypotheses": "ρ complex; CenteredTempered as defined via tempered distribution criterion",
+  "search_terms": "tempered principal series selector",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem centeredTempered_iff_principal (ρ : ℂ) : CenteredTempered ρ ↔ ρ.re = (1 : ℝ) / 2"
+ },
+ {
+  "name": "GppPrincipalSeriesDilationBridge.celestial_principal_iff_dilation_unitary",
+  "topic": "CelestialHolography",
+  "module": "GppVerify/CelestialHolography/PrincipalSeriesDilationBridge.lean",
+  "explanation": "Re Δ = 1 holds exactly when the half-density dilation character has unit modulus.",
+  "why_it_matters": "The theorem is the celestial-axis form of dilation unitarity.",
+  "hypotheses": "a>0, a≠1; Δ=2s dictionary",
+  "search_terms": "celestial principal dilation unitary",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "S. Pasterski, S.-H. Shao and A. Strominger",
+    "year": 2017,
+    "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+    "ref": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049"
+   },
+   {
+    "authors": "A. W. Knapp and E. M. Stein",
+    "year": 1971,
+    "title": "Intertwining operators for semisimple groups",
+    "ref": "Ann. of Math. (2) 93 (1971), 489-578"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem celestial_principal_iff_dilation_unitary {s : ℂ} {a : ℝ} (ha : 0 < a) (ha1 : a ≠ 1) : (celestialWeight s).re = 1 ↔ ‖dilationCharacter s a‖ = 1"
+ },
+ {
+  "name": "GppPrimePatiSalamSpectrum.chiral_family_dimension",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PrimePatiSalamSpectrum.lean",
+  "explanation": "The count for one chiral family is 4·2 + 4·2 = 16 Weyl slots.",
+  "why_it_matters": "The count is the finite spectrum-carrier count for one generation including ν_R.",
+  "hypotheses": "carrier dimensions 4,2,2 assumed",
+  "search_terms": "16 Weyl family Pati-Salam spectrum",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem chiral_family_dimension : (4 : ℕ) * 2 + 4 * 2 = 16"
+ },
+ {
+  "name": "GppPrimePatiSalamSpectrum.left_quark_charges",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PrimePatiSalamSpectrum.lean",
+  "explanation": "Left quark doublet charges are 2/3 and −1/3.",
+  "why_it_matters": "The charge assignments are reproduced from isospin and B−L inputs and are not derived from dynamics.",
+  "hypotheses": "electricCharge definition Q=l/2+r/2+X/6",
+  "search_terms": "quark charges hypercharge B-L",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem left_quark_charges : electricCharge 1 1 0 = (2 : ℚ) / 3 ∧ electricCharge 1 (-1) 0 = -(1 : ℚ) / 3"
+ },
+ {
+  "name": "GppPrimePatiSalamSpectrum.cubic_hypercharge_anomaly_zero",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PrimePatiSalamSpectrum.lean",
+  "explanation": "Cubic U(1)_Y anomaly coefficient sum vanishes.",
+  "why_it_matters": "The vanishing is one of the exact anomaly-cancellation checks of the standard assignments.",
+  "hypotheses": "one generation incl. ν_R, left-handed Weyl convention",
+  "search_terms": "cubic anomaly cancellation hypercharge",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem cubic_hypercharge_anomaly_zero : 6 * ((1 : ℚ) / 6) ^ 3 + 3 * (-(2 : ℚ) / 3) ^ 3 + 3 * ((1 : ℚ) / 3) ^ 3 + 2 * (-(1 : ℚ) / 2) ^ 3 + 1 ^ 3 + 0 ^ 3 = 0"
+ },
+ {
+  "name": "GppPrimePatiSalamSpectrum.su3_sq_hypercharge_anomaly_zero",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PrimePatiSalamSpectrum.lean",
+  "explanation": "Mixed SU(3)²U(1)_Y coefficient 2(1/6)−2/3+1/3 vanishes.",
+  "why_it_matters": "The vanishing is the colour-hypercharge anomaly check at finite-arithmetic scope.",
+  "hypotheses": "left-handed Weyl convention",
+  "search_terms": "SU3 anomaly cancellation",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem su3_sq_hypercharge_anomaly_zero : 2 * ((1 : ℚ) / 6) + (-(2 : ℚ) / 3) + (1 : ℚ) / 3 = 0"
+ },
+ {
+  "name": "GppPatiSalamHypercharge.right_quark_doublet_weights",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PatiSalamHypercharge.lean",
+  "explanation": "Observed right-quark hypercharges reconstruct SU(2)_R weights ±1.",
+  "why_it_matters": "Right-handed quarks form a doublet in the Pati–Salam reading of the charges.",
+  "hypotheses": "Y=T3R+X/6, X=1 for quarks",
+  "search_terms": "SU2R doublet hypercharge reconstruction",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem right_quark_doublet_weights : twiceT3R ((2 : ℚ) / 3) 1 = 1 ∧ twiceT3R (-(1 : ℚ) / 3) 1 = -1"
+ },
+ {
+  "name": "GppPatiSalamHypercharge.deltaR_neutral_component",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/PatiSalamHypercharge.lean",
+  "explanation": "Triplet component with X=6, T3R=−1 is hypercharge-neutral.",
+  "why_it_matters": "The neutral component is available for the usual breaking pattern as arithmetic only.",
+  "hypotheses": "X=6, twiceT3R=−2",
+  "search_terms": "hypercharge neutral triplet breaking",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem deltaR_neutral_component : hypercharge 6 (-2) = 0"
+ },
+ {
+  "name": "GppSM.exactly_three_doublings",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/ThreeGenerations.lean",
+  "explanation": "There are exactly three proper Cayley–Dickson doublings in the stage set.",
+  "why_it_matters": "The count is the finite counting layer under the three-generations discussion.",
+  "hypotheses": "stage set {0,1,2,3} as defined",
+  "search_terms": "three doublings Cayley-Dickson generations",
+  "provenance_label": "definition/construction",
+  "citations": [
+   {
+    "authors": "A. Hurwitz",
+    "year": 1898,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in module headers as Hurwitz 1898"
+   },
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+    "ref": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem exactly_three_doublings : cdProperDoublings.card = 3"
+ },
+ {
+  "name": "GppSM.HurwitzDimensionHypothesis",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/ThreeGenerations.lean",
+  "explanation": "HurwitzDimensionHypothesis is the named proposition that normed division algebra dimensions lie in {1, 2, 4, 8}.",
+  "why_it_matters": "The proposition records the classification as a hypothesis with its formalization caveat, not as a proved theorem.",
+  "hypotheses": "none (this is the hypothesis itself); Mathlib NormedDivisionRing is associative, 8 case vacuous as stated",
+  "search_terms": "Hurwitz hypothesis division algebras",
+  "provenance_label": "conjecture/named open proposition",
+  "citations": [
+   {
+    "authors": "A. Hurwitz",
+    "year": 1898,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in module headers as Hurwitz 1898"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "abbrev HurwitzDimensionHypothesis : Prop := ∀ (A : Type) [NormedDivisionRing A] [NormedAlgebra ℝ A] [FiniteDimensional ℝ A], Module.finrank ℝ A ∈ ({1, 2, 4, 8} : Finset ℕ)"
+ },
+ {
+  "name": "GppSM.three_generations_of_link6_and_anomaly",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/ThreeGenerations.lean",
+  "explanation": "The theorem derives nGen = 3 conditionally from Link 6 together with the anomaly-counting input.",
+  "why_it_matters": "The theorem gives the exact logical shape of the generation argument with every physics input explicit, and Link 6 remains open.",
+  "hypotheses": "κ>0; Link-6 identification c2=κc4; c2=0; anomaly input c4=0→nGen=3",
+  "search_terms": "Link 6 three generations conditional anomaly",
+  "provenance_label": "conjecture/named open proposition",
+  "citations": [
+   {
+    "authors": "L. Boyle and N. Turok",
+    "year": 2021,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021"
+   },
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+    "ref": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem three_generations_of_link6_and_anomaly {nGen : ℕ} {c2 c4 kappa : ℝ} (hkappa : 0 < kappa) (hlink : c2 = kappa * c4) (hc2 : c2 = 0) (hanomaly : c4 = 0 → nGen = 3) : nGen = 3"
+ },
+ {
+  "name": "GppSMAnomalyGlobalConjugacyLock.anomalyFree_iff_all_orientations_locked",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/SMAnomalyGlobalConjugacyLock.lean",
+  "explanation": "Anomaly-free iff all five orientation bits are equal.",
+  "why_it_matters": "No partial conjugacy flip survives anomaly cancellation within the fixed content, and the novelty label remains pending a literature audit.",
+  "hypotheses": "fixed five multiplet types and charge magnitudes; Boolean conjugacy choices",
+  "search_terms": "anomaly conjugacy lock orientation",
+  "provenance_label": "GPP-native novel result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem anomalyFree_iff_all_orientations_locked (q u d l e : Bool) : AnomalyFree q u d l e ↔ (q = u ∧ u = d ∧ d = l ∧ l = e)"
+ },
+ {
+  "name": "GppSMAnomalyGlobalConjugacyLock.no_single_Q_conjugacy_flip",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/SMAnomalyGlobalConjugacyLock.lean",
+  "explanation": "Flipping only Q to its conjugate breaks anomaly cancellation.",
+  "why_it_matters": "The theorem is a concrete corollary of the locking theorem.",
+  "hypotheses": "same fixed content",
+  "search_terms": "single flip anomaly no-go",
+  "provenance_label": "GPP-native novel result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem no_single_Q_conjugacy_flip : ¬ AnomalyFree true false false false false"
+ },
+ {
+  "name": "GppCPTSheetElectroweakAnomalyBookkeeping.BminusL_preserved",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/CPTSheetElectroweakAnomalyBookkeeping.lean",
+  "explanation": "B−L change is zero for any generation count and winding.",
+  "why_it_matters": "The identity is a standard electroweak anomaly-bookkeeping consequence.",
+  "hypotheses": "ΔB=ΔL=Ngen·k by definition (coefficient is QFT input)",
+  "search_terms": "B-L preservation electroweak anomaly",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem BminusL_preserved (Ngen k : ℤ) : deltaBminusL Ngen k = 0"
+ },
+ {
+  "name": "GppCPTSheetElectroweakAnomalyBookkeeping.two_sheet_oriented_baryon_change_adds",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/CPTSheetElectroweakAnomalyBookkeeping.lean",
+  "explanation": "Orientation-weighted baryon changes add to twice the single-sheet change: deltaB Ngen k − deltaB Ngen (−k) = 2·deltaB Ngen k.",
+  "why_it_matters": "The identity gives the two-sheet relational reading of the anomaly bookkeeping.",
+  "hypotheses": "mirror sheet index −k",
+  "search_terms": "two-sheet CPT anomaly relational",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem two_sheet_oriented_baryon_change_adds (Ngen k : ℤ) : (1:ℤ)*deltaB Ngen k + (-1:ℤ)*deltaB Ngen (-k) = 2*deltaB Ngen k"
+ },
+ {
+  "name": "GppWeinbergSU5.weinberg_su5",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/WeinbergSU5.lean",
+  "explanation": "Under the stated hypotheses, g′²/(g² + g′²) = 3/8, the SU(5) value of sin²θ_W at the unification scale.",
+  "why_it_matters": "The theorem is the classical SU(5) angle algebra, and the running to M_Z is not included.",
+  "hypotheses": "g≠0; single-coupling normalization g'²=g²Tr(T3²)/Tr(Y²); assumed SU(5) embedding",
+  "search_terms": "Weinberg angle SU5 3/8",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "H. Georgi and S. L. Glashow",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "SU(5) embedding derivation as recorded in WeinbergSU5.lean header"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem weinberg_su5 (g g' : ℚ) (hg : g ≠ 0) (hcoup : g' ^ 2 = g ^ 2 * (∑ i, T3 i ^ 2) / (∑ i, Y i ^ 2)) : g' ^ 2 / (g ^ 2 + g' ^ 2) = 3/8"
+ },
+ {
+  "name": "GppRelationalChargeFiniteFockToy.fock_basis_spectrum",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/RelationalChargeFiniteFockToy.lean",
+  "explanation": "Four occupation states have charges 0,+1,−1,0 and energies 0,ε,ε,2ε.",
+  "why_it_matters": "The complete charge and energy table of the four-state finite Fock toy; ε is an input scale and no mass is derived.",
+  "hypotheses": "ε arbitrary real scale input",
+  "search_terms": "finite Fock toy charge spectrum",
+  "provenance_label": "definition/construction",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+    "ref": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem fock_basis_spectrum (eps : ℝ) : totalCharge (false,false) = 0 ∧ energy eps (false,false) = 0 ∧ totalCharge (true,false) = 1 ∧ energy eps (true,false) = eps ∧ totalCharge (false,true) = -1 ∧ energy eps (false,true) = eps ∧ totalCharge (true,true) = 0 ∧ energy eps (true,true) = 2*eps"
+ },
+ {
+  "name": "GppKoide.koide_epsilon_eq_sqrt_two",
+  "topic": "StandardModel",
+  "module": "GppVerify/StandardModel/KoideRelation.lean",
+  "explanation": "A nonnegative real ε with ε² = 2 equals √2.",
+  "why_it_matters": "The identity is algebra downstream of the empirical Koide ratio, and no masses are derived.",
+  "hypotheses": "ε≥0, ε²=2 (from empirical Q=2/3 taken as given)",
+  "search_terms": "Koide epsilon sqrt2",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+    "ref": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem koide_epsilon_eq_sqrt_two (ε : ℝ) (hε : 0 ≤ ε) (h : ε ^ 2 = 2) : ε = Real.sqrt 2"
+ },
+ {
+  "name": "GppYangMillsMassGap.open_yang_mills_mass_gap",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "The declaration is a placeholder that records the Yang–Mills mass gap as an open problem.",
+  "why_it_matters": "Prevents the open Millennium problem being read as formalization backlog.",
+  "hypotheses": "none (True stub)",
+  "search_terms": "Yang-Mills mass gap open stub",
+  "provenance_label": "stub",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem open_yang_mills_mass_gap : True"
+ },
+ {
+  "name": "GppYangMillsMassGap.open_yang_mills_existence",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "The declaration is a placeholder that records Yang–Mills existence as an open problem.",
+  "why_it_matters": "The placeholder serves the same function for the existence half of the problem.",
+  "hypotheses": "none (True stub)",
+  "search_terms": "Yang-Mills existence open stub",
+  "provenance_label": "stub",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem open_yang_mills_existence : True"
+ },
+ {
+  "name": "GppYangMillsMassGap.casimirFundamentalSU_su3",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "C₂(fund) for SU(3) equals 4/3.",
+  "why_it_matters": "The value is rational Casimir arithmetic that feeds the Sugawara formulas.",
+  "hypotheses": "standard normalization definition",
+  "search_terms": "Casimir SU3 fundamental",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem casimirFundamentalSU_su3 : casimirFundamentalSU 3 = 4 / 3"
+ },
+ {
+  "name": "GppYangMillsMassGap.mass_gap_ratio_su3_k1",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "The ratio function takes the value mass_gap_ratio 3 1 = 3/2.",
+  "why_it_matters": "The theorem states a value of the ratio function only and makes no physical mass-gap claim.",
+  "hypotheses": "ratio function definition; level quantization unverified source input",
+  "search_terms": "mass gap ratio Sugawara level",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem mass_gap_ratio_su3_k1 : mass_gap_ratio 3 1 = 3/2"
+ },
+ {
+  "name": "GppYangMillsMassGap.mass_gap_ratio_strict_anti",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "Ratio 2N/(k+N) strictly decreases in k.",
+  "why_it_matters": "The theorem proves monotonicity of the rational function, and its physics reading needs unproved inputs.",
+  "hypotheses": "N≥1, k1<k2",
+  "search_terms": "mass gap ratio monotonicity",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem mass_gap_ratio_strict_anti (N : ℕ) (hN : 1 ≤ N) {k1 k2 : ℕ} (hk : k1 < k2) : mass_gap_ratio N k2 < mass_gap_ratio N k1"
+ },
+ {
+  "name": "GppYangMillsMassGap.central_charge_pos",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/MassGap.lean",
+  "explanation": "Sugawara central-charge formula is positive.",
+  "why_it_matters": "The theorem proves positivity of the rational formula and does not construct a conformal field theory.",
+  "hypotheses": "k≥1, dim≥1",
+  "search_terms": "Sugawara central charge positivity",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (not given in source)",
+    "title": "Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)",
+    "ref": "GPP manuscript cited in MassGap.lean header"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem central_charge_pos (k dim h_dual : ℕ) (hk : 1 ≤ k) (hdim : 1 ≤ dim) : 0 < sugawaraCentralCharge k dim h_dual"
+ },
+ {
+  "name": "GppTransferGap.TransferData.cluster_le",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/TransferMatrixGap.lean",
+  "explanation": "Correlations satisfy the clustering bound ‖D.corr n A B‖ ≤ ρⁿ(‖A‖‖B‖), with constant C = 1.",
+  "why_it_matters": "Gap implies exponential clustering with exact constant.",
+  "hypotheses": "D : TransferData H (self-adjoint T with 0 ≤ ⟨x,Tx⟩ ≤ ‖x‖², unit vacuum Ω with TΩ = Ω); gapNorm ρ as defined in the module",
+  "search_terms": "transfer matrix clustering gap",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem cluster_le (n : ℕ) (A B : H) : ‖D.corr n A B‖ ≤ D.gapNorm ^ n * (‖A‖ * ‖B‖)"
+ },
+ {
+  "name": "GppTransferGap.TransferData.gap_le_of_cluster",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/TransferMatrixGap.lean",
+  "explanation": "Clustering forces gap norm ρ≤r.",
+  "why_it_matters": "Converse direction: exponential clustering at rate r forces the gap norm ρ ≤ r.",
+  "hypotheses": "clustering with some C≥0 at rate r>0",
+  "search_terms": "clustering implies gap",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem gap_le_of_cluster {r C : ℝ} (hr : 0 < r) (hC : 0 ≤ C) (h : ∀ (n : ℕ) (A B : H), ‖D.corr n A B‖ ≤ C * r ^ n * (‖A‖ * ‖B‖)) : D.gapNorm ≤ r"
+ },
+ {
+  "name": "GppTransferGap.TransferData.uniform_cluster_iff",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/TransferMatrixGap.lean",
+  "explanation": "Uniform clustering constant iff uniform gap bound ρ_L≤e^(−m) for all L.",
+  "why_it_matters": "Quantifier order is the continuum-limit content; bound is hypothesis not conclusion.",
+  "hypotheses": "family of TransferData indexed by L; C,m chosen before L",
+  "search_terms": "uniform gap lattice family clustering",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem uniform_cluster_iff {ι : Type*} (D : ι → TransferData H) (m : ℝ) : (∃ C : ℝ, 0 ≤ C ∧ ∀ (L : ι) (n : ℕ) (A B : H), ‖(D L).corr n A B‖ ≤ C * Real.exp (-m) ^ n * (‖A‖ * ‖B‖)) ↔ ∀ L, (D L).gapNorm ≤ Real.exp (-m)"
+ },
+ {
+  "name": "GppTransferGap.TransferData.spectrum_subset_of_gap_le",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/TransferMatrixGap.lean",
+  "explanation": "Spectrum of T lies in {1} ∪ closedBall(0,r).",
+  "why_it_matters": "The inclusion is the spectral form of the gap statement.",
+  "hypotheses": "ρ≤r",
+  "search_terms": "spectrum gap transfer matrix",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem spectrum_subset_of_gap_le {r : ℝ} (hρ : D.gapNorm ≤ r) {z : ℂ} (hz : z ∈ spectrum ℂ D.T) : z = 1 ∨ ‖z‖ ≤ r"
+ },
+ {
+  "name": "GppTransferGap.TransferData.no_uniform_gap_diag_family",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/TransferMatrixGap.lean",
+  "explanation": "The diagonal family diag(1, 1 − 1/(L + 2)) has no uniform gap bound with m > 0.",
+  "why_it_matters": "The family is a control showing that pointwise gaps do not give uniformity.",
+  "hypotheses": "diagonal family diag(1,1−1/(L+2))",
+  "search_terms": "no uniform gap control diagonal",
+  "provenance_label": "falsifier/no-go",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem no_uniform_gap_diag_family : ¬ ∃ m : ℝ, 0 < m ∧ ∀ L : ℕ, (diagData (1 - 1 / ((L : ℝ) + 2)) _ _).gapNorm ≤ Real.exp (-m)"
+ },
+ {
+  "name": "GppHaarGaugeProjection.haarAvg_idempotent",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/HaarGaugeProjection.lean",
+  "explanation": "Haar averaging is idempotent: P²=P.",
+  "why_it_matters": "Gauge averaging is a projection onto invariant sector.",
+  "hypotheses": "K a compact group; μ a finite left-invariant probability measure (μ univ = 1)",
+  "search_terms": "Haar projection gauge averaging",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "The Mathlib community",
+    "year": "unknown",
+    "title": "Mathlib (Lean 4 mathematics library)",
+    "ref": "external imported/cited library; version references in module headers vary (4.19.0-4.33.1)"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem haarAvg_idempotent (f : K → ℂ) : haarAvg μ (haarAvg μ f) = haarAvg μ f"
+ },
+ {
+  "name": "GppHaarGaugeProjection.haarAvg_idempotent_iff_mass_one",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/HaarGaugeProjection.lean",
+  "explanation": "For f with nonzero Haar average, idempotence of haarAvg μ on f holds exactly when the total mass (μ univ).toReal = 1.",
+  "why_it_matters": "Normalization of the Haar measure is necessary and sufficient for idempotence on such f.",
+  "hypotheses": "finite left-invariant μ; f with nonzero average",
+  "search_terms": "Haar normalization idempotence trap",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "The Mathlib community",
+    "year": "unknown",
+    "title": "Mathlib (Lean 4 mathematics library)",
+    "ref": "external imported/cited library; version references in module headers vary (4.19.0-4.33.1)"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem haarAvg_idempotent_iff_mass_one (f : K → ℂ) (hf : haarAvg μ f ≠ 0) : haarAvg μ (haarAvg μ f) = haarAvg μ f ↔ (μ Set.univ).toReal = 1"
+ },
+ {
+  "name": "GppSchurComplementGapCertificate.schur_gap_certificate",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/SchurComplementGapCertificate.lean",
+  "explanation": "The block matrix H satisfies the quadratic-form lower bound min(s, d)/(1 + b/d)².",
+  "why_it_matters": "The theorem is a quantitative finite-matrix gap certificate, and its novelty label remains pending a literature audit.",
+  "hypotheses": "D symmetric, D≥d>0, Schur complement ≥s≥0, coupling ≤b, quadratic-form hypotheses",
+  "search_terms": "Schur complement gap certificate",
+  "provenance_label": "GPP-native novel result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem schur_gap_certificate (A : Matrix m m ℝ) (B : Matrix m n ℝ) (D : Matrix n n ℝ) [Invertible D] (hDsymm : Dᵀ = D) {s d b : ℝ} (hs : 0 ≤ s) (hd : 0 < d) (hb : 0 ≤ b) (hD : ∀ y : n → ℝ, d * qform y ≤ y ⬝ᵥ D *ᵥ y) (hS : ∀ x : m → ℝ, s * qform x ≤ x ⬝ᵥ ((A - B * D⁻¹ * Bᵀ) *ᵥ x)) (hB : ∀ (x : m → ℝ) (y : n → ℝ), |x ⬝ᵥ B *ᵥ y| ≤ b * Real.sqrt (qform x) * Real.sqrt (qform y)) (x : m → ℝ) (y : n → ℝ) : (min s d / (1 + b / d) ^ 2) * (qform x + qform y) ≤ (Sum.elim x y) ⬝ᵥ (fromBlocks A B Bᵀ D *ᵥ Sum.elim x y)"
+ },
+ {
+  "name": "GppSU3Holonomy.lieSpan_XY_eq_su3",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/SU3HolonomyGeneration.lean",
+  "explanation": "Real Lie subalgebra generated by X and Y is all of su(3).",
+  "why_it_matters": "The theorem is the algebraic full-holonomy step, and the bundle construction lies outside the module.",
+  "hypotheses": "explicit X,Y matrices as defined",
+  "search_terms": "su3 generation holonomy curvature",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem lieSpan_XY_eq_su3 : L = su3"
+ },
+ {
+  "name": "GppQuaternionicHopf.clutch_mem_SU2",
+  "topic": "YangMills",
+  "module": "GppVerify/YangMills/QuaternionicHopfClutching.lean",
+  "explanation": "Normalized clutching matrix Q(q)/|q| lies in SU(2).",
+  "why_it_matters": "The membership is the finite identity behind unit-charge Hopf clutching.",
+  "hypotheses": "q≠0 quaternion",
+  "search_terms": "Hopf clutching SU2 instanton",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem clutch_mem_SU2 {q : Quaternion ℝ} (hq : q ≠ 0) : ((Real.sqrt (Quaternion.normSq q))⁻¹ : ℂ) • qmat q ∈ specialUnitaryGroup (Fin 2) ℂ"
+ },
+ {
+  "name": "GppCayleyDickson.nsq_mul_oc",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CayleyDickson.lean",
+  "explanation": "Norm square is multiplicative on octonions: nsq₃(xy)=nsq₃(x)nsq₃(y).",
+  "why_it_matters": "The identity is the eight-square identity, and Oc is a composition algebra.",
+  "hypotheses": "Oc as constructed by doubling",
+  "search_terms": "octonion norm multiplicativity eight-square",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "J. C. Baez and J. Huerta",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers"
+   },
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem nsq_mul_oc (x y : Oc) : nsq₃ (x * y) = nsq₃ x * nsq₃ y"
+ },
+ {
+  "name": "GppCayleyDickson.not_assoc_oc",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CayleyDickson.lean",
+  "explanation": "Octonion multiplication is not associative.",
+  "why_it_matters": "Associativity fails for octonion multiplication.",
+  "hypotheses": "explicit witness in proof",
+  "search_terms": "octonion nonassociativity",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "J. C. Baez and J. Huerta",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem not_assoc_oc : ¬ (∀ x y z : Oc, (x * y) * z = x * (y * z))"
+ },
+ {
+  "name": "GppCayleyDickson.alt_left_oc",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CayleyDickson.lean",
+  "explanation": "Octonion multiplication satisfies left alternativity: (xx)y = x(xy) for all x and y in Oc.",
+  "why_it_matters": "Left alternativity is the weakened associativity that the octonions retain.",
+  "hypotheses": "x,y in Oc",
+  "search_terms": "alternativity octonions",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "J. C. Baez and J. Huerta",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem alt_left_oc (x y : Oc) : (x * x) * y = x * (x * y)"
+ },
+ {
+  "name": "GppCayleyDickson.tri_oc",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CayleyDickson.lean",
+  "explanation": "Baez–Huerta spinor trilinear vanishes over Oc.",
+  "why_it_matters": "The vanishing is the trilinear identity at the top of the tower and is distinct from the real-part associator identity.",
+  "hypotheses": "spinors in Oc×Oc",
+  "search_terms": "spinor trilinear octonions",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "J. C. Baez and J. Huerta",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers"
+   },
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem tri_oc (ψ φ χ : Oc × Oc) : tri ψ φ χ = (0, 0)"
+ },
+ {
+  "name": "GppCayleyDickson.HurwitzClassification",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/HurwitzHypothesis.lean",
+  "explanation": "HurwitzClassification is the named proposition that absolute-valued algebras have dimension 1, 2, 4, or 8 and are ℝ, Cx, Hq, or Oc respectively.",
+  "why_it_matters": "The classification is imported as a hypothesis with classical citations and is never used as an axiom.",
+  "hypotheses": "none (this is the hypothesis); unitality included in premise",
+  "search_terms": "Hurwitz classification hypothesis",
+  "provenance_label": "conjecture/named open proposition",
+  "citations": [
+   {
+    "authors": "A. Hurwitz",
+    "year": 1898,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in module headers as Hurwitz 1898"
+   },
+   {
+    "authors": "A. A. Albert",
+    "year": 1947,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in HurwitzHypothesis.lean header"
+   },
+   {
+    "authors": "K. Urbanik and F. B. Wright",
+    "year": 1960,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in HurwitzHypothesis.lean header"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "def HurwitzClassification : Prop := ∀ (A : Type) [NormedAddCommGroup A] [NormedSpace ℝ A] [Mul A] [One A] [FiniteDimensional ℝ A] [IsAbsoluteValuedAlgebra A], (Module.finrank ℝ A = 1 ∧ ∃ φ : A → ℝ, IsIsometricAlgebraIso nsq₀ φ) ∨ (Module.finrank ℝ A = 2 ∧ ∃ φ : A → Cx, IsIsometricAlgebraIso nsq₁ φ) ∨ (Module.finrank ℝ A = 4 ∧ ∃ φ : A → Hq, IsIsometricAlgebraIso nsq₂ φ) ∨ (Module.finrank ℝ A = 8 ∧ ∃ φ : A → Oc, IsIsometricAlgebraIso nsq₃ φ)"
+ },
+ {
+  "name": "GppCayleyDickson.dimension_mem_of_hurwitz",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/HurwitzHypothesis.lean",
+  "explanation": "Dimension of A lies in {1,2,4,8}, conditional on the hypothesis.",
+  "why_it_matters": "The theorem is a conditional consequence whose dependence on the hypothesis is visible in its statement.",
+  "hypotheses": "h : HurwitzClassification; absolute-valued algebra A",
+  "search_terms": "Hurwitz dimension conditional",
+  "provenance_label": "classical transcribed (conditional on named open proposition)",
+  "citations": [
+   {
+    "authors": "A. Hurwitz",
+    "year": 1898,
+    "title": "unknown (title not given in source)",
+    "ref": "cited in module headers as Hurwitz 1898"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem dimension_mem_of_hurwitz (h : HurwitzClassification) (A : Type) [NormedAddCommGroup A] [NormedSpace ℝ A] [Mul A] [One A] [FiniteDimensional ℝ A] [IsAbsoluteValuedAlgebra A] : Module.finrank ℝ A ∈ ({1, 2, 4, 8} : Finset ℕ)"
+ },
+ {
+  "name": "GppCayleyDickson.hurwitz_dimensions_arith",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/HurwitzHypothesis.lean",
+  "explanation": "Adding 2 to each element of {1, 2, 4, 8} gives {3, 4, 6, 10}.",
+  "why_it_matters": "The identity is the arithmetic behind the classical Green–Schwarz dimensions and is unconditional.",
+  "hypotheses": "finite sets as stated",
+  "search_terms": "Green-Schwarz dimensions arithmetic",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem hurwitz_dimensions_arith : (({1, 2, 4, 8} : Finset ℕ).image (· + 2)) = {3, 4, 6, 10}"
+ },
+ {
+  "name": "GppOctonion.ocEquivO8",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/OctonionBridge.lean",
+  "explanation": "The definition gives an equivalence of types Oc ≃ O8 by the coordinate identity.",
+  "why_it_matters": "The equivalence gives one octonion object for downstream use, and companion theorems prove that the operations are preserved.",
+  "hypotheses": "two in-tree octonion constructions",
+  "search_terms": "octonion equivalence bridge",
+  "provenance_label": "definition/construction",
+  "citations": [
+   {
+    "authors": "unknown",
+    "year": "unknown",
+    "title": "unknown (no citation recorded in source for this declaration)",
+    "ref": "unknown"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "def ocEquivO8 : GppCayleyDickson.Oc ≃ O8 where toFun := toO8; invFun := ofO8; left_inv := ofO8_toO8; right_inv := toO8_ofO8"
+ },
+ {
+  "name": "GppDivisionAlgebras.critical_brane_dimensions",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/DivisionAlgebras.lean",
+  "explanation": "Image under +3 is {4,5,7,11}.",
+  "why_it_matters": "The identity is the finite-set arithmetic behind the critical brane dimensions, and the physics reading is not proved.",
+  "hypotheses": "dimension set {1,2,4,8}",
+  "search_terms": "critical brane dimensions division algebras",
+  "provenance_label": "classical transcribed",
+  "citations": [
+   {
+    "authors": "J. C. Baez and J. Huerta",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers"
+   },
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem critical_brane_dimensions : (({1, 2, 4, 8} : Finset ℕ).image (· + 3)) = {4, 5, 7, 11}"
+ },
+ {
+  "name": "GppCelestialOPE.opeCoeff_comm",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CelestialOPECoefficient.lean",
+  "explanation": "OPE coefficient B(Δ₁−1,Δ₂−1) is symmetric.",
+  "why_it_matters": "The identity states the symmetry of the beta coefficient under exchange of its two arguments.",
+  "hypotheses": "Δ₁,Δ₂ complex",
+  "search_terms": "celestial OPE coefficient symmetry beta",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem opeCoeff_comm (a b : ℂ) : opeCoeff a b = opeCoeff b a"
+ },
+ {
+  "name": "GppCelestialOPE.opeCoeff_softResidue₁",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CelestialOPECoefficient.lean",
+  "explanation": "The product (Δ₁ − 1)·opeCoeff Δ₁ Δ₂ tends to 1 as Δ₁ tends to 1 in a punctured neighbourhood.",
+  "why_it_matters": "Soft-residue normalization of the OPE coefficient at Δ₁ = 1.",
+  "hypotheses": "∀m, Δ₂−1≠−m",
+  "search_terms": "soft residue OPE coefficient",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem opeCoeff_softResidue₁ (b : ℂ) (hb : ∀ m : ℕ, b - 1 ≠ -m) : Tendsto (fun a => (a - 1) * opeCoeff a b) (𝓝[≠] 1) (𝓝 1)"
+ },
+ {
+  "name": "GppCelestialOPE.opeCoeff_softResidue_k",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CelestialOPEResidues.lean",
+  "explanation": "Residue at Δ₁=1−k equals opeResidue k Δ₂.",
+  "why_it_matters": "The theorem gives the soft residues at every level through the gamma residues.",
+  "hypotheses": "k natural, Δ₂ arbitrary for the limit formula",
+  "search_terms": "soft residues gamma poles k",
+  "provenance_label": "GPP formalization of known result",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "draft",
+  "statement": "theorem opeCoeff_softResidue_k (k : ℕ) (b : ℂ) : Tendsto (fun a => (a - (1 - (k : ℂ))) * opeCoeff a b) (𝓝[≠] (1 - (k : ℂ))) (𝓝 (opeResidue k b))"
+ },
+ {
+  "name": "GppCelestialGaussian.not_unique_under_basic_hypotheses",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CelestialGaussianFalsifier.lean",
+  "explanation": "Two distinct coefficients (1 and G) satisfy meromorphy, shadow covariance, principal-series boundedness.",
+  "why_it_matters": "Those three hypotheses do not determine the coefficient, and extra input is needed.",
+  "hypotheses": "trivial shadow weights; CoefficientHypotheses as defined",
+  "search_terms": "Gaussian falsifier uniqueness celestial",
+  "provenance_label": "falsifier/no-go",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem not_unique_under_basic_hypotheses : ∃ C₁ C₂ : ℂ → ℂ → ℂ → ℂ, CoefficientHypotheses one₃ one₃ one₃ C₁ ∧ CoefficientHypotheses one₃ one₃ one₃ C₂ ∧ C₁ ≠ C₂"
+ },
+ {
+  "name": "GppCelestialGaussian.norm_G_principal_le_one",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/CelestialGaussianFalsifier.lean",
+  "explanation": "Gaussian factor has norm ≤1 on principal series.",
+  "why_it_matters": "The bound is why the Gaussian factor G passes the boundedness hypothesis in the falsifier.",
+  "hypotheses": "Δᵢ=1+i xᵢ principal series",
+  "search_terms": "Gaussian principal series bounded",
+  "provenance_label": "falsifier/no-go",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem norm_G_principal_le_one (x y z : ℝ) : ‖G (1 + x * I) (1 + y * I) (1 + z * I)‖ ≤ 1"
+ },
+ {
+  "name": "GppKerrCFTZeroSpin.not_cardyAllSpins",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/KerrCFTZeroSpin.lean",
+  "explanation": "The Cardy count with c = 12J cannot recover A/4G at all spins, and it fails at J = 0.",
+  "why_it_matters": "The theorem refutes the all-spins formulation, the extremal case lies outside the module, and the theorem is not a Cardy derivation.",
+  "hypotheses": "CardyAllSpins proposition as defined (c=12J form)",
+  "search_terms": "Kerr CFT Cardy zero spin falsifier",
+  "provenance_label": "falsifier/no-go",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem not_cardyAllSpins : ¬ CardyAllSpins"
+ },
+ {
+  "name": "GppUniversalityFalsifier.not_universalityAsWritten",
+  "topic": "StringTheory",
+  "module": "GppVerify/StringTheory/UniversalityCouplingFalsifier.lean",
+  "explanation": "Universality statement as written is false by coupling variation.",
+  "why_it_matters": "Hypotheses (a)–(c) as encoded do not determine the four-gluon observable mhv4sq, because the coupling α_s remains free.",
+  "hypotheses": "finite Theory model encoding hypotheses (a)-(c); α_s free",
+  "search_terms": "universality falsifier coupling celestial",
+  "provenance_label": "falsifier/no-go",
+  "citations": [
+   {
+    "authors": "Daniel Toupin (Golden Physics Project)",
+    "year": "unknown (version cited, year not given in source)",
+    "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+    "ref": "GPP manuscript cited in StringTheory module headers"
+   },
+   {
+    "authors": "S. J. Parke and T. R. Taylor",
+    "year": "unknown (not given in source)",
+    "title": "unknown (title not given in source)",
+    "ref": "four-gluon amplitude form as recorded in UniversalityCouplingFalsifier.lean header"
+   }
+  ],
+  "entry_state": "prose-complete",
+  "statement": "theorem not_universalityAsWritten : ¬ UniversalityAsWritten"
+ }
+]

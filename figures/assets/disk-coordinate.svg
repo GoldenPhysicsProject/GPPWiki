@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="565" viewBox="0 0 780 565" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">The disk coordinate and the shadow inversion</title>
+<desc id="fig-desc">Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter,
+         Helvetica, Arial, sans-serif; fill: #1c1e22; }
+  .muted { fill: #555b64; }
+  .small { font-size: 13px; }
+  .label { font-size: 15px; }
+  .strong { font-size: 15px; font-weight: 650; }
+  .title { font-size: 20px; font-weight: 700; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .axis { stroke: #8a8f98; stroke-width: 1.2; }
+  .grid { stroke: #8a8f98; stroke-width: 0.7; opacity: 0.45; }
+  .gold { stroke: #D99A16; fill: none; }
+  .gold-fill { fill: #D99A16; }
+  .wash { fill: #D99A16; opacity: 0.10; }
+  .wash2 { fill: #8a8f98; opacity: 0.10; }
+  .box { fill: #8a8f98; fill-opacity: 0.08; stroke: #8a8f98; stroke-width: 1.1; }
+  .edge { stroke: #8a8f98; stroke-width: 1.4; fill: none; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e8e6e1; }
+    .muted { fill: #a7adb8; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99A16"/></marker><marker id="arrow-grey" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8f98"/></marker></defs>
+<text x="40.0" y="44.0" class="title" text-anchor="start" >The disk coordinate  w = s / (1 − s)</text>
+<text x="40.0" y="70.0" class="small muted" text-anchor="start" >Exact coordinate diagram. The shadow map s ↦ 1 − s reads w ↦ 1/w in this coordinate.</text>
+<circle cx="330.0" cy="285.0" r="125.0" class="wash" stroke="none"/>
+<line x1="60.0" y1="285.0" x2="720.0" y2="285.0" class="axis" marker-end="url(#arrow-grey)"/>
+<line x1="330.0" y1="520.0" x2="330.0" y2="95.0" class="axis" marker-end="url(#arrow-grey)"/>
+<text x="724.0" y="290.0" class="label" text-anchor="start" >Re w</text>
+<text x="340.0" y="108.0" class="label" text-anchor="start" >Im w</text>
+<line x1="455.0" y1="279.0" x2="455.0" y2="291.0" class="axis" />
+<text x="455.0" y="311.0" class="small muted" text-anchor="middle" >1</text>
+<line x1="205.0" y1="279.0" x2="205.0" y2="291.0" class="axis" />
+<text x="205.0" y="311.0" class="small muted" text-anchor="middle" >−1</text>
+<line x1="324.0" y1="160.0" x2="336.0" y2="160.0" class="axis" />
+<text x="316.0" y="164.0" class="small muted" text-anchor="end" >i</text>
+<circle cx="330.0" cy="285.0" r="125.0" class="gold" stroke-width="3"/>
+<text x="197.0" y="164.0" class="strong" text-anchor="end" >|w| = 1</text>
+<text x="197.0" y="186.0" class="small muted" text-anchor="end" >the critical line Re s = 1/2</text>
+<text x="242.0" y="363.0" class="label" text-anchor="middle" >interior  |w| &lt; 1</text>
+<text x="242.0" y="385.0" class="small muted" text-anchor="middle" >Re s &lt; 1/2</text>
+<text x="640.0" y="150.0" class="label" text-anchor="middle" >exterior  |w| &gt; 1</text>
+<text x="640.0" y="172.0" class="small muted" text-anchor="middle" >Re s &gt; 1/2</text>
+<circle cx="330.0" cy="285.0" r="5.5" class="gold-fill" stroke="#D99A16"/>
+<text x="342.0" y="273.0" class="label" text-anchor="start" >origin: s = 0, w = 0</text>
+<circle cx="205.0" cy="285.0" r="5.5" class="gold-fill" stroke="#D99A16"/>
+<text x="195.0" y="269.0" class="label" text-anchor="end" >anti-origin reading:</text>
+<text x="195.0" y="329.0" class="label" text-anchor="end" >s = ∞ (−0), w = −1</text>
+<text x="706.0" y="271.0" class="small muted" text-anchor="end" >s = 1 ↦ w = ∞</text>
+<line x1="330.0" y1="285.0" x2="370.2" y2="237.1" class="grid" stroke-dasharray="4 4"/>
+<line x1="330.0" y1="285.0" x2="490.7" y2="476.5" class="grid" stroke-dasharray="4 4"/>
+<circle cx="370.2" cy="237.1" r="5.0" class="gold-fill" stroke="#D99A16"/>
+<circle cx="490.7" cy="476.5" r="5.0" class="gold-fill" stroke="#D99A16"/>
+<text x="362.2" y="223.1" class="strong" text-anchor="end" >w</text>
+<text x="500.7" y="496.5" class="strong" text-anchor="start" >1/w</text>
+<path d="M 378.2 233.1 Q 476.4 356.8 486.7 464.5" class="gold" stroke-width="2" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="492.4" y="360.8" class="label" text-anchor="start" >shadow: w ↦ 1/w</text>
+<text x="492.4" y="382.8" class="small muted" text-anchor="start" >radius inverts, angle negates</text>
+<circle cx="410.3" cy="189.2" r="4.5" class="gold-fill" stroke="#D99A16"/>
+<circle cx="410.3" cy="380.8" r="4.5" class="gold-fill" stroke="#D99A16"/>
+<path d="M 420.3 195.2 Q 489.0 285.0 420.3 374.8" class="gold" stroke-width="1.6" stroke-dasharray="5 4" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="499.0" y="277.0" class="small muted" text-anchor="start" >on the circle the shadow</text>
+<text x="499.0" y="299.0" class="small muted" text-anchor="start" >pairs w with its conjugate</text>
+<text x="40.0" y="548.0" class="small muted" text-anchor="start" >Source: coordinate algebra for w = s/(1−s). GPPVerify pinned commit 29eb87b7.</text>
+</svg>

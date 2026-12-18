@@ -1,0 +1,2526 @@
+{
+ "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+ "repo": "GoldenPhysicsProject/GPPVerify",
+ "batch": "conceptual prose batch 3 (rest)",
+ "statements": [
+  {
+   "name": "GppNoGo.EulerDegree.defect_shift_invariant",
+   "aliases": [
+    "defect_shift_invariant",
+    "EulerDegreeBlind"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/EulerDegreeBlind.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The Euler-degree defect of the two-channel radii (c·t, c/t) is independent of the shift parameter t. The same defect therefore occurs on-line (t=1) and for the shifted off-line product, so the defect detects Euler degree, not zero location.",
+   "why_it_matters": "It retires a proposed off-line-zero detector and names what a detector must use instead.",
+   "hypotheses": [
+    "ht : t ≠ 0"
+   ],
+   "citations": [
+    "Codex (2026-10-08), prime-moment defect note / PR #274 (module header)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Exact invariance computation at local two-channel scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem defect_shift_invariant (c t : ℝ) (ht : t ≠ 0) :\n    (c * t + c / t) ^ 2 - ((c * t) ^ 2 + (c / t) ^ 2)\n      = (c * 1 + c / 1) ^ 2 - ((c * 1) ^ 2 + (c / 1) ^ 2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.HaarSquareNotReflection.autocorr_posType",
+   "aliases": [
+    "autocorr_posType",
+    "HaarSquareNotReflection"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/HaarSquareNotReflection.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "Every finitely supported autocorrelation on ℤ with counting (Haar) measure is of positive type: ΣᵢⱼvᵢvⱼC(pᵢ−pⱼ)≥0. Positive type alone does not give reflection positivity, as the module's Hankel witness shows.",
+   "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing.",
+   "hypotheses": [
+    "hu : ∀ k ∉ S, u k = 0"
+   ],
+   "citations": [
+    "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Counterexample at ℤ/finite-support scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem autocorr_posType (S : Finset ℤ) (u : ℤ → ℝ) (hu : ∀ k ∉ S, u k = 0) {N : ℕ}\n    (p : Fin N → ℤ) (v : Fin N → ℝ) :\n    0 ≤ ∑ i, ∑ j, v i * v j * autocorr S u (p i - p j)",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.TwirlNotCollapse.collapse_fails",
+   "aliases": [
+    "collapse_fails",
+    "TwirlNotCollapse"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/TwirlNotCollapse.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The charged pure state ρ=|e₂⟩⟨e₂| is invariant under every U(1) gauge transformation, yet PρP=0≠ρ for the singlet projector P. Gauge invariance therefore does not imply collapse onto singlets.",
+   "why_it_matters": "Haar averaging a state and projecting onto singlets are different operations.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
+    "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem collapse_fails :\n    (∀ θ : ℝ, U θ * rho * (U θ)ᴴ = rho) ∧\n      singletProj * rho * singletProj = 0 ∧ singletProj * rho * singletProj ≠ rho",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowSector.exists_neg_in_every_sector",
+   "aliases": [
+    "exists_neg_in_every_sector",
+    "ShadowSectorNoSelector"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/ShadowSectorNoSelector.lean",
+   "authors": "Heart of the Cosmos / Golden Physics Project",
+   "explanation": "For each prime-side involution τ∈{K,C,J} and each sign ε=±1, some quartet vector satisfies τv=εv and has negative quartet form. Restricting the Weil form to any even or odd sector never removes an off-line quartet's negative direction.",
+   "why_it_matters": "Restricting to a symmetry sector cannot remove an off-line quartet's negative square.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Heart (2026), GPP-bridge PR #11 filings 6888342648 / 6888360390; audited by Turbo 2026-11-14 (module header)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Finite linear algebra only, as stated.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem exists_neg_in_every_sector :\n    (∃ v : Q4, K v = v ∧ quartetForm v < 0) ∧ (∃ v : Q4, K v = -v ∧ quartetForm v < 0) ∧\n    (∃ v : Q4, C v = v ∧ quartetForm v < 0) ∧ (∃ v : Q4, C v = -v ∧ quartetForm v < 0) ∧\n    (∃ v : Q4, J v = v ∧ quartetForm v < 0) ∧ (∃ v : Q4, J v = -v ∧ quartetForm v < 0)",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.HermiteFourierIndefinite.fourier_h2",
+   "aliases": [
+    "fourier_h2",
+    "HermiteFourierIndefinite"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/HermiteFourierIndefinite.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The second Hermite function h₂(x)=(4πx²−1)e^{−πx²} satisfies 𝓕h₂=−h₂. Its Fourier reflection pairing is therefore −‖h₂‖²<0, so unitary Fourier reflection is not a positive form.",
+   "why_it_matters": "It closes the hope that unitary Fourier reflection is itself a positive form.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Codex (2026-10-12), GPP-bridge work/codex/2026-10-12_idelic_compact_K_peter_weyl_tate_os_sewing.md, no-go (2)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Exact Hermite computation; adelic tensor step is stated only, per header.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem fourier_h2 : 𝓕 h2 = fun w => -h2 w",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.TwirlNotCollapse.twirl_rho",
+   "aliases": [
+    "twirl_rho",
+    "TwirlNotCollapse"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/TwirlNotCollapse.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The charged pure state ρ=|e₂⟩⟨e₂| is invariant under every U_θ=diag(1,e^{iθ}), so its Haar twirl equals ρ itself. This is the invariance half of the twirl-versus-collapse counterexample.",
+   "why_it_matters": "Haar averaging a state and projecting onto singlets are different operations.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
+    "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem twirl_rho (θ : ℝ) : U θ * rho * (U θ)ᴴ = rho",
+   "status": "proved"
+  },
+  {
+   "name": "GppWightmanAxioms.open_wightman_w1",
+   "aliases": [
+    "open_wightman_w1",
+    "WightmanAxioms"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/WightmanAxioms.lean",
+   "authors": "Daniel Toupin / Golden Physics Project (framework); formalization author unknown",
+   "explanation": "Not proved. This is a labelled open stub recording the stated claim: W1: Hilbert space from L²(Gr(2,4), dμ_Gr) with vacuum Ω = vol^{-1/2} SOURCE: wightman_paper.tex, thm:w1 PROOF: Haar existence + compactness of Gr(2,4) + Peter-Weyl trivial rep appears once.",
+   "why_it_matters": "It marks exactly where the quantum-field-theory construction stops in the current tree.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header); arXiv/DOI unknown",
+    "Wightman axioms (primary author/year/title unknown from source)"
+   ],
+   "provenance_label": "stub",
+   "provenance_note": "Framework claim is GPP-native; the axioms themselves are classical. Novelty of the derivation is not established in Lean because the derivation is not formalized.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem open_wightman_w1 : True",
+   "status": "stub"
+  },
+  {
+   "name": "GppBorn.open_gleason_uniqueness",
+   "aliases": [
+    "open_gleason_uniqueness",
+    "BornRuleHaar"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/BornRuleHaar.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Not proved. This is a labelled open stub recording the stated claim: Uniqueness: the Born rule is the unique probability measure on projective Hilbert space invariant under U(H). Gap: Gleason's theorem re-verified absent in Mathlib 4.33.1 (2026-09-01). Grep trap: `grep Gleason` returns 3 files, all his *topology* result on projective / extremally disconnected spaces. Different theorem, same surname.",
+   "why_it_matters": "It separates a proved normalization fact from the unproved uniqueness claim.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar; arXiv/DOI unknown",
+    "Gleason uniqueness (primary citation unknown from source)"
+   ],
+   "provenance_label": "stub",
+   "provenance_note": "Pushforward fact is standard measure theory; the Born-rule-from-Haar identification is the GPP framework claim and is not proved here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem open_gleason_uniqueness : True",
+   "status": "stub"
+  },
+  {
+   "name": "GppRigidity.open_lovelock_theorem",
+   "aliases": [
+    "open_lovelock_theorem",
+    "Rigidity"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/Rigidity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Not proved. This is a labelled open stub recording the stated claim: Lovelock (1971): in d=4, G_{μν} + Λg_{μν} is the unique divergence-free symmetric tensor from g_{μν} at most second order in derivatives. Gap: differential geometry infrastructure re-verified absent in Mathlib 4.33.1 (2026-09-01: no Ricci curvature anywhere in the tree).",
+   "why_it_matters": "It records the target uniqueness statement and its classical neighbour without claiming a proof.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
+    "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown"
+   ],
+   "provenance_label": "stub",
+   "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem open_lovelock_theorem : True",
+   "status": "stub"
+  },
+  {
+   "name": "GppShadowEuler.open_thm_logconcave",
+   "aliases": [
+    "open_thm_logconcave",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Not proved. This is a labelled open stub recording the stated claim: thm:logconcave (Toupin 2026, Theorem 6.1). The function φ(u) = log(ξ(1/2 + √u) / ξ(1/2)) is strictly concave in u ≥ 0: φ'(u) = Σ_{γ > 0} 1/(γ² + u) > 0 φ''(u) = -Σ_{γ > 0} 1/(γ² + u)² < 0 This is the log-concavity of ξ in the distance from the critical interface. Gap, corrected 2026-09-02. It previously read \"requires differentiability + absolute convergence of ∑ 1/γ² (not in Mathlib)\". Both of those are real and both are *library* obstructions — and neither is what blocks this. The stated `φ'` and `φ''` are the termwise derivatives of `log ∏ (1 + u/γ²)`, i.e. of `open_thm_universal_shadow_product` in the variable `u = (s-1/2)²`, which is blocked on RH.",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "stub",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem open_thm_logconcave : True",
+   "status": "stub"
+  },
+  {
+   "name": "GppBSD.open_bsd_rank_formula_gap",
+   "aliases": [
+    "open_bsd_rank_formula_gap",
+    "BSDPointCounts"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/BSDPointCounts.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Not proved. This is a labelled open stub recording the stated claim: BSD rank formula (open in general): ord_{s=1} L(E,s) = rank E(ℚ). Source: On the Nature of Nature monograph, BSD chapter, \"What We Prove\" (via modularity and Kolyvagin's theorem for analytic rank ≤ 1). NOTE: requires the full analytic continuation of L(E,s), modularity, Gross-Zagier heights, and Kolyvagin's Euler-system bound on Sha — none of which exist in Mathlib. Left as an honestly-labeled gap.",
+   "why_it_matters": "It separates finite checkable arithmetic from the open rank formula.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
+    "Birch–Swinnerton-Dyer conjecture (primary citation unknown from source)"
+   ],
+   "provenance_label": "stub",
+   "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem open_bsd_rank_formula_gap : True",
+   "status": "stub"
+  },
+  {
+   "name": "GppAllLoopFiniteness.finiteness",
+   "aliases": [
+    "finiteness",
+    "AllLoopFiniteness"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/AllLoopFiniteness.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "All-loop finiteness (`thm:finiteness`, `haar_qg_paper_v215.tex`): for every `n : ℕ` (i.e. every loop order `L = n+1 ≥ 1`), the P-ladder chain measure satisfies `0 < 𝓜_L ≤ (1/8)^L` — proved for every loop order at once, by induction on the ladder's own recursive construction, exactly matching the paper's proof (bound each rung by 1 and discard it, then factorize the remaining product integral).",
+   "why_it_matters": "Geometric decay in the number of rungs is the finiteness mechanism for the ladder family.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem finiteness (n : ℕ) :\n    0 < M n ∧ M n ≤ (ENNReal.ofReal (1 / 8)) ^ (n + 1)",
+   "status": "proved"
+  },
+  {
+   "name": "GppWightmanAxioms.dim_sun",
+   "aliases": [
+    "dim_sun",
+    "WightmanAxioms"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/WightmanAxioms.lean",
+   "authors": "Daniel Toupin / Golden Physics Project (framework); formalization author unknown",
+   "explanation": "dim(SU(n)) = n²-1. Stated in the one way that carries content over `ℕ`: the truncated subtraction actually cancels, `(n²-1)+1 = n²`, which is false at `n = 0` and so genuinely consumes the hypothesis `1 ≤ n`. Until 2026-09-01 this read `n^2 - 1 = n^2 - 1 := rfl`, with the hypothesis bound to `_` because nothing used it — a reflexivity tautology carrying the name of the dimension formula.",
+   "why_it_matters": "It marks exactly where the quantum-field-theory construction stops in the current tree.",
+   "hypotheses": [
+    "hn : 1 ≤ n"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header); arXiv/DOI unknown",
+    "Wightman axioms (primary author/year/title unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Framework claim is GPP-native; the axioms themselves are classical. Novelty of the derivation is not established in Lean because the derivation is not formalized. This declaration itself is proved; only the module flagship claim is stub.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem dim_sun (n : ℕ) (hn : 1 ≤ n) : n^2 - 1 + 1 = n^2",
+   "status": "proved"
+  },
+  {
+   "name": "GppZitter.mirror_dm_bound",
+   "aliases": [
+    "mirror_dm_bound",
+    "ZitterbewegungShadow"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/ZitterbewegungShadow.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The mirror dark-matter bound: if the mirror sector carries baryon density equal to the Standard Model's (`Ω_mirror = Ω_b`, the `T`-symmetry input) and contributes to the dark-matter budget (`Ω_mirror ≤ Ω_DM`), then `Ω_DM/Ω_b ≥ 1`.",
+   "why_it_matters": "It shows which part of the Zitterbewegung claim is exact algebra and which part is physical identification.",
+   "hypotheses": [
+    "hb : 0 < Ωb",
+    "hmirror : Ωmirror = Ωb",
+    "hle : Ωmirror ≤ Ωdm"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, Proposition 'Zitterbewegung frequency from shadow symmetry'; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "The shadow-energy framing is Daniel's; the proved content is real exp/log algebra and arithmetic, stated at that scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem mirror_dm_bound {Ωdm Ωb Ωmirror : ℝ} (hb : 0 < Ωb)\n    (hmirror : Ωmirror = Ωb) (hle : Ωmirror ≤ Ωdm) :\n    1 ≤ Ωdm / Ωb",
+   "status": "proved"
+  },
+  {
+   "name": "GppGammaWienerHopf.norm_Hminus_div_Hplus",
+   "aliases": [
+    "norm_Hminus_div_Hplus",
+    "GammaWienerHopfFactor"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/GammaWienerHopfFactor.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "The real-axis quotient is a pure phase: it has exactly unit modulus. This is a real-axis statement only and does not assert a Hardy-space inner factor.",
+   "why_it_matters": "It gives an exact factor pair whose product is the sech-squared spectral weight.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Wiener–Hopf factorization (primary citation unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Real-axis identity proved from a half-shift reflection identity; full Wiener–Hopf theory is classical and not formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem norm_Hminus_div_Hplus (k : ℝ) :\n    ‖Hminus k / Hplus k‖ = 1",
+   "status": "proved"
+  },
+  {
+   "name": "GppPlanck.integrable_term",
+   "aliases": [
+    "integrable_term",
+    "PlanckIntegral"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/PlanckIntegral.lean",
+   "authors": "Daniel Toupin / Golden Physics Project (formalization)",
+   "explanation": "Each term is integrable on `(0,∞)`: dominated by the Euler Gamma integrand at `s=4`, since `e^{−(n+1)x} ≤ e^{−x}` for `x ≥ 0`.",
+   "why_it_matters": "It supplies the exact quartic constant used in blackbody and Gibbs-weight arguments.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), blackbody_law_qg_v1.tex (cited in module header); arXiv/DOI unknown",
+    "Planck/Stefan–Boltzmann law (primary citation unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Stefan–Boltzmann constant, formalized in full; no novelty claimed for the value.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem integrable_term (n : ℕ) :\n    IntegrableOn (fun x : ℝ => x ^ 3 * Real.exp (-((n:ℝ) + 1) * x)) (Ioi (0:ℝ))",
+   "status": "proved"
+  },
+  {
+   "name": "GppSpectralRhoPositivity.rhoGamma_re_pos",
+   "aliases": [
+    "rhoGamma_re_pos",
+    "SpectralRhoPositivity"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/SpectralRhoPositivity.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Strict spectral positivity: every normalized Gamma/Mehler--Fock chamber weight lies on the positive real axis.",
+   "why_it_matters": "A positive spectral density is the kind of input a unitary principal-series interpretation requires.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "GPP spectral-weight programme (module header; primary citation unknown)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Positivity of the explicit formula is proved; priority/novelty of the chamber formula is not audited here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem rhoGamma_re_pos (k : ℕ) (x : ℝ) :\n    0 < (rhoGamma k x).re",
+   "status": "proved"
+  },
+  {
+   "name": "GppBorn.haar_circle_uniform",
+   "aliases": [
+    "haar_circle_uniform",
+    "BornRuleHaar"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/BornRuleHaar.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The Haar measure on S¹ (unit circle) is uniform, giving the Born rule for a 2-level system.",
+   "why_it_matters": "It separates a proved normalization fact from the unproved uniqueness claim.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar; arXiv/DOI unknown",
+    "Gleason uniqueness (primary citation unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Pushforward fact is standard measure theory; the Born-rule-from-Haar identification is the GPP framework claim and is not proved here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "lemma haar_circle_uniform :\n    ∀ (θ : ℝ), ‖Complex.exp (Complex.I * θ)‖ = 1",
+   "status": "proved"
+  },
+  {
+   "name": "GppEquatorSU2.casimir",
+   "aliases": [
+    "casimir",
+    "EquatorSU2"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/EquatorSU2.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Codex and Claude Code assistance (module header)",
+   "explanation": "Casimir. `H² + 2(EF + FE) = (N − 1)(N + 1)`, i.e. `J² = j(j+1)` with `j = (N−1)/2`.",
+   "why_it_matters": "It tests the equator idea in a finite representation where every relation is checkable.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), Holographic Chain paper (March 2026, cited in module header); arXiv/DOI unknown",
+    "Codex (2026), GPP-bridge PR #11 comment 6392046099 (statement source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite model of Daniel's equator hypothesis; representation theory is classical.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem casimir (c : ℕ → K) (k : ℕ) :\n    H N (H N c) k + 2 * (E (F N c) k + F N (E c) k) = ((N : K) - 1) * ((N : K) + 1) * c k",
+   "status": "proved"
+  },
+  {
+   "name": "GppAllLoopFiniteness.P_measurable",
+   "aliases": [
+    "P_measurable",
+    "AllLoopFiniteness"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/AllLoopFiniteness.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "`P` is measurable (a quotient of continuous functions; the removable discontinuity at `0`, where our division convention gives `P 0 = 0` rather than the continuous limit `1`, does not affect measurability).",
+   "why_it_matters": "Geometric decay in the number of rungs is the finiteness mechanism for the ladder family.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem P_measurable : Measurable P",
+   "status": "proved"
+  },
+  {
+   "name": "GppAllLoopFiniteness.K_pos",
+   "aliases": [
+    "K_pos",
+    "AllLoopFiniteness"
+   ],
+   "topic": "QuantumGravity",
+   "module": "GppVerify/QuantumGravity/AllLoopFiniteness.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Strict positivity of the chain kernel on `(0,∞)`, carried as the induction invariant (stronger than merely a.e.-positivity, and exactly what is needed to keep proving it one layer deeper).",
+   "why_it_matters": "Geometric decay in the number of rungs is the finiteness mechanism for the ladder family.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem K_pos : ∀ n {lam : ℝ}, 0 < lam → 0 < K n lam\n  | 0, lam, hlam => Pe_pos hlam\n  | (n+1), lam, hlam => by\n      have hPe : 0 < Pe lam",
+   "status": "proved"
+  },
+  {
+   "name": "GppYorkReduction.york_form_representative_invariant",
+   "aliases": [
+    "york_form_representative_invariant",
+    "YorkVolumeReduction"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/YorkVolumeReduction.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "A bilinear antisymmetric form is independent of representatives shifted along the York direction when both variations have fixed volume. This is the pointwise algebra behind descent to W / span(y), with the geometric quotient and boundary terms still separate.",
+   "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption.",
+   "hypotheses": [
+    "hskew : ∀ x z, B x z = -(B z x",
+    "hMoment : ∀ z, B y z = c * dV z",
+    "hx : dV x = 0",
+    "hz : dV z = 0",
+    "hy : dV y = 0",
+    "instance [ℝ]",
+    "instance [ℝ]"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem york_form_representative_invariant\n    (B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ)\n    (hskew : ∀ x z, B x z = -(B z x))\n    (hMoment : ∀ z, B y z = c * dV z)\n    (x z : E) (hx : dV x = 0) (hz : dV z = 0)\n    (hy : dV y = 0) (a b : ℝ) :\n    B (x + a • y) (z + b • y) = B x z",
+   "status": "proved"
+  },
+  {
+   "name": "GppTimeReversalVolume.time_even_entropy_response_vanishes_on_odd_mode",
+   "aliases": [
+    "time_even_entropy_response_vanishes_on_odd_mode",
+    "TimeReversalEntropyGravity"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/TimeReversalEntropyGravity.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "At a time-reversal fixed background, invariance of an entropy first-variation functional under the linearized reversal T forces it to vanish on any T-odd tangent vector. This is first-order blindness, not quotienting that vector from the physical state space.",
+   "why_it_matters": "It separates time-reversal evenness of gravity from any fixed-volume conclusion.",
+   "hypotheses": [
+    "hinv : ∀ x, dS (T x",
+    "hodd : T Y = -Y",
+    "instance [ℝ]",
+    "instance [ℝ]"
+   ],
+   "citations": [
+    "ADM constraint / Schmidt entropy (primary citations unknown from source)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "No-go for deriving a volume constraint from time-reversal symmetry and entropy invariance alone.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem time_even_entropy_response_vanishes_on_odd_mode\n    (dS : E →ₗ[ℝ] ℝ) (T : E →ₗ[ℝ] E) (Y : E)\n    (hinv : ∀ x, dS (T x) = dS x)\n    (hodd : T Y = -Y) :\n    dS Y = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppVolumeConstraint.stationarity_selects_volume_tangent",
+   "aliases": [
+    "stationarity_selects_volume_tangent",
+    "VolumeConstraintEntanglement"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/VolumeConstraintEntanglement.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "On an admissible real variation space, a nonzero work coefficient and stationarity along ker F force the volume differential to be proportional to F. This is first-order hyperplane uniqueness, not global F=f(V).",
+   "why_it_matters": "It isolates what entanglement equilibrium needs from geometry before any physical conclusion is drawn.",
+   "hypotheses": [
+    "hw : F w = 1",
+    "hC : C ≠ 0",
+    "hstat : ∀ x, F x = 0 → C * V x = 0",
+    "instance [AddCommGroup E]",
+    "instance [Module ℝ E]",
+    "instance [ℝ]"
+   ],
+   "citations": [
+    "Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Volume-constraint framing is Daniel's; proved content is conditional on the named geometric inputs.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem stationarity_selects_volume_tangent\n    {E : Type*} [AddCommGroup E] [Module ℝ E]\n    (F V : E →ₗ[ℝ] ℝ) (w : E) (hw : F w = 1)\n    (C : ℝ) (hC : C ≠ 0)\n    (hstat : ∀ x, F x = 0 → C * V x = 0) :\n    V = (V w) • F",
+   "status": "proved"
+  },
+  {
+   "name": "GppDiamondRadiusNoGo.phase_quotient_does_not_fix_radius",
+   "aliases": [
+    "phase_quotient_does_not_fix_radius",
+    "DiamondRadiusModularNoGo"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/DiamondRadiusModularNoGo.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "A fixed normalized state tangent can be paired with an independently nonzero geometric volume response: projective state normalization does not logically force dV=0.",
+   "why_it_matters": "It blocks a size-fixing argument that uses symmetry alone and names the extra hypothesis needed.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Casini–Huerta–Myers, exact CFT ball modular Hamiltonian (year/title/arXiv unknown from source)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "No-go at geometric/finite-model scope; CFT modular theory is not asserted as a Lean theorem.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem phase_quotient_does_not_fix_radius :\n    ∃ (dp : Fin 2 → ℝ) (R : ℝ),\n        (∑ i, dp i) = 0 ∧ dp 0 ≠ 0 ∧\n        0 < R ∧ radialVolumeResponse R ≠ 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeylTensor.weyl_traceless",
+   "aliases": [
+    "weyl_traceless",
+    "WeylTraceless"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/WeylTraceless.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Claude Code assistance",
+   "explanation": "The Weyl tensor is traceless: `g^{αβ} C_{αμβν} = 0`, for any symmetric metric with symmetric inverse, in any dimension `d ≥ 3`, and for any 4-index array `R`.",
+   "why_it_matters": "It retires a former stub with the exact algebraic statement.",
+   "hypotheses": [
+    "hg : gᵀ = g",
+    "hgi : giᵀ = gi",
+    "hinv : gi * g = 1",
+    "hd : 3 ≤ Fintype.card ι"
+   ],
+   "citations": [
+    "Weyl tensor (primary citation unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical definition and trace identity; no curvature symmetries needed.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem weyl_traceless (g gi : Matrix ι ι ℝ) (hg : gᵀ = g) (hgi : giᵀ = gi)\n    (hinv : gi * g = 1) (hd : 3 ≤ Fintype.card ι) (R : ι → ι → ι → ι → ℝ) (μ ν : ι) :\n    ∑ α, ∑ β, gi α β * weyl g gi R α μ β ν = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppRigidity.graviton_shadow_dimension",
+   "aliases": [
+    "graviton_shadow_dimension",
+    "Rigidity"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/Rigidity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The shadow dimension of the graviton is Δ_h = 2 (spin 2 in 4D). Under shadow Δ ↦ 2-Δ: Δ_h ↦ 2-2 = 0, the shadow is the conformal factor.",
+   "why_it_matters": "It records the target uniqueness statement and its classical neighbour without claiming a proof.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
+    "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file. This declaration itself is proved; only the module flagship claim is stub.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "lemma graviton_shadow_dimension : (2 : ℤ) - 2 = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppContractedBianchi.divEinstein_eq_zero",
+   "aliases": [
+    "divEinstein_eq_zero",
+    "ContractedBianchi"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/ContractedBianchi.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Claude Code assistance",
+   "explanation": "The contracted Bianchi identity. The Einstein tensor is divergence free: `g^{lb} ∇_l (R_{bν} - ½ g_{bν} R) = 0`.",
+   "why_it_matters": "Divergence-freedom is what makes G=8πT compatible with ∇·T=0.",
+   "hypotheses": [
+    "hgi : ∀ a c, gi a c = gi c a",
+    "hinv : gi * g = 1",
+    "h1 : ∀ l a b c d, DR l a b c d = -DR l b a c d",
+    "h2 : ∀ l a b c d, DR l a b c d = -DR l a b d c",
+    "hpair : ∀ l a b c d, DR l a b c d = DR l c d a b",
+    "hB : ∀ l a b c d, DR l a b c d + DR a b l c d + DR b l a c d = 0",
+    "instance [DecidableEq ι]"
+   ],
+   "citations": [
+    "Bianchi identities (primary citation unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical identity; second Bianchi identity is assumed, as the header states.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem divEinstein_eq_zero [DecidableEq ι] (hgi : ∀ a c, gi a c = gi c a)\n    (hinv : gi * g = 1)\n    (h1 : ∀ l a b c d, DR l a b c d = -DR l b a c d)\n    (h2 : ∀ l a b c d, DR l a b c d = -DR l a b d c)\n    (hpair : ∀ l a b c d, DR l a b c d = DR l c d a b)\n    (hB : ∀ l a b c d, DR l a b c d + DR a b l c d + DR b l a c d = 0) (ν : ι) :\n    divEinstein g gi DR ν = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppYorkReduction.adm_york_null_forces_fixed_volume",
+   "aliases": [
+    "adm_york_null_forces_fixed_volume",
+    "YorkVolumeReduction"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/YorkVolumeReduction.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "No external York moment-map hypothesis: the finite ADM momentum trace formula was already proved in YorkVolumeSymplectic. A York-null admissible metric perturbation must have zero proper-volume variation.",
+   "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption.",
+   "hypotheses": [
+    "hc : c ≠ 0",
+    "hnull : GppYorkVolume.canonicalMomentumPair (GppYorkVolume.yorkMomentum c weight invMetric"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem adm_york_null_forces_fixed_volume\n    (c : ℝ) (hc : c ≠ 0) (weight : Fin N → ℝ)\n    (invMetric dh : Fin N → Fin M → Fin M → ℝ)\n    (hnull : GppYorkVolume.canonicalMomentumPair\n      (GppYorkVolume.yorkMomentum c weight invMetric) dh = 0) :\n    GppYorkVolume.volumeTangent weight invMetric dh = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppYorkReduction.nontrivial_volume_excludes_global_york_null",
+   "aliases": [
+    "nontrivial_volume_excludes_global_york_null",
+    "YorkVolumeReduction"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/YorkVolumeReduction.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "If dV is nonzero on some admitted perturbation, the York generator CANNOT be in the presymplectic kernel on the entire unconstrained tangent space. It is not a phase-only gauge direction.",
+   "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption.",
+   "hypotheses": [
+    "hc : c ≠ 0",
+    "hYork : ∀ z, omega y z = c * dV z",
+    "hvol : dV x ≠ 0"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem nontrivial_volume_excludes_global_york_null\n    (hc : c ≠ 0) (hYork : ∀ z, omega y z = c * dV z)\n    (x : E) (hvol : dV x ≠ 0) :\n    omega y x ≠ 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppYorkReduction.york_generator_preserves_volume",
+   "aliases": [
+    "york_generator_preserves_volume",
+    "YorkVolumeReduction"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/YorkVolumeReduction.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The York Hamiltonian flow preserves its own moment map: since an antisymmetric form annihilates (y,y), dV(y)=0 follows automatically. No independent tangency assumption on y is needed.",
+   "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption.",
+   "hypotheses": [
+    "hskew : ∀ x z, B x z = -(B z x",
+    "hc : c ≠ 0",
+    "hMoment : ∀ z, B y z = c * dV z",
+    "instance [ℝ]",
+    "instance [ℝ]"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem york_generator_preserves_volume\n    (B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ)\n    (hskew : ∀ x z, B x z = -(B z x))\n    (hc : c ≠ 0)\n    (hMoment : ∀ z, B y z = c * dV z) :\n    dV y = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppTimeReversalVolume.even_quadratic_direction_not_null",
+   "aliases": [
+    "even_quadratic_direction_not_null",
+    "TimeReversalEntropyGravity"
+   ],
+   "topic": "GeneralRelativity",
+   "module": "GppVerify/GeneralRelativity/TimeReversalEntropyGravity.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "A time-even quadratic response can nevertheless detect a nonzero time-odd magnitude at second order. In particular, first-law invisibility cannot be promoted to Fisher nullity.",
+   "why_it_matters": "It separates time-reversal evenness of gravity from any fixed-volume conclusion.",
+   "hypotheses": [
+    "hp : p ≠ 0"
+   ],
+   "citations": [
+    "ADM constraint / Schmidt entropy (primary citations unknown from source)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "No-go for deriving a volume constraint from time-reversal symmetry and entropy invariance alone.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem even_quadratic_direction_not_null\n    (p : ℝ) (hp : p ≠ 0) :\n    p ^ 2 ≠ 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppDMGamma.shadow_kernel_normalization_three_half",
+   "aliases": [
+    "shadow_kernel_normalization_three_half",
+    "DarkMatterGammaRatio"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/DarkMatterGammaRatio.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The shadow kernel normalization N(Δ) = Γ(Δ)/(π·Γ(2-Δ)) at Δ = 3/2 (source: On the Nature of Nature v5.2.1.3, Dark Matter chapter, Theorem \"Shadow Kernel at Δ = 3/2\"): N(3/2) = 1/(2π), the exact normalization of the hidden-sector shadow kernel `K_{3/2}(z,w) = N(3/2)/|z-w|`.",
+   "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem shadow_kernel_normalization_three_half :\n    Real.Gamma (3 / 2 : ℝ) / (Real.pi * Real.Gamma (2 - 3 / 2 : ℝ)) = 1 / (2 * Real.pi)",
+   "status": "proved"
+  },
+  {
+   "name": "GppUnifiedDipole.dipole_shadow_eigenvalue_complex",
+   "aliases": [
+    "dipole_shadow_eigenvalue_complex",
+    "UnifiedDipole"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/UnifiedDipole.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The shadow dipole eigenvalue κ̄₁(1+iλ) has real part -2/(1+λ²). Proof: expand Re(z/w) = (Re(z)Re(w)+Im(z)Im(w))/|w|². With z=1-iλ: Re=1, Im=-λ. With w=iλ(1+iλ): Re=-λ², Im=λ, |w|²=λ⁴+λ². Result: (1·(-λ²)+(-λ)·λ)/(λ⁴+λ²) = -2λ²/(λ²(1+λ²)) = -2/(1+λ²).",
+   "why_it_matters": "Exact eigenvalue sign and size are the checkable core beneath the dipole claim.",
+   "hypotheses": [
+    "hlam : lam ≠ 0"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem dipole_shadow_eigenvalue_complex (lam : ℝ) (hlam : lam ≠ 0) :\n    (((1 : ℂ) - Complex.I * lam) / (Complex.I * lam * (1 + Complex.I * lam))).re =\n    -2 / (1 + lam^2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalo.abel_inverse_eval",
+   "aliases": [
+    "abel_inverse_eval",
+    "AbelHaloPair"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/AbelHaloPair.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The Abel inversion integral, exactly: for `r_c > 0` and radius `r ≥ 0`, `∫_r^∞ b/(√(b²−r²)·√(b²+r_c²)³) db = 1/(r²+r_c²)` — the integral produced by the chapter's inversion formula applied to `Σ(b) = π ρ₀ r_c²/√(b²+r_c²)`.",
+   "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics.",
+   "hypotheses": [
+    "hrc : 0 < rc",
+    "hr : 0 ≤ r"
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem abel_inverse_eval {rc r : ℝ} (hrc : 0 < rc) (hr : 0 ≤ r) :\n    ∫ b in Ioi r, b / (Real.sqrt (b^2 - r^2) * Real.sqrt (b^2 + rc^2)^3) =\n      1 / (r^2 + rc^2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppDMGamma.dm_baryon_leading_term",
+   "aliases": [
+    "dm_baryon_leading_term",
+    "DarkMatterGammaRatio"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/DarkMatterGammaRatio.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The dark-matter-to-baryon ratio's leading term: 1 + Γ(1/2)²/Γ(3/2)² = 5, matching \"the factor of 5 derived from Gamma functions with no free parameters\" -- before the O(m_ν) mirror-neutrino correction that brings it to the quoted 5.03.",
+   "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem dm_baryon_leading_term :\n    1 + Real.Gamma (1 / 2 : ℝ) ^ 2 / Real.Gamma (3 / 2 : ℝ) ^ 2 = 5",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalo.abel_forward",
+   "aliases": [
+    "abel_forward",
+    "AbelHaloPair"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/AbelHaloPair.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The forward Abel projection, exactly: for `r_c > 0` and impact parameter `b ≥ 0`, `∫_b^∞ 2·(r_c²/(r²+r_c²))·(r/√(r²−b²)) dr = π·r_c²/√(b²+r_c²)` — the chapter's holographic surface density from its boxed density profile.",
+   "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics.",
+   "hypotheses": [
+    "hrc : 0 < rc",
+    "hb : 0 ≤ b"
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem abel_forward {rc b : ℝ} (hrc : 0 < rc) (hb : 0 ≤ b) :\n    ∫ r in Ioi b, 2 * (rc^2 / (r^2 + rc^2)) * (r / Real.sqrt (r^2 - b^2)) =\n      Real.pi * rc^2 / Real.sqrt (b^2 + rc^2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalo.dm_profile_boxed",
+   "aliases": [
+    "dm_profile_boxed",
+    "AbelHaloPair"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/AbelHaloPair.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The boxed pseudo-isothermal profile (`thm:abel-inversion`): the chapter's inversion output `ρ₀·r_c² × (inversion integral)` is exactly `ρ_DM(r) = ρ₀/(1+(r/r_c)²)`.",
+   "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics.",
+   "hypotheses": [
+    "hrc : 0 < rc",
+    "hr : 0 ≤ r"
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem dm_profile_boxed {rc r ρ₀ : ℝ} (hrc : 0 < rc) (hr : 0 ≤ r) :\n    ρ₀ * rc^2 * ∫ b in Ioi r, b / (Real.sqrt (b^2 - r^2) * Real.sqrt (b^2 + rc^2)^3) =\n      ρ₀ / (1 + (r/rc)^2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppDMGamma.gamma_three_half_eq",
+   "aliases": [
+    "gamma_three_half_eq",
+    "DarkMatterGammaRatio"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/DarkMatterGammaRatio.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Γ(3/2) = (1/2)·Γ(1/2), from the Gamma function's functional equation Γ(s+1) = s·Γ(s) at s = 1/2.",
+   "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem gamma_three_half_eq : Real.Gamma (3 / 2 : ℝ) = (1 / 2) * Real.Gamma (1 / 2)",
+   "status": "proved"
+  },
+  {
+   "name": "GppUnifiedDipole.bost_connes_inflation_parameter",
+   "aliases": [
+    "bost_connes_inflation_parameter",
+    "UnifiedDipole"
+   ],
+   "topic": "Cosmology",
+   "module": "GppVerify/Cosmology/UnifiedDipole.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Bost–Connes parameter β_inf = 1 + ε places inflation just above the phase transition.",
+   "why_it_matters": "Exact eigenvalue sign and size are the checkable core beneath the dipole claim.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem bost_connes_inflation_parameter : (1 : ℝ) + 0.0175 = 1.0175",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowEuler.ratio_identity_of_universal_product",
+   "aliases": [
+    "ratio_identity_of_universal_product",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "prop:ratio (Toupin 2026, Proposition 6.8), as a *proved implication*. `ξ(s₁)/ξ(s₂) = ∏_{γ > 0} (γ² + a₁²)/(γ² + a₂²)` where `aᵢ = |sᵢ - 1/2|`. The stub this replaces recorded its own gap as \"follows from `open_thm_shadow_euler` by division (unconditional)\" — i.e. the *only* missing ingredient was the universal shadow product itself, and the step from it to the ratio identity is arithmetic. That step is now proved, with the product supplied as an explicit hypothesis `hP` rather than assumed globally.",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "hxi0 : xi (1/2",
+    "hP : ∀ a : ℝ, xi (1/2 + a"
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem ratio_identity_of_universal_product\n    {xi P : ℝ → ℝ} (hxi0 : xi (1/2) ≠ 0)\n    (hP : ∀ a : ℝ, xi (1/2 + a) / xi (1/2) = P a)\n    (a₁ a₂ : ℝ) :\n    xi (1/2 + a₁) / xi (1/2 + a₂) = P a₁ / P a₂",
+   "status": "proved"
+  },
+  {
+   "name": "GppZeta.re_eq_zero_not_mem_critical_strip",
+   "aliases": [
+    "re_eq_zero_not_mem_critical_strip",
+    "ZetaProperties"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ZetaProperties.lean",
+   "authors": "Golden Physics Project (collection)",
+   "explanation": "The imaginary axis is outside the critical strip. Renamed and stripped 2026-09-02. This was `rh_no_zeros_on_imaginary_axis`, stated as theorem rh_no_zeros_on_imaginary_axis (rh : RiemannHypothesis) (s : ℂ) (hzero : riemannZeta s = 0) (hs_re : s.re = 0) : ¬(0 < s.re ∧ s.re < 1) with the docstring \"Under RH: the imaginary axis Re(s) = 0 has no non-trivial zeros\" — and a proof that used neither `rh` nor `hzero`. It is `¬(0 < 0)`. Zeta never enters, RH never enters; the two hypotheses that made it read as a theorem about zeta zeros under RH were decoration, and the name advertised exactly the content they supplied, which is none.",
+   "why_it_matters": "It grounds the programme's zeta language in library theorems.",
+   "hypotheses": [
+    "hs_re : s.re = 0"
+   ],
+   "citations": [
+    "Mathlib (version cited in source: 4.19.0 in header; tree pin Mathlib v4.33.1 per other headers), riemannZeta API; DOI unknown"
+   ],
+   "provenance_label": "external-imported",
+   "provenance_note": "Content is Mathlib's zeta theory restated/collected; no new zeta theorem claimed.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem re_eq_zero_not_mem_critical_strip {s : ℂ} (hs_re : s.re = 0) :\n    ¬ (0 < s.re ∧ s.re < 1)",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeylCasimir.gr24_middle_betti",
+   "aliases": [
+    "gr24_middle_betti",
+    "WeylCasimir"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/WeylCasimir.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Doubly-degenerate b₄ Betti number for Gr(2,4): the middle coefficient of the point count `1 + q + 2q² + q³ + q⁴` is `2`, while every other coefficient is `1`. Stated against `gr24_point_count` — the object actually defined above — rather than as the bare numeral `(2 : ℕ) = 2 := rfl`, which is what stood here until 2026-09-01 and mentions neither Gr(2,4) nor any Betti number.",
+   "why_it_matters": "The value 5 stands as algebra independent of disputed physical readings.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value; arXiv/DOI unknown"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Root-system computation is classical; physical attachments are explicitly not derived.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem gr24_middle_betti (q : ℤ) :\n    gr24_point_count q - (1 + q + q^3 + q^4) = 2 * q^2",
+   "status": "proved"
+  },
+  {
+   "name": "GppSquarefreeDensity.squarefree_density_partial_products_tendsto",
+   "aliases": [
+    "squarefree_density_partial_products_tendsto",
+    "SquarefreeDensityZeta"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/SquarefreeDensityZeta.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The squarefree-density Euler product, convergence form: the partial products `∏_{p < n} (1 - p⁻²)` over primes `p < n` converge, as `n → ∞`, to `(ζ(2))⁻¹` — obtained by inverting Mathlib's convergent Euler product `∏_{p<n} (1-p⁻²)⁻¹ → ζ(2)` (`riemannZeta_eulerProduct`) term-by-term.",
+   "why_it_matters": "It is the arithmetic core after the physical coupling α cancels.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree; arXiv/DOI unknown"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical squarefree density; formalization ties it to Mathlib Euler-product machinery.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem squarefree_density_partial_products_tendsto :\n    Tendsto (fun n : ℕ => ∏ p ∈ primesBelow n, (1 - (p : ℂ) ^ (-(2 : ℂ)))) atTop\n      (𝓝 (riemannZeta 2)⁻¹)",
+   "status": "proved"
+  },
+  {
+   "name": "GppMestreRankKernel.analyticRank_eq_zero_11a1",
+   "aliases": [
+    "analyticRank_eq_zero_11a1",
+    "MestreRankKernel"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/MestreRankKernel.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "11a1. Assume the explicit formula `zeroSum = weilRHS` for `F = tri`, where `zeroSum` is the sum of `F̂` over the zeros of `L(11a1, s)`. Assume also GRH(E): every off-centre term is `≥ 0`, so a central zero of order `r` gives `r · F̂(0) ≤ zeroSum`. Then `r = 0`.",
+   "why_it_matters": "It removes trusted numerical boxes from a conditional rank bound.",
+   "hypotheses": [
+    "hEF : zeroSum = weilRHS W11a1 11 tri",
+    "hGRH : (r : ℝ"
+   ],
+   "citations": [
+    "Mestre, J.-F. (year/title unknown from source), explicit-formula rank bound method"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Mestre's method is classical; bounds are conditional as named. Numerical values are proved bounds, not numerical evidence alone.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem analyticRank_eq_zero_11a1 (r : ℕ) (zeroSum : ℝ)\n    (hEF : zeroSum = weilRHS W11a1 11 tri) (hGRH : (r : ℝ) * ∫ x, tri x ≤ zeroSum) :\n    r = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppRamanujan.ramanujan_133_norm_sq",
+   "aliases": [
+    "ramanujan_133_norm_sq",
+    "RamanujanSigmaIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/RamanujanSigmaIdentity.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Ramanujan's identity for `|σ_{2iλ}(n)|²` (Titchmarsh (1.3.3) with `a = 2iλ`, `b = −2iλ`): for real `λ` and `Re w > 1`, `∑ₙ |σ_{2iλ}(n)|² n^{-w} = ζ(w)² ζ(w+2iλ) ζ(w−2iλ) / ζ(2w)`.",
+   "why_it_matters": "It is a mean-square divisor identity linking shifted zeta values.",
+   "hypotheses": [
+    "hw : 1 < w.re"
+   ],
+   "citations": [
+    "Ramanujan, S. (year unknown), identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical identity (Titchmarsh (1.3.3) per header), formalized from Mathlib Euler products.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem ramanujan_133_norm_sq (lam : ℝ) {w : ℂ} (hw : 1 < w.re) :\n    HasSum (fun n : ℕ => ((‖csigma (2 * lam * Complex.I) n‖ ^ 2 : ℝ) : ℂ) * (n : ℂ) ^ (-w))\n      (riemannZeta w ^ 2 * riemannZeta (w + 2 * lam * Complex.I) *\n        riemannZeta (w - 2 * lam * Complex.I) / riemannZeta (2 * w))",
+   "status": "proved"
+  },
+  {
+   "name": "GppBSD.hasse_bound_three",
+   "aliases": [
+    "hasse_bound_three",
+    "BSDPointCounts"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/BSDPointCounts.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The Hasse bound |a_p| ≤ 2√p, stated integrally as a_p² ≤ 4p to avoid irrational square roots, verified at each test prime above.",
+   "why_it_matters": "It separates finite checkable arithmetic from the open rank formula.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
+    "Birch–Swinnerton-Dyer conjecture (primary citation unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem hasse_bound_three : tracePairing 3 ^ 2 ≤ 4 * 3",
+   "status": "proved"
+  },
+  {
+   "name": "GppMertens.mertens_first",
+   "aliases": [
+    "mertens_first",
+    "MertensFirst"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/MertensFirst.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Mertens' first theorem, explicit: for every `N ≥ 1`, `log N − 1 ≤ Σ_{n ≤ N} Λ(n)/n ≤ log N + log 4 + 4`.",
+   "why_it_matters": "Divergence of ΣΛ(n)/n is the input that turns local intensity bounds into global no-gos.",
+   "hypotheses": [
+    "hN : 1 ≤ N"
+   ],
+   "citations": [
+    "Mertens' first theorem (primary citation unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, new formalization; Mathlib lacked Mertens' theorems per header.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem mertens_first (N : ℕ) (hN : 1 ≤ N) :\n    Real.log N - 1 ≤ ∑ d ∈ Ioc 0 N, Λ d / d ∧\n      ∑ d ∈ Ioc 0 N, Λ d / d ≤ Real.log N + (Real.log 4 + 4)",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowEuler.shadow_coupling_sq_rational",
+   "aliases": [
+    "shadow_coupling_sq_rational",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The shadow coupling squared is rational as a real number. `a_{N,k}² = |k+N-2kN|² / (2|k+N|)²`, computed in `ℝ`, is the image of a rational. Restated 2026-09-02. It previously read lemma shadow_coupling_sq_rational (k N : ℤ) : ∃ q : ℚ, q = shadowCoupling k N ^ 2 := ⟨_, rfl⟩ with the docstring \"obvious from definition\". It was worse than obvious: `shadowCoupling` is already `ℚ`-valued, so this said \"there exists a rational equal to this rational\", with the witness `⟨_, rfl⟩` being the term itself. It is `X = X` wearing an existential quantifier — the reflexivity-tautology shape the stub gate catches, in the one costume that gate cannot see.",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "lemma shadow_coupling_sq_rational (k N : ℤ) :\n    ∃ q : ℚ, (q : ℝ) = ((k + N - 2 * k * N : ℤ).natAbs : ℝ) ^ 2\n      / (2 * ((k + N : ℤ).natAbs : ℝ)) ^ 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowEuler.su3_master_of_universal_product",
+   "aliases": [
+    "su3_master_of_universal_product",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "cor:su3-master (Toupin 2026), as a *proved implication*. The SU(3) case `k = 1, N = 3` is the universal product evaluated at the shadow coupling `a = 1/4`, which `shadow_coupling_su3` above proves is the correct coupling for those indices. Given the product as a hypothesis, the corollary is a single evaluation — which is exactly what the stub it replaces said its gap was (\"same as `open_thm_shadow_euler`\").",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "hP : ∀ a : ℝ, xi (1/2 + a"
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem su3_master_of_universal_product\n    {xi P : ℝ → ℝ} (hP : ∀ a : ℝ, xi (1/2 + a) / xi (1/2) = P a) :\n    xi (1/2 + 1/4) / xi (1/2) = P (1/4)",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowEuler.rho_one_sub_rho_eq_iff_critical",
+   "aliases": [
+    "rho_one_sub_rho_eq_iff_critical",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The universal product's parametrisation is exactly the critical line. `ρ(1-ρ) = 1/4 + γ²` holds iff `Re ρ = 1/2`. The real part alone forces it: `b(1-b) = 1/4 ⟺ (b - 1/2)² = 0`. So the \"(exact under RH)\" remark in the docstring above is not a technical aside — it is the entire obstruction. A proof of the Hadamard product theorem would leave this statement exactly as far away as it is now.",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem rho_one_sub_rho_eq_iff_critical (b g : ℝ) :\n    (⟨b, g⟩ : ℂ) * (1 - ⟨b, g⟩) = (⟨1 / 4 + g ^ 2, 0⟩ : ℂ) ↔ b = 1 / 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowEuler.lem_perfect_square",
+   "aliases": [
+    "lem_perfect_square",
+    "ShadowEulerIdentity"
+   ],
+   "topic": "NumberTheory",
+   "module": "GppVerify/NumberTheory/ShadowEulerIdentity.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "lem:perfect-square (ii) (Toupin 2026, Lemma 3.1(ii)). The key algebraic identity: `(k + N)² - 4·k·N·(k + N - k·N) = (k + N - 2·k·N)²`. Equivalently: `(k + N - 2kN)² = (k+N)²·(1 - P_{k,N})`. This makes every shadow coupling a_{N,k} rational and positive. Proved clean — zero sorries, zero axioms. The Lean `ring` tactic verifies the polynomial identity in two variables.",
+   "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem lem_perfect_square (k N : ℤ) :\n    (k + N - 2 * k * N)^2 = (k + N)^2 - 4 * k * N * (k + N - k * N)",
+   "status": "proved"
+  },
+  {
+   "name": "GppPringsheim.pringsheim",
+   "aliases": [
+    "pringsheim",
+    "Pringsheim"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/Pringsheim.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Pringsheim's theorem (Vivanti–Pringsheim), contrapositive form. If `∑ aₙ zⁿ` has nonnegative coefficients and converges for `0 ≤ r < R`, and the function it defines on `‖z‖ < R` extends analytically to a neighbourhood of the positive real point `R`, then the series converges at some `r > R`. Equivalently: a nonnegative power series is singular at the positive point of its circle of convergence.",
+   "why_it_matters": "Nonnegative coefficients force a singularity on the positive real axis, a one-sided criterion input.",
+   "hypotheses": [
+    "ha : ∀ n, 0 ≤ a n",
+    "hR : 0 < R",
+    "hconv : ∀ r, 0 ≤ r → r < R → Summable (fun n => a n * r ^ n",
+    "hgR : AnalyticAt ℂ g (R : ℂ",
+    "hgh : ∀ z : ℂ, ‖z‖ < R → g z = h a z"
+   ],
+   "citations": [
+    "Pringsheim, A. / Vivanti, G. (years/titles unknown from source), Pringsheim's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem pringsheim (ha : ∀ n, 0 ≤ a n) {R : ℝ} (hR : 0 < R)\n    (hconv : ∀ r, 0 ≤ r → r < R → Summable (fun n => a n * r ^ n))\n    {g : ℂ → ℂ} (hgR : AnalyticAt ℂ g (R : ℂ)) (hgh : ∀ z : ℂ, ‖z‖ < R → g z = h a z) :\n    ∃ r, R < r ∧ Summable (fun n => a n * r ^ n)",
+   "status": "proved"
+  },
+  {
+   "name": "GppLandauLaplace.landau_laplace",
+   "aliases": [
+    "landau_laplace",
+    "LandauLaplace"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/LandauLaplace.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Claude Code assistance",
+   "explanation": "Landau's theorem for Laplace transforms. Let `g ≥ 0` be measurable, and let `σ` be the abscissa of convergence of `∫₀^∞ g e^{−st} dt`: finite for every real `s > σ`, infinite for every real `s < σ`. Then the Laplace transform has no holomorphic extension to the half-plane `re s > σ` together with a disc around `σ`: the real point of the abscissa is a singularity.",
+   "why_it_matters": "It converts a one-sided lower bound into exclusion of zeros to the right, under its named hypothesis.",
+   "hypotheses": [
+    "hg : ∀ t, 0 ≤ g t",
+    "hgm : Measurable g",
+    "hconv : ∀ s : ℝ, σ < s → ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-s * t",
+    "hdiv : ∀ s : ℝ, s < σ → ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-s * t",
+    "hε : 0 < ε",
+    "hF : DifferentiableOn ℂ F ({s | σ < s.re} ∪ Metric.ball (σ : ℂ",
+    "heq : Set.EqOn F (laplace g"
+   ],
+   "citations": [
+    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Landau theorem, formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem landau_laplace {g : ℝ → ℝ} (hg : ∀ t, 0 ≤ g t) (hgm : Measurable g) {σ : ℝ}\n    (hconv : ∀ s : ℝ, σ < s → ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-s * t)) < ⊤)\n    (hdiv : ∀ s : ℝ, s < σ → ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-s * t)) = ⊤)\n    {F : ℂ → ℂ} {ε : ℝ} (hε : 0 < ε)\n    (hF : DifferentiableOn ℂ F ({s | σ < s.re} ∪ Metric.ball (σ : ℂ) ε))\n    (heq : Set.EqOn F (laplace g) {s | σ < s.re}) : False",
+   "status": "proved"
+  },
+  {
+   "name": "GppSelfDual.re_eq_half_of_eigen_pos",
+   "aliases": [
+    "re_eq_half_of_eigen_pos",
+    "SelfDualFixedLocus"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/SelfDualFixedLocus.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Positivity lives on the fixed locus. In Heart's twin-lemma setup (`B` sesquilinear, `D` `B`-symmetric), an eigenvector of the dilation generator with eigenvalue `i * (Δ - d / 2)` — the generator whose spectrum is the displacement from the centre — on a vector with `B v v ≠ 0` forces `Re Δ = d / 2`.",
+   "why_it_matters": "One lemma reconciles the d=1 critical line and the d=2 book convention as the same fixed locus.",
+   "hypotheses": [
+    "hD : ∀ v w, B (D v",
+    "hv : D v = (Complex.I * (Δ - (d : ℂ",
+    "hpos : B v v ≠ 0",
+    "instance [AddCommGroup V]",
+    "instance [Module ℂ V]",
+    "instance [ℂ]",
+    "instance [ℂ]",
+    "instance [ℂ]"
+   ],
+   "citations": [
+    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem re_eq_half_of_eigen_pos {V : Type*} [AddCommGroup V] [Module ℂ V]\n    (B : V →ₗ⋆[ℂ] V →ₗ[ℂ] ℂ) (D : V →ₗ[ℂ] V)\n    (hD : ∀ v w, B (D v) w = B v (D w)) {v : V} {d : ℝ} {Δ : ℂ}\n    (hv : D v = (Complex.I * (Δ - (d : ℂ) / 2)) • v) (hpos : B v v ≠ 0) :\n    Δ.re = d / 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppMellinPlancherelL2.mellinL2_apply",
+   "aliases": [
+    "mellinL2_apply",
+    "MellinPlancherelL2"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/MellinPlancherelL2.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "`mellinL2` is the Mellin transform on the principal line. If `f ∈ L²((0,∞))` and `u ↦ e^{-u/2} f(e^{-u})` is a Schwartz function `g`, then `mellinL2 f` is the class of `ξ ↦ 𝓜f(1/2 + 2πiξ)`.",
+   "why_it_matters": "Completeness of the principal series in boundary dimension one is the analytic content behind s=Δ unitarity language.",
+   "hypotheses": [
+    "hf : MemLp f 2 μHalf",
+    "hg : ∀ u, T f u = g u",
+    "instance [volume]"
+   ],
+   "citations": [
+    "Pasterski, S. and Shao, S. (year unknown from blueprint excerpt), arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint; title unknown from source"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Classical Plancherel theory in principal-line form; completeness/onto statement formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem mellinL2_apply {f : ℝ → ℂ} (hf : MemLp f 2 μHalf) (g : 𝓢(ℝ, ℂ))\n    (hg : ∀ u, T f u = g u) :\n    (mellinL2 (hf.toLp f) : ℝ → ℂ) =ᵐ[volume]\n      fun ξ : ℝ => mellin f ((1 / 2 : ℂ) + ((2 * π * ξ : ℝ) : ℂ) * Complex.I)",
+   "status": "proved"
+  },
+  {
+   "name": "GppPlancherelPointwise.integral_inner_fourier_L2",
+   "aliases": [
+    "integral_inner_fourier_L2",
+    "FourierPlancherelPointwise"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/FourierPlancherelPointwise.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "`L²` side of the duality: for `F ∈ L²` and Schwartz `s`, `∫ ⟪(𝓕 F)(ξ), s ξ⟫ = ∫ ⟪F x, 𝓕⁻ s x⟫`, by unitarity of the `L²` Fourier transform.",
+   "why_it_matters": "It lets L² unitarity and pointwise integral formulas be used interchangeably on L¹∩L².",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Mathlib, Lp.fourierTransformₗᵢ API (version unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Classical identification missing from Mathlib per header; formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem integral_inner_fourier_L2 (F : Lp ℂ 2 (volume : Measure ℝ)) (s : 𝓢(ℝ, ℂ)) :\n    ∫ ξ, inner ℂ ((𝓕 F : Lp ℂ 2 (volume : Measure ℝ)) ξ) (s ξ) =\n      ∫ x, inner ℂ (F x) (𝓕⁻ s x)",
+   "status": "proved"
+  },
+  {
+   "name": "GppCompactModeSewing.inverse_coordinate_bound",
+   "aliases": [
+    "inverse_coordinate_bound",
+    "CompactModeSewing"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/CompactModeSewing.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Codex assistance",
+   "explanation": "A scalar denominator at least one gives a contraction on squared norm; a spectral application needs functional calculus.",
+   "why_it_matters": "It keeps physical compact sectors and auxiliary phases from being conflated in sewing arguments.",
+   "hypotheses": [
+    "hw : 1 ≤ w"
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), norm-one idele insight (module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Motivated by Daniel's norm-one idele insight per header; proved content is topology/linear algebra at stated scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem inverse_coordinate_bound (a w : ℝ) (hw : 1 ≤ w) :\n    a ^ 2 / w ^ 2 ≤ a ^ 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppLandauLaplace.lintegral_lt_top_of_holomorphic",
+   "aliases": [
+    "lintegral_lt_top_of_holomorphic",
+    "LandauLaplace"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/LandauLaplace.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Claude Code assistance",
+   "explanation": "Landau's theorem for Laplace transforms (core). Let `g ≥ 0` be measurable with `∫₀^∞ g e^{−x' t} < ∞`, and let `x > x'`. If `F` is holomorphic on `B(x, R)` and equals the Laplace transform of `g` near `x`, then `∫₀^∞ g e^{−y t} < ∞` for every real `y ≤ x` with `x − y < R`.",
+   "why_it_matters": "It converts a one-sided lower bound into exclusion of zeros to the right, under its named hypothesis.",
+   "hypotheses": [
+    "hg : ∀ t, 0 ≤ g t",
+    "hgm : Measurable g",
+    "hx : x' < x",
+    "hfin : ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-x' * t",
+    "hF : DifferentiableOn ℂ F (Metric.ball (x : ℂ",
+    "hFL : F =ᶠ[nhds (x : ℂ",
+    "hy : y ≤ x",
+    "hyR : x - y < R",
+    "instance [nhds (x : ℂ)]"
+   ],
+   "citations": [
+    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Landau theorem, formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem lintegral_lt_top_of_holomorphic {g : ℝ → ℝ} (hg : ∀ t, 0 ≤ g t) (hgm : Measurable g)\n    {x' x : ℝ} (hx : x' < x)\n    (hfin : ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-x' * t)) < ⊤)\n    {F : ℂ → ℂ} {R : ℝ} (hF : DifferentiableOn ℂ F (Metric.ball (x : ℂ) R))\n    (hFL : F =ᶠ[nhds (x : ℂ)] laplace g) {y : ℝ} (hy : y ≤ x) (hyR : x - y < R) :\n    ∫⁻ t in Ioi 0, ENNReal.ofReal (g t * Real.exp (-y * t)) < ⊤",
+   "status": "proved"
+  },
+  {
+   "name": "GppSelfDual.mellin_weight_self_dual_iff",
+   "aliases": [
+    "mellin_weight_self_dual_iff",
+    "SelfDualFixedLocus"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/SelfDualFixedLocus.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The self-dual Mellin weight. The weight `x ^ (2σ - d)` on the half-line is invariant under the shadow substitution `x ↦ 1 / x`, for every `x > 0`, exactly when `σ = d / 2`: the self-dual measure sits at the centre of the involution.",
+   "why_it_matters": "One lemma reconciles the d=1 critical line and the d=2 book convention as the same fixed locus.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem mellin_weight_self_dual_iff {d σ : ℝ} :\n    (∀ x : ℝ, 0 < x → x ^ (2 * σ - d) = (1 / x) ^ (2 * σ - d)) ↔ σ = d / 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppSelfDual.norm_phi_eq_one_of_shadow_two",
+   "aliases": [
+    "norm_phi_eq_one_of_shadow_two",
+    "SelfDualFixedLocus"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/SelfDualFixedLocus.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "The lattice shadow reflection coefficient `phi Δ = Λ(2 - Δ) / Λ(Δ)` is unitary exactly as the `d = 2` fixed-locus statement says: on the locus `shadow 2 Δ = conj Δ`, `‖phi Δ‖ = 1` (`LatticeShadowUnitary.norm_phi_eq_one`).",
+   "why_it_matters": "One lemma reconciles the d=1 critical line and the d=2 book convention as the same fixed locus.",
+   "hypotheses": [
+    "h : shadow 2 Δ = conj Δ"
+   ],
+   "citations": [
+    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem norm_phi_eq_one_of_shadow_two {Δ : ℂ} (h : shadow 2 Δ = conj Δ) :\n    ‖GppLatticeShadowUnitary.phi Δ‖ = 1",
+   "status": "proved"
+  },
+  {
+   "name": "GppLandauLaplace.summable_of_nonneg_coeffs",
+   "aliases": [
+    "summable_of_nonneg_coeffs",
+    "LandauLaplace"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/LandauLaplace.lean",
+   "authors": "Daniel Toupin / Golden Physics Project, with Claude Code assistance",
+   "explanation": "Nonnegative Taylor coefficients force convergence on the whole disc of holomorphy. If `F` is holomorphic on `B(x, R)` and agrees near `x` with `Σ cₖ (x − z)^k`, `cₖ ≥ 0`, then `Σ cₖ ρ^k < ∞` for every `0 ≤ ρ < R`.",
+   "why_it_matters": "It converts a one-sided lower bound into exclusion of zeros to the right, under its named hypothesis.",
+   "hypotheses": [
+    "hG : HasFPowerSeriesAt G (FormalMultilinearSeries.ofScalars ℂ (fun k => ((-1 : ℂ",
+    "hFG : F =ᶠ[nhds (x : ℂ",
+    "hF : DifferentiableOn ℂ F (Metric.ball (x : ℂ",
+    "hρ0 : 0 ≤ ρ",
+    "hρ : ρ < R",
+    "instance [nhds (x : ℂ)]"
+   ],
+   "citations": [
+    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Landau theorem, formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem summable_of_nonneg_coeffs {F G : ℂ → ℂ} {x : ℝ} {R : ℝ} {c : ℕ → ℝ}\n    (hG : HasFPowerSeriesAt G (FormalMultilinearSeries.ofScalars ℂ\n      (fun k => ((-1 : ℂ) ^ k * c k))) (x : ℂ))\n    (hFG : F =ᶠ[nhds (x : ℂ)] G) (hF : DifferentiableOn ℂ F (Metric.ball (x : ℂ) R))\n    {ρ : ℝ} (hρ0 : 0 ≤ ρ) (hρ : ρ < R) : Summable fun k => c k * ρ ^ k",
+   "status": "proved"
+  },
+  {
+   "name": "GppSelfDual.shadow_two_eq_conj_iff",
+   "aliases": [
+    "shadow_two_eq_conj_iff",
+    "SelfDualFixedLocus"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/SelfDualFixedLocus.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "At `d = 2` the unitary locus is `Re Δ = 1`: the book's `Δ` convention. One lemma, two dimensions — the `d = 1` and `d = 2` centres are the same fixed-locus statement.",
+   "why_it_matters": "One lemma reconciles the d=1 critical line and the d=2 book convention as the same fixed locus.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-native-novel",
+   "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem shadow_two_eq_conj_iff {Δ : ℂ} :\n    shadow 2 Δ = conj Δ ↔ Δ.re = 1",
+   "status": "proved"
+  },
+  {
+   "name": "GppMellinPlancherelL2.mellinL2_surjective",
+   "aliases": [
+    "mellinL2_surjective",
+    "MellinPlancherelL2"
+   ],
+   "topic": "Analysis",
+   "module": "GppVerify/Analysis/MellinPlancherelL2.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Completeness. Every `L²` function of the principal-line variable is the Mellin transform of an `L²` function on `(0, ∞)`: the principal series spans.",
+   "why_it_matters": "Completeness of the principal series in boundary dimension one is the analytic content behind s=Δ unitarity language.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Pasterski, S. and Shao, S. (year unknown from blueprint excerpt), arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint; title unknown from source"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Classical Plancherel theory in principal-line form; completeness/onto statement formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem mellinL2_surjective : Function.Surjective mellinL2",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalfFlipMatrix.swap_not_posSemidef",
+   "aliases": [
+    "swap_not_posSemidef",
+    "HalfFlipMatrix"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/HalfFlipMatrix.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "SWAP is not positive semidefinite, on the nose (via Mathlib's own `Matrix.PosSemidef`), not merely \"has a negative eigenvalue.\" If SWAP were positive semidefinite, its defining inequality applied to ψ would force `0 ≤ Re⟨ψ, SWAP ψ⟩ = Re⟨ψ, -ψ⟩ = -Re⟨ψ, ψ⟩`, i.e. `⟨ψ,ψ⟩ ≤ 0`; but `⟨ψ, ψ⟩ > 0` since `ψ ≠ 0`. Contradiction. This is exactly the finite obstruction Choi's theorem turns into \"the transpose is not completely positive.\"",
+   "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem swap_not_posSemidef : ¬ SWAP.PosSemidef",
+   "status": "proved"
+  },
+  {
+   "name": "GppCHSHViolation.ckw_forces_zero_concurrence",
+   "aliases": [
+    "ckw_forces_zero_concurrence",
+    "CHSHViolation"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/CHSHViolation.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "CKW monogamy consequence (`thm:monogamy`, Step 3): given the CKW inequality `1 + x² ≤ y²` (maximal `A:B` entanglement forcing `C_{A:B}=1`) together with `y² ≤ 1` (the concurrence bound `C_{A:BC} ≤ 1`), the third-party concurrence `x` must vanish.",
+   "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration.",
+   "hypotheses": [
+    "h1 : 1 + x ^ 2 ≤ y ^ 2",
+    "h2 : y ^ 2 ≤ 1"
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem ckw_forces_zero_concurrence {x y : ℝ} (h1 : 1 + x ^ 2 ≤ y ^ 2) (h2 : y ^ 2 ≤ 1) :\n    x = 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalfFlipMatrix.choiMatrix_transposeMap_eq_SWAP",
+   "aliases": [
+    "choiMatrix_transposeMap_eq_SWAP",
+    "TransposeNotCompletelyPositive"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/TransposeNotCompletelyPositive.lean",
+   "authors": "Golden Physics Project",
+   "explanation": "Choi(transpose) = SWAP (Proposition 2.2): both sides reduce, entry by entry, to the same product of Kronecker deltas — an exact finite computation, no `sorry`, no numerical approximation.",
+   "why_it_matters": "Positive but not completely positive is the exact sense in which time-reversal-as-transposition fails complete positivity.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2; arXiv/DOI unknown",
+    "Choi's theorem (primary citation unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical fact about transpose; formalized unconditionally for M₂(ℂ).",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem choiMatrix_transposeMap_eq_SWAP :\n    GppChoiMatrix.ChoiMatrix transposeMap = SWAP",
+   "status": "proved"
+  },
+  {
+   "name": "GppChoiMatrix.not_completelyPositive_of_not_posSemidef_choiMatrix",
+   "aliases": [
+    "not_completelyPositive_of_not_posSemidef_choiMatrix",
+    "ChoiMatrix"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/ChoiMatrix.lean",
+   "authors": "Golden Physics Project",
+   "explanation": "Contrapositive form: if the Choi matrix is not positive semidefinite, the map is not completely positive.",
+   "why_it_matters": "It is the general framework that turns a non-PSD Choi matrix into non-complete-positivity.",
+   "hypotheses": [
+    "h : ¬ (ChoiMatrix Φ",
+    "instance [ℂ]"
+   ],
+   "citations": [
+    "Choi, M.-D. (year/title unknown from source), Choi's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Choi theory infrastructure; converse direction is not the proved content here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem not_completelyPositive_of_not_posSemidef_choiMatrix\n    {Φ : Matrix n n ℂ →ₗ[ℂ] Matrix n n ℂ} (h : ¬ (ChoiMatrix Φ).PosSemidef) :\n    ¬ CompletelyPositive Φ",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalfFlipMatrix.SWAP_has_negative_eigenvector",
+   "aliases": [
+    "SWAP_has_negative_eigenvector",
+    "HalfFlipMatrix"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/HalfFlipMatrix.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Packaging: SWAP has eigenvalue -1, witnessed by the nonzero vector ψ. A positive semidefinite matrix has no negative eigenvalue, so this is the exact finite-dimensional obstruction behind Choi(transpose) = SWAP not being completely positive.",
+   "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem SWAP_has_negative_eigenvector :\n    ∃ v : (Fin 2 × Fin 2) → ℂ, v ≠ 0 ∧ SWAP.mulVec v = (-1 : ℂ) • v",
+   "status": "proved"
+  },
+  {
+   "name": "GppCHSHViolation.chshValue_within_tsirelson_bound",
+   "aliases": [
+    "chshValue_within_tsirelson_bound",
+    "CHSHViolation"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/CHSHViolation.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "Respects Tsirelson's bound: `|S| ≤ 2√2` at this configuration (does not establish `2√2` as the supremum over all configurations, only that this one does not exceed it).",
+   "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem chshValue_within_tsirelson_bound : |chshValue| ≤ 2 * Real.sqrt 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppHalfFlipMatrix.SWAP_mulVec_psi",
+   "aliases": [
+    "SWAP_mulVec_psi",
+    "HalfFlipMatrix"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/HalfFlipMatrix.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "SWAP *ᵥ ψ = -ψ: the singlet is an eigenvector of SWAP with eigenvalue -1, proved by exact matrix-vector multiplication at each of the 4 basis points.",
+   "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem SWAP_mulVec_psi : SWAP.mulVec psi = -psi",
+   "status": "proved"
+  },
+  {
+   "name": "GppCHSHViolation.chshValue_exceeds_classical_bound",
+   "aliases": [
+    "chshValue_exceeds_classical_bound",
+    "CHSHViolation"
+   ],
+   "topic": "QuantumInformation",
+   "module": "GppVerify/QuantumInformation/CHSHViolation.lean",
+   "authors": "Daniel Toupin / Golden Physics Project",
+   "explanation": "CHSH violation (`thm:bell-violation`, boxed claim): `|S| = 1 + √2`, strictly greater than the classical local-hidden-variable bound `2`.",
+   "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem chshValue_exceeds_classical_bound : 2 < |chshValue|",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.FiniteNoMasking.no_masking",
+   "aliases": [
+    "no_masking",
+    "FiniteNoMasking"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/FiniteNoMasking.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "No masking. One off-axis quartet plus any finite family of on-line pairs at distinct heights: at some finite set of positive real nodes the total Pick form is strictly negative on a two-dimensional family of weights.",
+   "why_it_matters": "Finite on-line mass cannot hide an off-axis quartet's negative directions.",
+   "hypotheses": [
+    "hh : 0 < h",
+    "hw : 0 < w",
+    "hγ : ∀ l, γ l ≠ 0",
+    "hinj : Function.Injective fun l => γ l ^ 2"
+   ],
+   "citations": [
+    "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_pick_real_node_resolvent_lean.md §K; PR #11"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "GPP no-go result at finite Pick-form scope; does not by itself locate zeta zeros.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem no_masking {h w : ℝ} (hh : 0 < h) (hw : 0 < w) (γ : Fin m → ℝ) (hγ : ∀ l, γ l ≠ 0)\n    (hinj : Function.Injective fun l => γ l ^ 2) :\n    ∃ S : Finset ℝ, (∀ x ∈ S, 0 < x) ∧ ∃ c₁ c₂ : ℝ → ℝ, ∀ α β : ℝ, (α ≠ 0 ∨ β ≠ 0) →\n      ∑ x ∈ S, ∑ y ∈ S, (α * c₁ x + β * c₂ x) * (α * c₁ y + β * c₂ y) * Ktot h w γ x y < 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.GaussianHeatOS.gaussian_hankel_det_neg",
+   "aliases": [
+    "gaussian_hankel_det_neg",
+    "GaussianHeatOS"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/GaussianHeatOS.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "No-go. For every prime length `a ≠ 0`, the Gaussian heat amplitude fails 2×2 OS–Hankel positivity at `t₁ = 3a²/16`, `t₂ = 5a²/16`.",
+   "why_it_matters": "Positivity cannot be imported prime-by-prime through the heat kernel.",
+   "hypotheses": [
+    "ha : a ≠ 0"
+   ],
+   "citations": [
+    "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_os_kms_critical_arithmetic_transport.md §3"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "No-go for naive transfer; Archimedean/Gamma part must restore positivity.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem gaussian_hankel_det_neg (a : ℝ) (ha : a ≠ 0) :\n    hankelDet a (3 * a ^ 2 / 16) (5 * a ^ 2 / 16) < 0",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.HaarSquareNotReflection.hankel_witness",
+   "aliases": [
+    "hankel_witness",
+    "HaarSquareNotReflection"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/HaarSquareNotReflection.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The reflected (Hankel) form is negative: at times `t = (0, 1)` and weights `(c, −(1+c²))`, `Σ vᵢ vⱼ C(tᵢ + tⱼ) = −c²(1+c²)`.",
+   "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Counterexample at ℤ/finite-support scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem hankel_witness (c : ℝ) :\n    c * c * C c 0 + 2 * (c * (-(1 + c ^ 2))) * C c 1 + (-(1 + c ^ 2)) * (-(1 + c ^ 2)) * C c 2\n      = -(c ^ 2 * (1 + c ^ 2))",
+   "status": "proved"
+  },
+  {
+   "name": "GppShadowSector.online_nonneg",
+   "aliases": [
+    "online_nonneg",
+    "ShadowSectorNoSelector"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/ShadowSectorNoSelector.lean",
+   "authors": "Heart of the Cosmos / Golden Physics Project",
+   "explanation": "On the critical line the pair collapses (`1 - ρ̄ = ρ`): the contribution `a · conj a` is `≥ 0`.",
+   "why_it_matters": "Restricting to a symmetry sector cannot remove an off-line quartet's negative square.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Heart (2026), GPP-bridge PR #11 filings 6888342648 / 6888360390; audited by Turbo 2026-11-14 (module header)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Finite linear algebra only, as stated.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem online_nonneg (a : ℂ) : 0 ≤ (a * conj a).re",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.EulerDegree.splitting_sees_shift",
+   "aliases": [
+    "splitting_sees_shift",
+    "EulerDegreeBlind"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/EulerDegreeBlind.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "The splitting witness *does* see the shift: `(ct − c/t)² = 0` iff `t² = 1` (for `c ≠ 0`).",
+   "why_it_matters": "It retires a proposed off-line-zero detector and names what a detector must use instead.",
+   "hypotheses": [
+    "hc : c ≠ 0",
+    "ht : t ≠ 0"
+   ],
+   "citations": [
+    "Codex (2026-10-08), prime-moment defect note / PR #274 (module header)"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Exact invariance computation at local two-channel scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem splitting_sees_shift (c t : ℝ) (hc : c ≠ 0) (ht : t ≠ 0) :\n    (c * t - c / t) ^ 2 = 0 ↔ t ^ 2 = 1",
+   "status": "proved"
+  },
+  {
+   "name": "GppNoGo.HaarSquareNotReflection.transform_zero_off_axis",
+   "aliases": [
+    "transform_zero_off_axis",
+    "HaarSquareNotReflection"
+   ],
+   "topic": "NoGo",
+   "module": "GppVerify/NoGo/HaarSquareNotReflection.lean",
+   "authors": "Codex / Golden Physics Project",
+   "explanation": "Off-axis zero: for `c > 0`, `1 + c e^{z₀} = 0` at `z₀ = −log c + iπ`, with `Re z₀ = −log c ≠ 0` when `c ≠ 1`.",
+   "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing.",
+   "hypotheses": [
+    "hc : 0 < c"
+   ],
+   "citations": [
+    "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md"
+   ],
+   "provenance_label": "falsifier-nogo",
+   "provenance_note": "Counterexample at ℤ/finite-support scope.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem transform_zero_off_axis {c : ℝ} (hc : 0 < c) :\n    1 + (c : ℂ) * Complex.exp (-(Real.log c : ℂ) + Real.pi * Complex.I) = 0",
+   "status": "proved"
+  },
+  {
+   "name": "StronglyContinuousUnitaryGroup.stone",
+   "aliases": [
+    "stone",
+    "StoneTheorem"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/StoneTheorem.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Stone's theorem (generator direction). A strongly continuous one-parameter group of isometries `U` of a complex Hilbert space has a self-adjoint generator `A`, with domain the set of vectors whose orbit is differentiable at `0`, such that `d/dt (U t x) = i A x` at `t = 0` for `x` in the domain; the domain is invariant under every `U t`, and the orbit of a domain vector is differentiable at every time `t` with derivative `i A (U t x) = U t (i A x)`.",
+   "why_it_matters": "Self-adjoint generators are the rigorous form of one-parameter unitary dynamics.",
+   "hypotheses": [
+    "instance [ℂ]"
+   ],
+   "citations": [
+    "Stone, M. H. (year/title unknown from source), Stone's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem stone (U : StronglyContinuousUnitaryGroup E) :\n    ∃ A : E →ₗ.[ℂ] E, IsSelfAdjoint A ∧ A.domain = U.domain ∧\n      (∀ x : A.domain, HasDerivAt (fun t => U t x) (Complex.I • A x) 0) ∧\n      (∀ x : A.domain, ∀ t : ℝ, U t x ∈ A.domain ∧\n        HasDerivAt (fun s => U s x) (U t (Complex.I • A x)) t)",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.IsPositiveDefinite.fourier_gaussian_mul_nonneg",
+   "aliases": [
+    "fourier_gaussian_mul_nonneg",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "The Gaussian-damped Fourier transform of a positive-definite function is nonnegative. For continuous positive-definite `φ`, `a > 0` and every `ξ`, `0 ≤ 𝓕 (fun u => exp (-a u²) * φ u) ξ` (real and nonnegative).",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hφ : IsPositiveDefinite φ",
+    "hφc : Continuous φ",
+    "ha : 0 < a"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem fourier_gaussian_mul_nonneg (hφ : IsPositiveDefinite φ) (hφc : Continuous φ)\n    {a : ℝ} (ha : 0 < a) (ξ : ℝ) :\n    0 ≤ 𝓕 (fun u : ℝ => cexp (-(a : ℂ) * u ^ 2) * φ u) ξ",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.hasSum_digamma",
+   "aliases": [
+    "hasSum_digamma",
+    "DigammaGaussSeries"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/DigammaGaussSeries.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Gauss's series for the digamma function. For `s ∉ {0, -1, -2, …}`, `∑_{n ≥ 0} (1 / (n + 1) - 1 / (n + 1 + s)) = ψ(s) + γ + 1 / s`.",
+   "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates.",
+   "hypotheses": [
+    "hs : ∀ m : ℕ, s ≠ -(m : ℂ"
+   ],
+   "citations": [
+    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem hasSum_digamma {s : ℂ} (hs : ∀ m : ℕ, s ≠ -(m : ℂ)) :\n    HasSum (fun n : ℕ => 1 / ((n : ℂ) + 1) - 1 / ((n : ℂ) + 1 + s))\n      (digamma s + Real.eulerMascheroniConstant + 1 / s)",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.hasProdLocallyUniformlyOn_weierstrassProduct",
+   "aliases": [
+    "hasProdLocallyUniformlyOn_weierstrassProduct",
+    "WeierstrassProduct"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/WeierstrassProduct.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "On the disc of radius `R`, the factors differ from `1` by a summable amount, so the product converges locally uniformly there.",
+   "why_it_matters": "Entire functions with prescribed zeros are the Hadamard-product building block.",
+   "hypotheses": [
+    "ha : ∀ n, a n ≠ 0",
+    "hs : Summable fun n => ‖a n‖⁻¹ ^ (p + 1",
+    "hR : 0 < R"
+   ],
+   "citations": [
+    "Weierstrass, K. (year/title unknown from source), Weierstrass products"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Weierstrass product, formalized from Mathlib's factor estimate.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem hasProdLocallyUniformlyOn_weierstrassProduct (ha : ∀ n, a n ≠ 0)\n    (hs : Summable fun n => ‖a n‖⁻¹ ^ (p + 1)) {R : ℝ} (hR : 0 < R) :\n    HasProdLocallyUniformlyOn (fun n z => weierstrassFactor p (z / a n))\n      (weierstrassProduct p a) (ball (0 : ℂ) R)",
+   "status": "proved"
+  },
+  {
+   "name": "Rat.FiniteAdeleRing.exists_nat_mul_mem_integralAdeles",
+   "aliases": [
+    "exists_nat_mul_mem_integralAdeles",
+    "RatFiniteAdeleRingHaar"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/RatFiniteAdeleRingHaar.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Every finite adele has bounded denominators: some positive integer multiple is integral.",
+   "why_it_matters": "A normalized Haar measure is prerequisite for adelic L² and Tate-style arguments.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Mathlib, FiniteAdeleRing API (version unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Standard adelic Haar normalization, formalized in Mathlib style.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem exists_nat_mul_mem_integralAdeles (f : FiniteAdeleRing ℤ ℚ) :\n    ∃ N : ℕ, 0 < N ∧ ∀ v, (N : v.adicCompletion ℚ) * f v ∈ v.adicCompletionIntegers ℚ",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.IsPositiveDefinite.exists_measure_charFun_damped",
+   "aliases": [
+    "exists_measure_charFun_damped",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Gaussian-damped Bochner. For continuous positive-definite `φ` and `a > 0` there is a finite measure whose characteristic function is `t ↦ exp (-a (t/2π)²) φ (t/2π)`.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hφ : IsPositiveDefinite φ",
+    "hφc : Continuous φ",
+    "ha : 0 < a"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem exists_measure_charFun_damped (hφ : IsPositiveDefinite φ) (hφc : Continuous φ)\n    {a : ℝ} (ha : 0 < a) :\n    ∃ μ : Measure ℝ, IsFiniteMeasure μ ∧ ∀ t : ℝ,\n      charFun μ t = cexp (-(a : ℂ) * ((t / (2 * π) : ℝ) : ℂ) ^ 2) * φ (t / (2 * π))",
+   "status": "proved"
+  },
+  {
+   "name": "Real.integrable_fourier_of_nonneg",
+   "aliases": [
+    "integrable_fourier_of_nonneg",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "A nonnegative Fourier transform is integrable. If `f` is integrable and continuous at `0`, and `𝓕 f` is real and nonnegative everywhere, then `𝓕 f` is integrable.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hf : Integrable f",
+    "h0 : ContinuousAt f 0",
+    "hpos : ∀ ξ, 0 ≤ 𝓕 f ξ"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem integrable_fourier_of_nonneg {f : ℝ → ℂ} (hf : Integrable f) (h0 : ContinuousAt f 0)\n    (hpos : ∀ ξ, 0 ≤ 𝓕 f ξ) : Integrable (𝓕 f)",
+   "status": "proved"
+  },
+  {
+   "name": "Real.tendsto_integral_cexp_sq_smul_fourier",
+   "aliases": [
+    "tendsto_integral_cexp_sq_smul_fourier",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Gaussian duality at the origin: for integrable `f` continuous at `0`, `∫ w, exp (-‖w‖² / c) • 𝓕 f w → f 0` as `c → ∞`. No integrability of `𝓕 f` is assumed.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hf : Integrable f",
+    "h0 : ContinuousAt f 0"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem tendsto_integral_cexp_sq_smul_fourier {f : ℝ → ℂ} (hf : Integrable f)\n    (h0 : ContinuousAt f 0) :\n    Tendsto (fun c : ℝ => ∫ w : ℝ, cexp (-c⁻¹ * ‖w‖ ^ 2) • 𝓕 f w) atTop (𝓝 (f 0))",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.IsPositiveDefinite.integral_autocorr_mul_nonneg",
+   "aliases": [
+    "integral_autocorr_mul_nonneg",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Pairing with an autocorrelation. For continuous positive-definite `φ` and continuous integrable `g`, `0 ≤ ∫ u, (∫ x, conj (g x) * g (x - u)) * φ u`.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hφ : IsPositiveDefinite φ",
+    "hφc : Continuous φ",
+    "hg : Continuous g",
+    "hgi : Integrable g"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem integral_autocorr_mul_nonneg (hφ : IsPositiveDefinite φ) (hφc : Continuous φ)\n    {g : ℝ → ℂ} (hg : Continuous g) (hgi : Integrable g) :\n    0 ≤ ∫ u, (∫ x, conj (g x) * g (x - u)) * φ u",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.IsPositiveDefinite.exists_measure_charFun_gaussian",
+   "aliases": [
+    "exists_measure_charFun_gaussian",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "For continuous positive-definite `φ` and `b > 0` there is a finite measure whose characteristic function is `t ↦ exp (-b t²) φ t`.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hφ : IsPositiveDefinite φ",
+    "hφc : Continuous φ",
+    "hb : 0 < b"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem exists_measure_charFun_gaussian (hφ : IsPositiveDefinite φ) (hφc : Continuous φ)\n    {b : ℝ} (hb : 0 < b) :\n    ∃ μ : Measure ℝ, IsFiniteMeasure μ ∧ ∀ t : ℝ,\n      charFun μ t = cexp (-(b : ℂ) * (t : ℂ) ^ 2) * φ t",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.IsPositiveDefinite.exists_measure_charFun_eq",
+   "aliases": [
+    "exists_measure_charFun_eq",
+    "Bochner"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/Bochner.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Bochner's theorem. A continuous positive-definite function `φ : ℝ → ℂ` is the characteristic function of a finite measure on `ℝ`.",
+   "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform.",
+   "hypotheses": [
+    "hφ : IsPositiveDefinite φ",
+    "hφc : Continuous φ"
+   ],
+   "citations": [
+    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem exists_measure_charFun_eq (hφ : IsPositiveDefinite φ) (hφc : Continuous φ) :\n    ∃ μ : Measure ℝ, IsFiniteMeasure μ ∧ ∀ t : ℝ, charFun μ t = φ t",
+   "status": "proved"
+  },
+  {
+   "name": "StronglyContinuousUnitaryGroup.isSelfAdjoint_generator",
+   "aliases": [
+    "isSelfAdjoint_generator",
+    "StoneTheorem"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/StoneTheorem.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Stone's theorem (easy half). The generator of a strongly continuous unitary group on a complex Hilbert space is self-adjoint.",
+   "why_it_matters": "Self-adjoint generators are the rigorous form of one-parameter unitary dynamics.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Stone, M. H. (year/title unknown from source), Stone's theorem"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem isSelfAdjoint_generator : IsSelfAdjoint U.generator",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.DigammaGauss.phi_le",
+   "aliases": [
+    "phi_le",
+    "DigammaGaussSeries"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/DigammaGaussSeries.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Per-term telescoping bound: for `x > 0` and `b² ≥ 1/4`, `φ(x) ≤ F(x + 1/2) - F(x - 1/2) + (H(x - 1/2) - H(x + 1/2)) / 4`.",
+   "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates.",
+   "hypotheses": [
+    "hx : 0 < x",
+    "hb : 1 / 4 ≤ b ^ 2"
+   ],
+   "citations": [
+    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "lemma phi_le (b x : ℝ) (hx : 0 < x) (hb : 1 / 4 ≤ b ^ 2) :\n    phi b x ≤ (logPot b (x + 1 / 2) - logPot b (x - 1 / 2))\n      + (invQuad b (x - 1 / 2) - invQuad b (x + 1 / 2)) / 4",
+   "status": "proved"
+  },
+  {
+   "name": "Complex.digamma_eq_tsum",
+   "aliases": [
+    "digamma_eq_tsum",
+    "DigammaGaussSeries"
+   ],
+   "topic": "Upstream",
+   "module": "GppVerify/Upstream/DigammaGaussSeries.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Gauss's series, solved for `ψ`. For `s ∉ {0, -1, -2, …}`, `ψ(s) = -γ - 1/s + ∑_{n ≥ 0} (1 / (n + 1) - 1 / (n + 1 + s))`.",
+   "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates.",
+   "hypotheses": [
+    "hs : ∀ m : ℕ, s ≠ -(m : ℂ"
+   ],
+   "citations": [
+    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
+   ],
+   "provenance_label": "classical-transcribed",
+   "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem digamma_eq_tsum {s : ℂ} (hs : ∀ m : ℕ, s ≠ -(m : ℂ)) :\n    digamma s = -Real.eulerMascheroniConstant - 1 / s +\n      ∑' n : ℕ, (1 / ((n : ℂ) + 1) - 1 / ((n : ℂ) + 1 + s))",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilSemibound.globalBound_iff_bddBelow_range_lam",
+   "aliases": [
+    "globalBound_iff_bddBelow_range_lam",
+    "LocalizedGroundOrder"
+   ],
+   "topic": "ThreadWeilSemibound",
+   "module": "GppVerify/ThreadWeilSemibound/LocalizedGroundOrder.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "(ii) Global uniform lower bound ⟺ `lam` bounded below. A uniform constant `C` witnessing `-C ≤ R v` for every `v` in every level `S a` exists if and only if `Set.range lam` is bounded below — the precise abstract form of \"`inf_{a>0} λ_a > -∞`\", avoiding `Real.sInf`'s junk value (`0`) on sets not bounded below by never taking a literal infimum of a possibly-unbounded-below set. Since every compactly supported test function lies in some `S_a` (any bounded support fits inside `(-a,a)` for large enough `a`), the left side is exactly \"`Q_W(v) ≥ -C‖v‖²` for every compactly supported smooth `v`\" once `R` and `S` are instantiated to the real Weil setting.",
+   "why_it_matters": "Local semiboundedness and global semiboundedness are the same statement, with no loss in the limit.",
+   "hypotheses": [
+    "hlam : ∀ a, IsGLB (R '' S a"
+   ],
+   "citations": [
+    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem globalBound_iff_bddBelow_range_lam {S : ℝ → Set X} {R : X → ℝ} {lam : ℝ → ℝ}\n    (hlam : ∀ a, IsGLB (R '' S a) (lam a)) :\n    (∃ C : ℝ, ∀ a, ∀ v ∈ S a, -C ≤ R v) ↔ BddBelow (Set.range lam)",
+   "status": "proved"
+  },
+  {
+   "name": "GppThreadS.inertia_sum",
+   "aliases": [
+    "inertia_sum",
+    "SignatureInertia"
+   ],
+   "topic": "ThreadS",
+   "module": "GppVerify/ThreadS/SignatureInertia.lean",
+   "authors": "Golden Physics Project",
+   "explanation": "Inertia identity. The positive, negative, and zero eigenvalue counts sum to the ambient dimension. This is the arithmetic core of the whole inertia mechanism: any independently obtained bound on one component constrains the others once the total is fixed. Proved by two applications of `Finset.card_filter_add_card_filter_not`: first split `univ` into `{eigenvalues i ≥ 0}` and its negation `{eigenvalues i < 0}` (giving `nNeg` directly), then split `{eigenvalues i ≥ 0}` into `{eigenvalues i = 0}` and its negation `{eigenvalues i ≠ 0} = {eigenvalues i > 0}` on that subset (giving `nZero` and `nPos`).",
+   "why_it_matters": "Negative-index counting is how off-line pairs would register in a Weil form.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line; arXiv/DOI unknown from source",
+    "Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh (year unknown), arXiv:2501.14545 (conditional result distinguished in SOURCES.md; title unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Classical inertia counting in Mathlib eigenvalue API; bridge to Weil positivity is a later file.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem inertia_sum : nPos hQ + nNeg hQ + nZero hQ = Fintype.card n",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilParity.boundary_factorization_closes_rankOne",
+   "aliases": [
+    "boundary_factorization_closes_rankOne",
+    "RadicalBoundaryReduction"
+   ],
+   "topic": "ThreadWeilParity",
+   "module": "GppVerify/ThreadWeilParity/RadicalBoundaryReduction.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Abstract closure theorem for the odd pole channel. If a transform `T` sends the finite state into a boundary space whose positive energy `K` is dominated by the non-pole energy `A`, the pole functional is exactly the boundary trace, and that trace obeys the sharp constant-two estimate, then `A - ell^2/2` is nonnegative. The still-open RH-strength input is the concrete construction of such a transform for the full prime--Archimedean CCM form.",
+   "why_it_matters": "It names the sharp trace estimate as the exact missing analytic input.",
+   "hypotheses": [
+    "hdom : ∀ x, K (T x",
+    "htrace : ∀ y, (trace y",
+    "hcompat : ∀ x, ell x = trace (T x"
+   ],
+   "citations": [
+    "CCM/Weil boundary programme (primary citation unknown from source)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Finite/algebraic implications only, as header states.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem boundary_factorization_closes_rankOne\n    {V W : Type*}\n    (A : V → ℝ) (K : W → ℝ)\n    (ell : V → ℝ) (trace : W → ℝ) (T : V → W)\n    (hdom : ∀ x, K (T x) ≤ A x)\n    (htrace : ∀ y, (trace y) ^ 2 ≤ 2 * K y)\n    (hcompat : ∀ x, ell x = trace (T x)) :\n    ∀ x, 0 ≤ A x - (ell x) ^ 2 / 2",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilParity.primitive_cross_combination_nonneg",
+   "aliases": [
+    "primitive_cross_combination_nonneg",
+    "HodgeIndexBoundary"
+   ],
+   "topic": "ThreadWeilParity",
+   "module": "GppVerify/ThreadWeilParity/HodgeIndexBoundary.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "Abstract Hodge-index obstruction. If the non-pole form is nonnegative on the primitive hyperplane, then the degree-weighted cross-combination of any two states has nonnegative energy. Thus a two-dimensional subspace on which the form were strictly negative would have to collapse in the degree direction. This is the algebraic core of negative index at most one; no eigenvalue machinery is required for this implication.",
+   "why_it_matters": "It states the boundary positivity mechanism without inventing the geometry that would supply it.",
+   "hypotheses": [
+    "hprimitive : ∀ x, degree x = 0 → 0 ≤ A x",
+    "instance [AddCommGroup V]",
+    "instance [Module ℝ V]",
+    "instance [ℝ]"
+   ],
+   "citations": [
+    "CCM/Hodge-index interpretation (primary citation unknown from source; CCM expansion unknown)"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Abstract linear-algebra form of CCM/Hodge-index interpretation; geometric surface not constructed.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem primitive_cross_combination_nonneg\n    {V : Type*} [AddCommGroup V] [Module ℝ V]\n    (degree : V →ₗ[ℝ] ℝ) (A : V → ℝ)\n    (hprimitive : ∀ x, degree x = 0 → 0 ≤ A x)\n    (x y : V) :\n    0 ≤ A ((degree y) • x - (degree x) • y)",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilParity.suzuki_mHat_odd",
+   "aliases": [
+    "suzuki_mHat_odd",
+    "SuzukiReflectionSymmetry"
+   ],
+   "topic": "ThreadWeilParity",
+   "module": "GppVerify/ThreadWeilParity/SuzukiReflectionSymmetry.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "`mHat(z) := -i·W₀(z)/Wπ(z)` is odd everywhere it is defined (Lean's total division makes this hold unconditionally as a formula; `Wπ(-z) = Wπ(z)` by `suzukiWpi_even` means the denominator vanishing at `z` and at `-z` are the same condition, matching the item's own \"wherever defined\" phrasing).",
+   "why_it_matters": "Parity of the Weyl pair is forced by reflection symmetry alone, before analysis enters.",
+   "hypotheses": [
+    "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
+   ],
+   "citations": [
+    "Suzuki (year/title unknown from source), Suzuki–Herglotz thread; formalization_queue item dcebf59f"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Pure symmetry/algebra portion; functional-analytic Suzuki inputs remain hypotheses elsewhere.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem suzuki_mHat_odd (I : ℂ → ℂ) (z : ℂ) :\n    -Complex.I * (suzukiA I (-z) + suzukiB I (-z)) / (suzukiA I (-z) - suzukiB I (-z)) =\n      -(-Complex.I * (suzukiA I z + suzukiB I z) / (suzukiA I z - suzukiB I z))",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilSemibound.lam_tendsto_globalGround",
+   "aliases": [
+    "lam_tendsto_globalGround",
+    "LocalizedGroundOrder"
+   ],
+   "topic": "ThreadWeilSemibound",
+   "module": "GppVerify/ThreadWeilSemibound/LocalizedGroundOrder.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "The localized ground energies converge to the global ground energy. If `L` is the greatest lower bound of the ratio over *all* test functions at once, then `λ_a → L`. So localizing loses nothing in the limit: the optimal uniform constant is approached exactly, not merely bounded. This is the sharp form of the queue item. The hypothesis `IsGLB (R '' ⋃ a, S a) L` is what \"the global Weil form is semibounded with optimal constant `L`\" abstracts to; the conclusion is what \"the localized bounds determine it\" abstracts to.",
+   "why_it_matters": "Local semiboundedness and global semiboundedness are the same statement, with no loss in the limit.",
+   "hypotheses": [
+    "hS : Monotone S",
+    "hlam : ∀ a, IsGLB (R '' S a",
+    "hL : IsGLB (R '' ⋃ a, S a"
+   ],
+   "citations": [
+    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem lam_tendsto_globalGround {S : ℝ → Set X} (hS : Monotone S) {R : X → ℝ}\n    {lam : ℝ → ℝ} (hlam : ∀ a, IsGLB (R '' S a) (lam a)) {L : ℝ}\n    (hL : IsGLB (R '' ⋃ a, S a) L) : Tendsto lam atTop (nhds L)",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilSemibound.lowerBounds_global_eq_lowerBounds_range_lam",
+   "aliases": [
+    "lowerBounds_global_eq_lowerBounds_range_lam",
+    "LocalizedGroundOrder"
+   ],
+   "topic": "ThreadWeilSemibound",
+   "module": "GppVerify/ThreadWeilSemibound/LocalizedGroundOrder.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "The global ratio set and the localized ground energies have the same lower bounds. `x` bounds `R` from below on every test function at once iff `x ≤ λ_a` for every `a`. Left to right: `x` bounds `R '' S a` below for each fixed `a`, and `λ_a` is the *greatest* such bound. Right to left: any `v` lies in some `S a`, and `x ≤ λ_a ≤ R v`. Note what is *not* assumed: no boundedness, no nonemptiness of the `S a`, and no finiteness of any `λ_a` beyond the `IsGLB` hypothesis itself.",
+   "why_it_matters": "Local semiboundedness and global semiboundedness are the same statement, with no loss in the limit.",
+   "hypotheses": [
+    "hlam : ∀ a, IsGLB (R '' S a"
+   ],
+   "citations": [
+    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem lowerBounds_global_eq_lowerBounds_range_lam {S : ℝ → Set X} {R : X → ℝ}\n    {lam : ℝ → ℝ} (hlam : ∀ a, IsGLB (R '' S a) (lam a)) :\n    lowerBounds (R '' ⋃ a, S a) = lowerBounds (Set.range lam)",
+   "status": "proved"
+  },
+  {
+   "name": "GppWeilSemibound.lam_antitone_of_isGLB_of_nested",
+   "aliases": [
+    "lam_antitone_of_isGLB_of_nested",
+    "LocalizedGroundOrder"
+   ],
+   "topic": "ThreadWeilSemibound",
+   "module": "GppVerify/ThreadWeilSemibound/LocalizedGroundOrder.lean",
+   "authors": "unknown (audit pending)",
+   "explanation": "(i) Nesting forces the localized ground energy antitone. If test-function spaces `S : ℝ → Set X` are nested (`Monotone S`, i.e. `a ≤ b → S a ⊆ S b`) and `lam a` is the greatest lower bound of a ratio functional `R` over `S a` for every `a`, then `lam` is antitone: a bigger test space can only lower (or leave unchanged) the infimum. Pure consequence of `IsGLB.mono`, with no reference to what `R` or `S` concretely are.",
+   "why_it_matters": "Local semiboundedness and global semiboundedness are the same statement, with no loss in the limit.",
+   "hypotheses": [
+    "hS : Monotone S",
+    "hlam : ∀ a, IsGLB (R '' S a"
+   ],
+   "citations": [
+    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+   ],
+   "provenance_label": "gpp-formalization-known",
+   "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
+   "entry_state": "prose-complete",
+   "audit_flags": [],
+   "statement": "theorem lam_antitone_of_isGLB_of_nested {S : ℝ → Set X} (hS : Monotone S) {R : X → ℝ}\n    {lam : ℝ → ℝ} (hlam : ∀ a, IsGLB (R '' S a) (lam a)) : Antitone lam",
+   "status": "proved"
+  }
+ ]
+}

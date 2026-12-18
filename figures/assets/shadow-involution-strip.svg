@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="545" viewBox="0 0 780 545" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">The shadow involution and its fixed line</title>
+<desc id="fig-desc">Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter,
+         Helvetica, Arial, sans-serif; fill: #1c1e22; }
+  .muted { fill: #555b64; }
+  .small { font-size: 13px; }
+  .label { font-size: 15px; }
+  .strong { font-size: 15px; font-weight: 650; }
+  .title { font-size: 20px; font-weight: 700; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .axis { stroke: #8a8f98; stroke-width: 1.2; }
+  .grid { stroke: #8a8f98; stroke-width: 0.7; opacity: 0.45; }
+  .gold { stroke: #D99A16; fill: none; }
+  .gold-fill { fill: #D99A16; }
+  .wash { fill: #D99A16; opacity: 0.10; }
+  .wash2 { fill: #8a8f98; opacity: 0.10; }
+  .box { fill: #8a8f98; fill-opacity: 0.08; stroke: #8a8f98; stroke-width: 1.1; }
+  .edge { stroke: #8a8f98; stroke-width: 1.4; fill: none; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e8e6e1; }
+    .muted { fill: #a7adb8; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99A16"/></marker><marker id="arrow-grey" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8f98"/></marker></defs>
+<text x="40.0" y="44.0" class="title" text-anchor="start" >The shadow involution  s ↦ 1 − s</text>
+<text x="40.0" y="70.0" class="small muted" text-anchor="start" >Exact coordinate diagram at d = 1. The strip 0 &lt; Re s &lt; 1 is shaded.</text>
+<rect x="215.6" y="105.0" width="358.8" height="365.0" class="wash"/>
+<line x1="55.0" y1="287.5" x2="725.0" y2="287.5" class="axis" marker-end="url(#arrow-grey)"/>
+<line x1="215.6" y1="488.0" x2="215.6" y2="87.0" class="axis" marker-end="url(#arrow-grey)"/>
+<text x="728.0" y="292.5" class="label" text-anchor="start" >Re s</text>
+<text x="225.6" y="81.0" class="label" text-anchor="start" >Im s</text>
+<line x1="215.6" y1="281.5" x2="215.6" y2="293.5" class="axis" />
+<text x="215.6" y="504.0" class="small muted" text-anchor="middle" >0</text>
+<line x1="395.0" y1="281.5" x2="395.0" y2="293.5" class="axis" />
+<text x="395.0" y="504.0" class="small muted" text-anchor="middle" >1/2</text>
+<line x1="574.4" y1="281.5" x2="574.4" y2="293.5" class="axis" />
+<text x="574.4" y="504.0" class="small muted" text-anchor="middle" >1</text>
+<line x1="395.0" y1="97.0" x2="395.0" y2="478.0" class="gold" stroke-width="3"/>
+<text x="407.0" y="121.0" class="strong" text-anchor="start" >fixed line Re s = 1/2</text>
+<text x="407.0" y="143.0" class="small muted" text-anchor="start" >fixed as a set: 1/2 + it ↦ 1/2 − it</text>
+<text x="305.3" y="121.0" class="label" text-anchor="middle" >Re s &lt; 1/2</text>
+<text x="484.7" y="456.0" class="label" text-anchor="middle" >Re s &gt; 1/2</text>
+<line x1="294.5" y1="173.6" x2="495.5" y2="401.4" class="grid" stroke-dasharray="4 4"/>
+<circle cx="294.5" cy="173.6" r="5.0" class="gold-fill" stroke="#D99A16"/>
+<circle cx="495.5" cy="401.4" r="5.0" class="gold-fill" stroke="#D99A16"/>
+<text x="282.5" y="163.6" class="strong" text-anchor="end" >s</text>
+<text x="507.5" y="419.4" class="strong" text-anchor="start" >1 − s</text>
+<circle cx="395.0" cy="287.5" r="4.5" class="gold-fill" stroke="#D99A16"/>
+<text x="407.0" y="275.5" class="small muted" text-anchor="start" >centre 1/2</text>
+<path d="M 304.5 165.6 A 151.9 151.9 0 0 1 425.1 436.4" class="gold" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="120.0" y="150.0" class="label" text-anchor="start" >the shadow is the half-turn</text>
+<text x="120.0" y="172.0" class="label" text-anchor="start" >about the centre 1/2</text>
+<line x1="337.6" y1="348.8" x2="452.4" y2="226.2" class="grid" stroke-dasharray="4 4"/>
+<circle cx="337.6" cy="348.8" r="4.0" class="gold-fill" stroke="#D99A16"/>
+<circle cx="452.4" cy="226.2" r="4.0" class="gold-fill" stroke="#D99A16"/>
+<text x="40.0" y="528.0" class="small muted" text-anchor="start" >Source: coordinate algebra for s ↦ 1−s at d = 1. GPPVerify pinned commit 29eb87b7.</text>
+</svg>

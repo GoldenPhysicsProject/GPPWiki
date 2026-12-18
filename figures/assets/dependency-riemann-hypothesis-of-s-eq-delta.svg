@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="762" viewBox="0 0 1020 762" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Direct dependencies of riemannHypothesis_of_s_eq_delta</title>
+<desc id="fig-desc">Dependency graph with 6 dependency boxes on the left and the declaration riemannHypothesis_of_s_eq_delta on the right. An arrow runs from each dependency into the declaration, and each box is labelled with the declaration name, its namespace, its kind, and its status.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter,
+         Helvetica, Arial, sans-serif; fill: #1c1e22; }
+  .muted { fill: #555b64; }
+  .small { font-size: 13px; }
+  .label { font-size: 15px; }
+  .strong { font-size: 15px; font-weight: 650; }
+  .title { font-size: 20px; font-weight: 700; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .axis { stroke: #8a8f98; stroke-width: 1.2; }
+  .grid { stroke: #8a8f98; stroke-width: 0.7; opacity: 0.45; }
+  .gold { stroke: #D99A16; fill: none; }
+  .gold-fill { fill: #D99A16; }
+  .wash { fill: #D99A16; opacity: 0.10; }
+  .wash2 { fill: #8a8f98; opacity: 0.10; }
+  .box { fill: #8a8f98; fill-opacity: 0.08; stroke: #8a8f98; stroke-width: 1.1; }
+  .edge { stroke: #8a8f98; stroke-width: 1.4; fill: none; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e8e6e1; }
+    .muted { fill: #a7adb8; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99A16"/></marker><marker id="arrow-grey" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8f98"/></marker></defs>
+<text x="40.0" y="44.0" class="title" text-anchor="start" >Direct dependencies of riemannHypothesis_of_s_eq_delta</text>
+<text x="40.0" y="70.0" class="small muted" text-anchor="start" >Arrows point from each dependency to the declaration that depends on it.</text>
+<text x="40.0" y="92.0" class="small muted" text-anchor="start" >Direct dependencies only, from the extracted dependency records.</text>
+<rect x="40.0" y="150.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="177.0" class="strong mono" text-anchor="start" >riemannHypothesis_of_strip</text>
+<text x="56.0" y="199.0" class="small muted mono" text-anchor="start" >GppBTSigmaSpectralTransform · theorem · proved</text>
+<path d="M 510.0 182.0 C 580.0 182.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="40.0" y="236.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="263.0" class="strong mono" text-anchor="start" >ShadowIso</text>
+<text x="56.0" y="285.0" class="small muted mono" text-anchor="start" >GppShadowTheory · structure · definition</text>
+<path d="M 510.0 268.0 C 580.0 268.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="40.0" y="322.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="349.0" class="strong mono" text-anchor="start" >ShadowTheory</text>
+<text x="56.0" y="371.0" class="small muted mono" text-anchor="start" >GppShadowTheory · structure · definition</text>
+<path d="M 510.0 354.0 C 580.0 354.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="40.0" y="408.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="435.0" class="strong mono" text-anchor="start" >rh_of_identification</text>
+<text x="56.0" y="457.0" class="small muted mono" text-anchor="start" >GppShadowTheory · theorem · proved</text>
+<path d="M 510.0 440.0 C 580.0 440.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="40.0" y="494.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="521.0" class="strong mono" text-anchor="start" >shadowZeta</text>
+<text x="56.0" y="543.0" class="small muted mono" text-anchor="start" >GppShadowTheory · def · definition</text>
+<path d="M 510.0 526.0 C 580.0 526.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="40.0" y="580.0" width="470.0" height="64" rx="8" class="box"/>
+<text x="56.0" y="607.0" class="strong mono" text-anchor="start" >RiemannHypothesis</text>
+<text x="56.0" y="629.0" class="small muted mono" text-anchor="start" >GppZeta · def · definition</text>
+<path d="M 510.0 612.0 C 580.0 612.0, 570.0 397.0, 640.0 397.0" class="edge" marker-end="url(#arrow)"/>
+<rect x="640.0" y="365.0" width="340.0" height="64" rx="8" class="box" stroke="#D99A16" stroke-width="2.2"/>
+<text x="656.0" y="392.0" class="strong mono" text-anchor="start" >riemannHypothesis_of_s_eq_delta</text>
+<text x="656.0" y="414.0" class="small muted mono" text-anchor="start" >GppShadowTheory · theorem · proved</text>
+<text x="656.0" y="457.0" class="small muted mono" text-anchor="start" >Module GppVerify.RiemannHypothesis.RhOfSEqDelta</text>
+<text x="656.0" y="479.0" class="small muted" text-anchor="start" >0 dependents in the extracted set.</text>
+<text x="40.0" y="744.0" class="small muted" text-anchor="start" >Source: entries/data/entries.json dependency records at GPPVerify pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e.</text>
+</svg>
