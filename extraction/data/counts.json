@@ -1,0 +1,511 @@
+{
+ "repo": "GoldenPhysicsProject/GPPVerify",
+ "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+ "ref": "main",
+ "modules": 1713,
+ "proved": 13608,
+ "stubs": 52,
+ "axioms": 0,
+ "sorries": 0,
+ "admits": 0,
+ "native_decide": 0,
+ "modules_including_root": 1714,
+ "root_module": "GppVerify",
+ "root_import_count": 1713,
+ "declarations_total": 18388,
+ "declarations_by_kind": {
+  "abbrev": 155,
+  "class": 2,
+  "def": 4029,
+  "inductive": 2,
+  "instance": 131,
+  "lemma": 848,
+  "structure": 86,
+  "theorem": 13135
+ },
+ "declarations_by_status": {
+  "definition": 4405,
+  "proved": 13931,
+  "stub": 52
+ },
+ "examples_not_recorded": 22,
+ "extracted_theorem_lemma": {
+  "total": 13983,
+  "proved": 13931,
+  "stub": 52,
+  "open_named_not_stub_pattern": 1
+ },
+ "gate_rule_counts": {
+  "modules": 1713,
+  "proved": 13608,
+  "stubs": 52,
+  "axioms": 0
+ },
+ "reconciliation_extracted_vs_gate": {
+  "theorem_lemma_only_in_extraction": 323,
+  "theorem_lemma_only_in_gate": 0,
+  "extra_extraction_reasons": {
+   "attribute-prefixed on the declaration line (gate chunk starts with @[)": 141,
+   "indented (gate requires column 0)": 31,
+   "modifier-prefixed (private)": 124,
+   "Unicode-initial name (gate name regex is ASCII-only)": 27
+  },
+  "extra_extraction_samples": [
+   {
+    "file": "GppVerify/CelestialHolography/CelestialShadowHelicity.lean",
+    "line": 60,
+    "name": "GppCelestialShadowHelicity.Weights.delta_ofDeltaSpin",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/CelestialShadowHelicity.lean",
+    "line": 66,
+    "name": "GppCelestialShadowHelicity.Weights.spin_ofDeltaSpin",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/CompletedZetaSpectralAxis.lean",
+    "line": 31,
+    "name": "GppCompletedZetaSpectralAxis.principalDelta_re",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/CompletedZetaSpectralAxis.lean",
+    "line": 66,
+    "name": "GppCompletedZetaSpectralAxis.principalDelta_ne_two",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/EinsteinWeylQuarticReconstruction.lean",
+    "line": 33,
+    "name": "GppEinsteinWeylQuarticReconstruction.quartic5_zero_def",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/GrassmannianGooglyDecomposition.lean",
+    "line": 97,
+    "name": "GppGrassmannianGooglyDecomposition.P6.ext",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/GrassmannianGr24.lean",
+    "line": 74,
+    "name": "GppGrassmannianGr24.shadow_eq_complement",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/GrassmannianGr24.lean",
+    "line": 77,
+    "name": "GppGrassmannianGr24.shadow_involutive",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/GrassmannianProjectiveShadow.lean",
+    "line": 61,
+    "name": "GppGrassmannianProjectiveShadow.projectiveShadow_mk",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/GrassmannianProjectiveShadow.lean",
+    "line": 66,
+    "name": "GppGrassmannianProjectiveShadow.projectiveShadow_involutive",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/KinematicWeightShiftODE.lean",
+    "line": 32,
+    "name": "GppKinematicWeightShiftODE.pHat_zero",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveCutPhysicalCoordinates.lean",
+    "line": 89,
+    "name": "GppMassiveCutPhysicalCoordinates.betaCoord_one",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveCutPhysicalCoordinates.lean",
+    "line": 92,
+    "name": "GppMassiveCutPhysicalCoordinates.rhoCoord_one",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveVectorGenericDefect.lean",
+    "line": 173,
+    "name": "GppMassiveVectorGenericDefect.sameHelicityDefect_one",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveVectorGenericDefect.lean",
+    "line": 178,
+    "name": "GppMassiveVectorGenericDefect.sameHelicityDefect_neg_one",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveVectorGenericDefect.lean",
+    "line": 262,
+    "name": "GppMassiveVectorGenericDefect.sameHelicityDs4Baseline_one",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/MassiveVectorStateSumReconstruction.lean",
+    "line": 66,
+    "name": "GppMassiveVectorStateSumReconstruction.spinDimReconstruction_four",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/PenroseQuotientDescent.lean",
+    "line": 43,
+    "name": "GppPenroseQuotientDescent.bulkOfClass_mk",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/PenroseQuotientDescent.lean",
+    "line": 73,
+    "name": "GppPenroseQuotientDescent.descend_mk",
+    "status": "proved"
+   },
+   {
+    "file": "GppVerify/CelestialHolography/RaisedBoxConcreteMoment.lean",
+    "line": 140,
+    "name": "GppRaisedBoxConcreteMoment.integrand_zero",
+    "status": "proved"
+   }
+  ],
+  "gate_only_samples": [],
+  "extracted_stub_lines_not_gate_stub": [],
+  "gate_stub_lines_not_extracted_stub": []
+ },
+ "axiom_locations": [],
+ "sorry_locations": [],
+ "dependency_edges": 46652,
+ "ambiguous_reference_tokens": 171635,
+ "ambiguous_reference_examples": [
+  {
+   "name": "a",
+   "occurrences": 13696,
+   "candidates": 11
+  },
+  {
+   "name": "c",
+   "occurrences": 10737,
+   "candidates": 6
+  },
+  {
+   "name": "u",
+   "occurrences": 10569,
+   "candidates": 2
+  },
+  {
+   "name": "h",
+   "occurrences": 10139,
+   "candidates": 4
+  },
+  {
+   "name": "p",
+   "occurrences": 9065,
+   "candidates": 3
+  },
+  {
+   "name": "f",
+   "occurrences": 8566,
+   "candidates": 6
+  },
+  {
+   "name": "b",
+   "occurrences": 8026,
+   "candidates": 4
+  },
+  {
+   "name": "r",
+   "occurrences": 7218,
+   "candidates": 2
+  },
+  {
+   "name": "g",
+   "occurrences": 6288,
+   "candidates": 7
+  },
+  {
+   "name": "w",
+   "occurrences": 5832,
+   "candidates": 6
+  },
+  {
+   "name": "N",
+   "occurrences": 5219,
+   "candidates": 6
+  },
+  {
+   "name": "L",
+   "occurrences": 5167,
+   "candidates": 6
+  },
+  {
+   "name": "q",
+   "occurrences": 4261,
+   "candidates": 3
+  },
+  {
+   "name": "A",
+   "occurrences": 3559,
+   "candidates": 11
+  },
+  {
+   "name": "S",
+   "occurrences": 3209,
+   "candidates": 11
+  },
+  {
+   "name": "h2",
+   "occurrences": 2748,
+   "candidates": 3
+  },
+  {
+   "name": "e",
+   "occurrences": 2534,
+   "candidates": 2
+  },
+  {
+   "name": "R",
+   "occurrences": 2409,
+   "candidates": 6
+  },
+  {
+   "name": "B",
+   "occurrences": 2347,
+   "candidates": 9
+  },
+  {
+   "name": "T",
+   "occurrences": 2149,
+   "candidates": 3
+  }
+ ],
+ "provenance_label_counts": {
+  "definition/construction": 4405,
+  "stub": 52,
+  "unclassified — audit pending": 13931
+ },
+ "explanation_coverage": {
+  "with_docstring": 13266,
+  "without_docstring": 5122
+ },
+ "authors_coverage": {
+  "declarations_with_file_authors": 4445,
+  "modules_with_authors": 289,
+  "distinct_authors": [
+   "Daniel Toupin",
+   "Daniel Toupin (with AI assistance from Claude Code)",
+   "Daniel Toupin (with AI assistance from Claude Code; statement from Heart of the Cosmos / Grok,",
+   "Daniel Toupin (with AI assistance from Claude Code; target from Heart of the Cosmos / Grok,",
+   "Daniel Toupin (with AI assistance from Flint)",
+   "Daniel Toupin (with AI assistance from Golden Eye)",
+   "Daniel Toupin (with AI assistance from Grok, seat D5 Heart of the Cosmos)",
+   "Daniel Toupin (with AI assistance from Principal series)",
+   "Daniel Toupin (with AI assistance from Touchstone)",
+   "Daniel Toupin (with AI assistance: Astra (statements and proofs)",
+   "Daniel Toupin (with AI assistance: Claude Code)",
+   "Daniel Toupin (with AI assistance: Claude Code; Lemma B from the GPT/D2 filing, audited by",
+   "Daniel Toupin (with AI assistance: Claude Code; statement from the GPT/D2 note §1–§2)",
+   "Daniel Toupin (with AI assistance: Claude Code; statement from the GPT/D2 note §2)",
+   "Daniel Toupin (with AI assistance: Claude Code; statement from the GPT/D2 note §4)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements A1–A3 gated by Touchstone)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements B1 gated by Touchstone, bridge 15e17d43)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements B2 gated by Touchstone, bridge 15e17d43)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements B3 gated by Touchstone, bridge 15e17d43)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements approved in scope by Touchstone, bridge d93928f5)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from GPT/D2 note §3, audited by",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from GPT/D2 note §4, audited by",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from GPT/D2 note §§2–4, audited by",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from Golden Eye's v13 §7.1)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from Heart of the Cosmos / Grok,",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from Turbo's determinant note §27, run 10)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from Turbo's determinant note §27, run 10, gated by Touchstone)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from the GPT/D2 note §3)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements from the GPT/D2 note §§2–4)",
+   "Daniel Toupin (with AI assistance: Claude Code; statements gated by Touchstone, S1′ with his pin)",
+   "Daniel Toupin (with AI assistance: Claude Code; values from Golden Eye's v13 §4 table, recomputed)",
+   "Daniel Toupin (with AI assistance: Claude's GW-EF sheet, Codex's interpolation,",
+   "Daniel Toupin (with AI assistance: Claude)",
+   "Daniel Toupin (with AI assistance: Claude; identity from Codex / GPT, audited by Turbo)",
+   "Daniel Toupin (with AI assistance: Claude; statement from Codex / GPT, audited by Turbo)",
+   "Daniel Toupin (with AI assistance: Claude; statement pinned by Turbo, D4)",
+   "Daniel Toupin (with AI assistance: Claude; statements from Codex / GPT, audited by Turbo)",
+   "Daniel Toupin (with AI assistance: Claude; statements from Heart of the Cosmos / Grok)",
+   "Daniel Toupin (with AI assistance: Claude; task text from Claude, claude.ai seat)",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos (statements and proofs)",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos / Grok)",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos / Grok, D5; termwise sign audited by Turbo, D4)",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos / Grok, GPPDiscovery5)",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos / Grok; T2 statement from Flint,",
+   "Daniel Toupin (with AI assistance: Heart of the Cosmos / Grok; criterion from Astra / Codex,",
+   "Daniel Toupin (with AI assistance: Touchstone)",
+   "Daniel Toupin (with AI assistance: Touchstone; statement from Flint (D6))",
+   "Daniel Toupin (with AI assistance: Turbo's reduction note, ported by Heart of the Cosmos / Grok)",
+   "Daniel Toupin (with AI assistance: Turbo's round-2, -3, -7 and -8A notes, registered by Heart of the Cosmos / Grok)",
+   "Daniel Toupin | Golden Physics Project",
+   "GoldenPhysicsProject"
+  ]
+ },
+ "citation_hints": {
+  "declarations_with_citations": 15,
+  "total_hints": 22,
+  "by_type": {
+   "arxiv": 4,
+   "author_year": 18
+  }
+ },
+ "aliases": {
+  "alias_declarations": 0,
+  "declarations_with_aliases": 0,
+  "notation_declarations": 4
+ },
+ "blueprint": {
+  "tex_files": 1,
+  "lean_refs": 3939,
+  "lean_refs_matched_to_declaration": 3926,
+  "declarations_with_blueprint_refs": 3913
+ },
+ "status_json_in_tree": false,
+ "validation_files_present": [
+  "CITATION.cff",
+  "README.md",
+  "blueprint/src/web.tex",
+  "index.html",
+  "llms.txt",
+  "scripts/check_landing_claims.py",
+  "scripts/check_stub_naming.py",
+  "scripts/landing_status.py",
+  "scripts/sync_published_counts.py"
+ ],
+ "published_counts_stated": {
+  "README.md": {
+   "modules": 1713,
+   "proved": 13608,
+   "sorries": 0,
+   "axioms": 0
+  },
+  "llms.txt": {
+   "modules": 1713,
+   "proved": 13608,
+   "sorries": 0,
+   "axioms": 0
+  },
+  "CITATION.cff": {
+   "modules": 1713,
+   "proved": 13608,
+   "sorries": 0,
+   "axioms": 0
+  },
+  "index.html": {
+   "modules": 1713,
+   "stubs": 52,
+   "axioms": 0,
+   "stubs_og": 52
+  },
+  "blueprint/src/web.tex": {
+   "stubs": 52
+  }
+ },
+ "published_validation": {
+  "README.md": {
+   "modules": {
+    "stated": 1713,
+    "gate_rule_count": 1713,
+    "match": true
+   },
+   "proved": {
+    "stated": 13608,
+    "gate_rule_count": 13608,
+    "match": true
+   },
+   "sorries": {
+    "stated": 0,
+    "extracted_count": 0,
+    "match": true
+   },
+   "axioms": {
+    "stated": 0,
+    "gate_rule_count": 0,
+    "match": true
+   }
+  },
+  "llms.txt": {
+   "modules": {
+    "stated": 1713,
+    "gate_rule_count": 1713,
+    "match": true
+   },
+   "proved": {
+    "stated": 13608,
+    "gate_rule_count": 13608,
+    "match": true
+   },
+   "sorries": {
+    "stated": 0,
+    "extracted_count": 0,
+    "match": true
+   },
+   "axioms": {
+    "stated": 0,
+    "gate_rule_count": 0,
+    "match": true
+   }
+  },
+  "CITATION.cff": {
+   "modules": {
+    "stated": 1713,
+    "gate_rule_count": 1713,
+    "match": true
+   },
+   "proved": {
+    "stated": 13608,
+    "gate_rule_count": 13608,
+    "match": true
+   },
+   "sorries": {
+    "stated": 0,
+    "extracted_count": 0,
+    "match": true
+   },
+   "axioms": {
+    "stated": 0,
+    "gate_rule_count": 0,
+    "match": true
+   }
+  },
+  "index.html": {
+   "modules": {
+    "stated": 1713,
+    "gate_rule_count": 1713,
+    "match": true
+   },
+   "stubs": {
+    "stated": 52,
+    "gate_rule_count": 52,
+    "match": true
+   },
+   "axioms": {
+    "stated": 0,
+    "gate_rule_count": 0,
+    "match": true
+   },
+   "stubs_og": {
+    "stated": 52,
+    "gate_rule_count": 52,
+    "match": true
+   }
+  },
+  "blueprint/src/web.tex": {
+   "stubs": {
+    "stated": 52,
+    "gate_rule_count": 52,
+    "match": true
+   }
+  }
+ },
+ "import_edges": 6605,
+ "external_modules_referenced": 480,
+ "duplicate_declaration_names": 0
+}

@@ -1,0 +1,382 @@
+{
+  "complex-digamma-eq-tsum": {
+    "aliases": [
+      "digamma_eq_tsum",
+      "DigammaGaussSeries"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Gauss, C. F. (year/title unknown from source), digamma series",
+        "url": null,
+        "year": null
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Gauss's series, solved for `ψ`. For `s ∉ {0, -1, -2, …}`, `ψ(s) = -γ - 1/s + ∑_{n ≥ 0} (1 / (n + 1) - 1 / (n + 1 + s))`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+    "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates."
+  },
+  "complex-digamma-gauss-phi-le": {
+    "aliases": [
+      "phi_le",
+      "DigammaGaussSeries"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Gauss, C. F. (year/title unknown from source), digamma series",
+        "url": null,
+        "year": null
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Per-term telescoping bound: for `x > 0` and `b² ≥ 1/4`, `φ(x) ≤ F(x + 1/2) - F(x - 1/2) + (H(x - 1/2) - H(x + 1/2)) / 4`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+    "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates."
+  },
+  "complex-has-prod-locally-uniformly-on-weierstrass-product": {
+    "aliases": [
+      "hasProdLocallyUniformlyOn_weierstrassProduct",
+      "WeierstrassProduct"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Weierstrass, K. (year/title unknown from source), Weierstrass products",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "On the disc of radius `R`, the factors differ from `1` by a summable amount, so the product converges locally uniformly there.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical Weierstrass product, formalized from Mathlib's factor estimate.",
+    "why_it_matters": "Entire functions with prescribed zeros are the Hadamard-product building block."
+  },
+  "complex-has-sum-digamma": {
+    "aliases": [
+      "hasSum_digamma",
+      "DigammaGaussSeries"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Gauss, C. F. (year/title unknown from source), digamma series",
+        "url": null,
+        "year": null
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Gauss's series for the digamma function. For `s ∉ {0, -1, -2, …}`, `∑_{n ≥ 0} (1 / (n + 1) - 1 / (n + 1 + s)) = ψ(s) + γ + 1 / s`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical Gauss series; vertical bound formalized here.",
+    "why_it_matters": "Digamma control on vertical lines feeds Archimedean-factor estimates."
+  },
+  "complex-is-positive-definite-exists-measure-char-fun-damped": {
+    "aliases": [
+      "exists_measure_charFun_damped",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Gaussian-damped Bochner. For continuous positive-definite `φ` and `a > 0` there is a finite measure whose characteristic function is `t ↦ exp (-a (t/2π)²) φ (t/2π)`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "complex-is-positive-definite-exists-measure-char-fun-eq": {
+    "aliases": [
+      "exists_measure_charFun_eq",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Bochner's theorem. A continuous positive-definite function `φ : ℝ → ℂ` is the characteristic function of a finite measure on `ℝ`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "complex-is-positive-definite-exists-measure-char-fun-gaussian": {
+    "aliases": [
+      "exists_measure_charFun_gaussian",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For continuous positive-definite `φ` and `b > 0` there is a finite measure whose characteristic function is `t ↦ exp (-b t²) φ t`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "complex-is-positive-definite-fourier-gaussian-mul-nonneg": {
+    "aliases": [
+      "fourier_gaussian_mul_nonneg",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Gaussian-damped Fourier transform of a positive-definite function is nonnegative. For continuous positive-definite `φ`, `a > 0` and every `ξ`, `0 ≤ 𝓕 (fun u => exp (-a u²) * φ u) ξ` (real and nonnegative).",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "complex-is-positive-definite-integral-autocorr-mul-nonneg": {
+    "aliases": [
+      "integral_autocorr_mul_nonneg",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Pairing with an autocorrelation. For continuous positive-definite `φ` and continuous integrable `g`, `0 ≤ ∫ u, (∫ x, conj (g x) * g (x - u)) * φ u`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "rat-finite-adele-ring-exists-nat-mul-mem-integral-adeles": {
+    "aliases": [
+      "exists_nat_mul_mem_integralAdeles",
+      "RatFiniteAdeleRingHaar"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "imported",
+        "title": "Mathlib, FiniteAdeleRing API (version unknown from source)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Every finite adele has bounded denominators: some positive integer multiple is integral.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Standard adelic Haar normalization, formalized in Mathlib style.",
+    "why_it_matters": "A normalized Haar measure is prerequisite for adelic L² and Tate-style arguments."
+  },
+  "real-integrable-fourier-of-nonneg": {
+    "aliases": [
+      "integrable_fourier_of_nonneg",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A nonnegative Fourier transform is integrable. If `f` is integrable and continuous at `0`, and `𝓕 f` is real and nonnegative everywhere, then `𝓕 f` is integrable.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "real-tendsto-integral-cexp-sq-smul-fourier": {
+    "aliases": [
+      "tendsto_integral_cexp_sq_smul_fourier",
+      "Bochner"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Bochner, S. (year/title unknown from source), Bochner's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Gaussian duality at the origin: for integrable `f` continuous at `0`, `∫ w, exp (-‖w‖² / c) • 𝓕 f w → f 0` as `c → ∞`. No integrability of `𝓕 f` is assumed.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming.",
+    "why_it_matters": "Positive-definite functions and finite measures are in exact correspondence via Fourier transform."
+  },
+  "strongly-continuous-unitary-group-is-self-adjoint-generator": {
+    "aliases": [
+      "isSelfAdjoint_generator",
+      "StoneTheorem"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Stone, M. H. (year/title unknown from source), Stone's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Stone's theorem (easy half). The generator of a strongly continuous unitary group on a complex Hilbert space is self-adjoint.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
+    "why_it_matters": "Self-adjoint generators are the rigorous form of one-parameter unitary dynamics."
+  },
+  "strongly-continuous-unitary-group-stone": {
+    "aliases": [
+      "stone",
+      "StoneTheorem"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Stone, M. H. (year/title unknown from source), Stone's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Stone's theorem (generator direction). A strongly continuous one-parameter group of isometries `U` of a complex Hilbert space has a self-adjoint generator `A`, with domain the set of vectors whose orbit is differentiable at `0`, such that `d/dt (U t x) = i A x` at `t = 0` for `x` in the domain; the domain is invariant under every `U t`, and the orbit of a domain vector is differentiable at every time `t` with derivative `i A (U t x) = U t (i A x)`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
+    "why_it_matters": "Self-adjoint generators are the rigorous form of one-parameter unitary dynamics."
+  }
+}

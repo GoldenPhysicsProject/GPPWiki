@@ -1,0 +1,30 @@
+{
+  "gpp-verify-primes-euler-product-ne-zero": {
+    "aliases": [
+      "Euler product nonvanishing"
+    ],
+    "authors": [
+      "Fixture Author"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Fixture Author"
+        ],
+        "doi": null,
+        "relation": "primary-source",
+        "title": "Fixture primary-source example (not a real reference)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "audited",
+    "explanation": "Fixture prose. For Re s > 1 the Euler product over primes is nonzero, under exactly the hypothesis stated.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration.",
+    "why_it_matters": "Fixture prose. Nonvanishing in the half-plane of absolute convergence is the baseline the rest of the prime-side construction builds on.",
+    "audited_by": "Fixture Auditor",
+    "audit_date": "2026-12-18"
+  }
+}

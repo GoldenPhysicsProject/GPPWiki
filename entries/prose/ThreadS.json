@@ -1,0 +1,40 @@
+{
+  "gpp-thread-s-inertia-sum": {
+    "aliases": [
+      "inertia_sum",
+      "SignatureInertia"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line; arXiv/DOI unknown from source",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": "2501.14545",
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh (year unknown), arXiv:2501.14545 (conditional result distinguished in SOURCES.md; title unknown from source)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Inertia identity. The positive, negative, and zero eigenvalue counts sum to the ambient dimension. This is the arithmetic core of the whole inertia mechanism: any independently obtained bound on one component constrains the others once the total is fixed. Proved by two applications of `Finset.card_filter_add_card_filter_not`: first split `univ` into `{eigenvalues i ≥ 0}` and its negation `{eigenvalues i < 0}` (giving `nNeg` directly), then split `{eigenvalues i ≥ 0}` into `{eigenvalues i = 0}` and its negation `{eigenvalues i ≠ 0} = {eigenvalues i > 0}` on that subset (giving `nZero` and `nPos`).",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Classical inertia counting in Mathlib eigenvalue API; bridge to Weil positivity is a later file.",
+    "why_it_matters": "Negative-index counting is how off-line pairs would register in a Weil form."
+  }
+}

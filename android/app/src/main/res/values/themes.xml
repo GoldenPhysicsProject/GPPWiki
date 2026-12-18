@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws everything; this theme only styles the window behind it. -->
+    <style name="Theme.GPPWiki" parent="android:Theme.Material.NoActionBar" />
+</resources>

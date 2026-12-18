@@ -1,0 +1,226 @@
+{
+  "gpp-dm-gamma-dm-baryon-leading-term": {
+    "aliases": [
+      "dm_baryon_leading_term",
+      "DarkMatterGammaRatio"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The dark-matter-to-baryon ratio's leading term: 1 + Γ(1/2)²/Γ(3/2)² = 5, matching \"the factor of 5 derived from Gamma functions with no free parameters\" -- before the O(m_ν) mirror-neutrino correction that brings it to the quoted 5.03.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+    "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term."
+  },
+  "gpp-dm-gamma-gamma-three-half-eq": {
+    "aliases": [
+      "gamma_three_half_eq",
+      "DarkMatterGammaRatio"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Γ(3/2) = (1/2)·Γ(1/2), from the Gamma function's functional equation Γ(s+1) = s·Γ(s) at s = 1/2.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+    "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term."
+  },
+  "gpp-dm-gamma-shadow-kernel-normalization-three-half": {
+    "aliases": [
+      "shadow_kernel_normalization_three_half",
+      "DarkMatterGammaRatio"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow kernel normalization N(Δ) = Γ(Δ)/(π·Γ(2-Δ)) at Δ = 3/2 (source: On the Nature of Nature v5.2.1.3, Dark Matter chapter, Theorem \"Shadow Kernel at Δ = 3/2\"): N(3/2) = 1/(2π), the exact normalization of the hidden-sector shadow kernel `K_{3/2}(z,w) = N(3/2)/|z-w|`.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
+    "why_it_matters": "The factor 5 is reduced to an exact Gamma identity with no free parameter in that term."
+  },
+  "gpp-halo-abel-forward": {
+    "aliases": [
+      "abel_forward",
+      "AbelHaloPair"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The forward Abel projection, exactly: for `r_c > 0` and impact parameter `b ≥ 0`, `∫_b^∞ 2·(r_c²/(r²+r_c²))·(r/√(r²−b²)) dr = π·r_c²/√(b²+r_c²)` — the chapter's holographic surface density from its boxed density profile.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+    "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics."
+  },
+  "gpp-halo-abel-inverse-eval": {
+    "aliases": [
+      "abel_inverse_eval",
+      "AbelHaloPair"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Abel inversion integral, exactly: for `r_c > 0` and radius `r ≥ 0`, `∫_r^∞ b/(√(b²−r²)·√(b²+r_c²)³) db = 1/(r²+r_c²)` — the integral produced by the chapter's inversion formula applied to `Σ(b) = π ρ₀ r_c²/√(b²+r_c²)`.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+    "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics."
+  },
+  "gpp-halo-dm-profile-boxed": {
+    "aliases": [
+      "dm_profile_boxed",
+      "AbelHaloPair"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The boxed pseudo-isothermal profile (`thm:abel-inversion`): the chapter's inversion output `ρ₀·r_c² × (inversion integral)` is exactly `ρ_DM(r) = ρ₀/(1+(r/r_c)²)`.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
+    "why_it_matters": "The projection–inversion roundtrip is exact, so the profile is internally consistent as mathematics."
+  },
+  "gpp-unified-dipole-bost-connes-inflation-parameter": {
+    "aliases": [
+      "bost_connes_inflation_parameter",
+      "UnifiedDipole"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Bost–Connes parameter β_inf = 1 + ε places inflation just above the phase transition.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
+    "why_it_matters": "Exact eigenvalue sign and size are the checkable core beneath the dipole claim."
+  },
+  "gpp-unified-dipole-dipole-shadow-eigenvalue-complex": {
+    "aliases": [
+      "dipole_shadow_eigenvalue_complex",
+      "UnifiedDipole"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow dipole eigenvalue κ̄₁(1+iλ) has real part -2/(1+λ²). Proof: expand Re(z/w) = (Re(z)Re(w)+Im(z)Im(w))/|w|². With z=1-iλ: Re=1, Im=-λ. With w=iλ(1+iλ): Re=-λ², Im=λ, |w|²=λ⁴+λ². Result: (1·(-λ²)+(-λ)·λ)/(λ⁴+λ²) = -2λ²/(λ²(1+λ²)) = -2/(1+λ²).",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
+    "why_it_matters": "Exact eigenvalue sign and size are the checkable core beneath the dipole claim."
+  }
+}

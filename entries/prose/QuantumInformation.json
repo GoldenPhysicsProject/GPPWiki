@@ -1,0 +1,226 @@
+{
+  "gpp-choi-matrix-not-completely-positive-of-not-pos-semidef-choi-matrix": {
+    "aliases": [
+      "not_completelyPositive_of_not_posSemidef_choiMatrix",
+      "ChoiMatrix"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Choi, M.-D. (year/title unknown from source), Choi's theorem",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Contrapositive form: if the Choi matrix is not positive semidefinite, the map is not completely positive.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical Choi theory infrastructure; converse direction is not the proved content here.",
+    "why_it_matters": "It is the general framework that turns a non-PSD Choi matrix into non-complete-positivity."
+  },
+  "gpp-chsh-violation-chsh-value-exceeds-classical-bound": {
+    "aliases": [
+      "chshValue_exceeds_classical_bound",
+      "CHSHViolation"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "CHSH violation (`thm:bell-violation`, boxed claim): `|S| = 1 + √2`, strictly greater than the classical local-hidden-variable bound `2`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized. The primary citation for this entry is unknown from the source record, which names it only as: CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source).",
+    "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration."
+  },
+  "gpp-chsh-violation-chsh-value-within-tsirelson-bound": {
+    "aliases": [
+      "chshValue_within_tsirelson_bound",
+      "CHSHViolation"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Respects Tsirelson's bound: `|S| ≤ 2√2` at this configuration (does not establish `2√2` as the supremum over all configurations, only that this one does not exceed it).",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized. The primary citation for this entry is unknown from the source record, which names it only as: CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source).",
+    "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration."
+  },
+  "gpp-chsh-violation-ckw-forces-zero-concurrence": {
+    "aliases": [
+      "ckw_forces_zero_concurrence",
+      "CHSHViolation"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "CKW monogamy consequence (`thm:monogamy`, Step 3): given the CKW inequality `1 + x² ≤ y²` (maximal `A:B` entanglement forcing `C_{A:B}=1`) together with `y² ≤ 1` (the concurrence bound `C_{A:BC} ≤ 1`), the third-party concurrence `x` must vanish.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Textbook CHSH/Tsirelson/CKW material, as the header states; structural Haar claim not formalized. The primary citation for this entry is unknown from the source record, which names it only as: CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source).",
+    "why_it_matters": "An exact violation value, not a decimal approximation, at a named configuration."
+  },
+  "gpp-half-flip-matrix-choi-matrix-transpose-map-eq-swap": {
+    "aliases": [
+      "choiMatrix_transposeMap_eq_SWAP",
+      "TransposeNotCompletelyPositive"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2; arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Choi(transpose) = SWAP (Proposition 2.2): both sides reduce, entry by entry, to the same product of Kronecker deltas — an exact finite computation, no `sorry`, no numerical approximation.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical fact about transpose; formalized unconditionally for M₂(ℂ). The primary citation for this entry is unknown from the source record, which names it only as: Choi's theorem (primary citation unknown from source).",
+    "why_it_matters": "Positive but not completely positive is the exact sense in which time-reversal-as-transposition fails complete positivity."
+  },
+  "gpp-half-flip-matrix-swap-has-negative-eigenvector": {
+    "aliases": [
+      "SWAP_has_negative_eigenvector",
+      "HalfFlipMatrix"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Packaging: SWAP has eigenvalue -1, witnessed by the nonzero vector ψ. A positive semidefinite matrix has no negative eigenvalue, so this is the exact finite-dimensional obstruction behind Choi(transpose) = SWAP not being completely positive.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+    "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive."
+  },
+  "gpp-half-flip-matrix-swap-mul-vec-psi": {
+    "aliases": [
+      "SWAP_mulVec_psi",
+      "HalfFlipMatrix"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "SWAP *ᵥ ψ = -ψ: the singlet is an eigenvector of SWAP with eigenvalue -1, proved by exact matrix-vector multiplication at each of the 4 basis points.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+    "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive."
+  },
+  "gpp-half-flip-matrix-swap-not-pos-semidef": {
+    "aliases": [
+      "swap_not_posSemidef",
+      "HalfFlipMatrix"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "SWAP is not positive semidefinite, on the nose (via Mathlib's own `Matrix.PosSemidef`), not merely \"has a negative eigenvalue.\" If SWAP were positive semidefinite, its defining inequality applied to ψ would force `0 ≤ Re⟨ψ, SWAP ψ⟩ = Re⟨ψ, -ψ⟩ = -Re⟨ψ, ψ⟩`, i.e. `⟨ψ,ψ⟩ ≤ 0`; but `⟨ψ, ψ⟩ > 0` since `ψ ≠ 0`. Contradiction. This is exactly the finite obstruction Choi's theorem turns into \"the transpose is not completely positive.\"",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
+    "why_it_matters": "This negative direction is the obstruction behind transpose not being completely positive."
+  }
+}

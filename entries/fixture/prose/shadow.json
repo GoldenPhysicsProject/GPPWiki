@@ -1,0 +1,47 @@
+{
+  "gpp-verify-shadow-fixed-line-iff": {
+    "aliases": [
+      "critical line fixed as a set",
+      "Re Δ = 1/2"
+    ],
+    "authors": [
+      "Fixture Author"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Fixture Author"
+        ],
+        "doi": null,
+        "relation": "gpp-paper",
+        "title": "Fixture citation example (not a real reference)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Fixture prose. At d = 1, the shadow involution fixes the vertical line Re Δ = 1/2 as a set, and it sends the point 1/2 + it to the point 1/2 − it.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration.",
+    "why_it_matters": "Fixture prose. This identifies the fixed line of the involution; it does not by itself say where any zeros lie.",
+    "audited_by": "Fixture Auditor",
+    "audit_date": "2026-12-18"
+  },
+  "gpp-verify-shadow-involution": {
+    "aliases": [
+      "shadow involution module"
+    ],
+    "applies_to": "module",
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "Fixture example only: metadata-only module record; provenance unknown, audit pending, entry_state stays generated."
+  },
+  "gpp-verify-shadow-shadow-involution": {
+    "entry_state": "draft",
+    "explanation": "Fixture draft prose. The shadow involution sends a point Δ to d − Δ, its half-turn about the centre d/2, which fixes the line Re Δ = d/2 as a set.",
+    "why_it_matters": "Fixture draft prose. Every fixed-line and shadow-pair statement in this fixture is built from this one map.",
+    "aliases": [
+      "shadow map"
+    ]
+  }
+}

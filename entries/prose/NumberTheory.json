@@ -1,0 +1,373 @@
+{
+  "gpp-bsd-hasse-bound-three": {
+    "aliases": [
+      "hasse_bound_three",
+      "BSDPointCounts"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Hasse bound |a_p| ≤ 2√p, stated integrally as a_p² ≤ 4p to avoid irrational square roots, verified at each test prime above.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved. The primary citation for this entry is unknown from the source record, which names it only as: Birch–Swinnerton-Dyer conjecture (primary citation unknown from source).",
+    "why_it_matters": "It separates finite checkable arithmetic from the open rank formula."
+  },
+  "gpp-bsd-open-bsd-rank-formula-gap": {
+    "aliases": [
+      "open_bsd_rank_formula_gap",
+      "BSDPointCounts"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Not proved. This is a labelled open stub recording the stated claim: BSD rank formula (open in general): ord_{s=1} L(E,s) = rank E(ℚ). Source: On the Nature of Nature monograph, BSD chapter, \"What We Prove\" (via modularity and Kolyvagin's theorem for analytic rank ≤ 1). NOTE: requires the full analytic continuation of L(E,s), modularity, Gross-Zagier heights, and Kolyvagin's Euler-system bound on Sha — none of which exist in Mathlib. Left as an honestly-labeled gap.",
+    "provenance_label": "stub",
+    "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved. The primary citation for this entry is unknown from the source record, which names it only as: Birch–Swinnerton-Dyer conjecture (primary citation unknown from source).",
+    "why_it_matters": "It separates finite checkable arithmetic from the open rank formula."
+  },
+  "gpp-mertens-mertens-first": {
+    "aliases": [
+      "mertens_first",
+      "MertensFirst"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "entry_state": "prose-complete",
+    "explanation": "Mertens' first theorem, explicit: for every `N ≥ 1`, `log N − 1 ≤ Σ_{n ≤ N} Λ(n)/n ≤ log N + log 4 + 4`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical theorem, new formalization; Mathlib lacked Mertens' theorems per header. The primary citation for this entry is unknown from the source record, which names it only as: Mertens' first theorem (primary citation unknown from source).",
+    "why_it_matters": "Divergence of ΣΛ(n)/n is the input that turns local intensity bounds into global no-gos."
+  },
+  "gpp-mestre-rank-kernel-analytic-rank-eq-zero-11a1": {
+    "aliases": [
+      "analyticRank_eq_zero_11a1",
+      "MestreRankKernel"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Mestre, J.-F. (year/title unknown from source), explicit-formula rank bound method",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "11a1. Assume the explicit formula `zeroSum = weilRHS` for `F = tri`, where `zeroSum` is the sum of `F̂` over the zeros of `L(11a1, s)`. Assume also GRH(E): every off-centre term is `≥ 0`, so a central zero of order `r` gives `r · F̂(0) ≤ zeroSum`. Then `r = 0`.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Mestre's method is classical; bounds are conditional as named. Numerical values are proved bounds, not numerical evidence alone.",
+    "why_it_matters": "It removes trusted numerical boxes from a conditional rank bound."
+  },
+  "gpp-ramanujan-ramanujan-133-norm-sq": {
+    "aliases": [
+      "ramanujan_133_norm_sq",
+      "RamanujanSigmaIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Ramanujan, S. (year unknown), identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Ramanujan's identity for `|σ_{2iλ}(n)|²` (Titchmarsh (1.3.3) with `a = 2iλ`, `b = −2iλ`): for real `λ` and `Re w > 1`, `∑ₙ |σ_{2iλ}(n)|² n^{-w} = ζ(w)² ζ(w+2iλ) ζ(w−2iλ) / ζ(2w)`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical identity (Titchmarsh (1.3.3) per header), formalized from Mathlib Euler products.",
+    "why_it_matters": "It is a mean-square divisor identity linking shifted zeta values."
+  },
+  "gpp-shadow-euler-lem-perfect-square": {
+    "aliases": [
+      "lem_perfect_square",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "lem:perfect-square (ii) (Toupin 2026, Lemma 3.1(ii)). The key algebraic identity: `(k + N)² - 4·k·N·(k + N - k·N) = (k + N - 2·k·N)²`. Equivalently: `(k + N - 2kN)² = (k+N)²·(1 - P_{k,N})`. This makes every shadow coupling a_{N,k} rational and positive. Proved clean — zero sorries, zero axioms. The Lean `ring` tactic verifies the polynomial identity in two variables.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-shadow-euler-open-thm-logconcave": {
+    "aliases": [
+      "open_thm_logconcave",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Not proved. This is a labelled open stub recording the stated claim: thm:logconcave (Toupin 2026, Theorem 6.1). The function φ(u) = log(ξ(1/2 + √u) / ξ(1/2)) is strictly concave in u ≥ 0: φ'(u) = Σ_{γ > 0} 1/(γ² + u) > 0 φ''(u) = -Σ_{γ > 0} 1/(γ² + u)² < 0 This is the log-concavity of ξ in the distance from the critical interface. Gap, corrected 2026-09-02. It previously read \"requires differentiability + absolute convergence of ∑ 1/γ² (not in Mathlib)\". Both of those are real and both are *library* obstructions — and neither is what blocks this. The stated `φ'` and `φ''` are the termwise derivatives of `log ∏ (1 + u/γ²)`, i.e. of `open_thm_universal_shadow_product` in the variable `u = (s-1/2)²`, which is blocked on RH.",
+    "provenance_label": "stub",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-shadow-euler-ratio-identity-of-universal-product": {
+    "aliases": [
+      "ratio_identity_of_universal_product",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "prop:ratio (Toupin 2026, Proposition 6.8), as a *proved implication*. `ξ(s₁)/ξ(s₂) = ∏_{γ > 0} (γ² + a₁²)/(γ² + a₂²)` where `aᵢ = |sᵢ - 1/2|`. The stub this replaces recorded its own gap as \"follows from `open_thm_shadow_euler` by division (unconditional)\" — i.e. the *only* missing ingredient was the universal shadow product itself, and the step from it to the ratio identity is arithmetic. That step is now proved, with the product supplied as an explicit hypothesis `hP` rather than assumed globally.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-shadow-euler-rho-one-sub-rho-eq-iff-critical": {
+    "aliases": [
+      "rho_one_sub_rho_eq_iff_critical",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The universal product's parametrisation is exactly the critical line. `ρ(1-ρ) = 1/4 + γ²` holds iff `Re ρ = 1/2`. The real part alone forces it: `b(1-b) = 1/4 ⟺ (b - 1/2)² = 0`. So the \"(exact under RH)\" remark in the docstring above is not a technical aside — it is the entire obstruction. A proof of the Hadamard product theorem would leave this statement exactly as far away as it is now.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-shadow-euler-shadow-coupling-sq-rational": {
+    "aliases": [
+      "shadow_coupling_sq_rational",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow coupling squared is rational as a real number. `a_{N,k}² = |k+N-2kN|² / (2|k+N|)²`, computed in `ℝ`, is the image of a rational. Restated 2026-09-02. It previously read lemma shadow_coupling_sq_rational (k N : ℤ) : ∃ q : ℚ, q = shadowCoupling k N ^ 2 := ⟨_, rfl⟩ with the docstring \"obvious from definition\". It was worse than obvious: `shadowCoupling` is already `ℚ`-valued, so this said \"there exists a rational equal to this rational\", with the witness `⟨_, rfl⟩` being the term itself. It is `X = X` wearing an existential quantifier — the reflexivity-tautology shape the stub gate catches, in the one costume that gate cannot see.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-shadow-euler-su3-master-of-universal-product": {
+    "aliases": [
+      "su3_master_of_universal_product",
+      "ShadowEulerIdentity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "cor:su3-master (Toupin 2026), as a *proved implication*. The SU(3) case `k = 1, N = 3` is the universal product evaluated at the shadow coupling `a = 1/4`, which `shadow_coupling_su3` above proves is the correct coupling for those indices. Given the product as a hypothesis, the corollary is a single evaluation — which is exactly what the stub it replaces said its gap was (\"same as `open_thm_shadow_euler`\").",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
+    "why_it_matters": "It shows exactly which evaluations follow from the product formula and which items are still open."
+  },
+  "gpp-squarefree-density-squarefree-density-partial-products-tendsto": {
+    "aliases": [
+      "squarefree_density_partial_products_tendsto",
+      "SquarefreeDensityZeta"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The squarefree-density Euler product, convergence form: the partial products `∏_{p < n} (1 - p⁻²)` over primes `p < n` converge, as `n → ∞`, to `(ζ(2))⁻¹` — obtained by inverting Mathlib's convergent Euler product `∏_{p<n} (1-p⁻²)⁻¹ → ζ(2)` (`riemannZeta_eulerProduct`) term-by-term.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical squarefree density; formalization ties it to Mathlib Euler-product machinery.",
+    "why_it_matters": "It is the arithmetic core after the physical coupling α cancels."
+  },
+  "gpp-weyl-casimir-gr24-middle-betti": {
+    "aliases": [
+      "gr24_middle_betti",
+      "WeylCasimir"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value; arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Doubly-degenerate b₄ Betti number for Gr(2,4): the middle coefficient of the point count `1 + q + 2q² + q³ + q⁴` is `2`, while every other coefficient is `1`. Stated against `gr24_point_count` — the object actually defined above — rather than as the bare numeral `(2 : ℕ) = 2 := rfl`, which is what stood here until 2026-09-01 and mentions neither Gr(2,4) nor any Betti number.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Root-system computation is classical; physical attachments are explicitly not derived.",
+    "why_it_matters": "The value 5 stands as algebra independent of disputed physical readings."
+  },
+  "gpp-zeta-re-eq-zero-not-mem-critical-strip": {
+    "aliases": [
+      "re_eq_zero_not_mem_critical_strip",
+      "ZetaProperties"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Golden Physics Project (collection)"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "imported",
+        "title": "Mathlib (version cited in source: 4.19.0 in header; tree pin Mathlib v4.33.1 per other headers), riemannZeta API; DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The imaginary axis is outside the critical strip. Renamed and stripped 2026-09-02. This was `rh_no_zeros_on_imaginary_axis`, stated as theorem rh_no_zeros_on_imaginary_axis (rh : RiemannHypothesis) (s : ℂ) (hzero : riemannZeta s = 0) (hs_re : s.re = 0) : ¬(0 < s.re ∧ s.re < 1) with the docstring \"Under RH: the imaginary axis Re(s) = 0 has no non-trivial zeros\" — and a proof that used neither `rh` nor `hzero`. It is `¬(0 < 0)`. Zeta never enters, RH never enters; the two hypotheses that made it read as a theorem about zeta zeros under RH were decoration, and the name advertised exactly the content they supplied, which is none.",
+    "provenance_label": "external-imported",
+    "provenance_note": "Content is Mathlib's zeta theory restated/collected; no new zeta theorem claimed.",
+    "why_it_matters": "It grounds the programme's zeta language in library theorems."
+  }
+}

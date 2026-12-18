@@ -1,0 +1,563 @@
+[
+  {
+    "id": "gpp-verify-fock-vacuum-state",
+    "slug": "gpp-verify-fock-vacuum-state",
+    "url": "article.html?slug=gpp-verify-fock-vacuum-state",
+    "name": "GppVerify.Fock.vacuumState",
+    "namespace": "GppVerify.Fock",
+    "title": "Vacuum state",
+    "aliases": [],
+    "authors": [],
+    "kind": "def",
+    "module": "GppVerify.Fock.Vacuum",
+    "module_slug": "gpp-verify-fock-vacuum",
+    "topic": "Fock",
+    "file": "Fock/Vacuum.lean",
+    "line": 15,
+    "statement": "def vacuumState : FockSpace := 1",
+    "docstring": null,
+    "status": "definition",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Fock.vacuumState GppVerify.Fock Vacuum state gpp-verify-fock-vacuum-state def vacuumState : FockSpace := 1 GppVerify.Fock.Vacuum Fock definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "dependencies": [],
+    "dependents": [
+      {
+        "name": "GppVerify.Fock.vacuum_Δ_eigenvalue",
+        "slug": "gpp-verify-fock-vacuum-delta-eigenvalue"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Fock/Vacuum.lean#L15"
+  },
+  {
+    "id": "gpp-verify-fock-vacuum-delta-eigenvalue",
+    "slug": "gpp-verify-fock-vacuum-delta-eigenvalue",
+    "url": "article.html?slug=gpp-verify-fock-vacuum-delta-eigenvalue",
+    "name": "GppVerify.Fock.vacuum_Δ_eigenvalue",
+    "namespace": "GppVerify.Fock",
+    "title": "Vacuum delta eigenvalue",
+    "aliases": [],
+    "authors": [],
+    "kind": "theorem",
+    "module": "GppVerify.Fock.Vacuum",
+    "module_slug": "gpp-verify-fock-vacuum",
+    "topic": "Fock",
+    "file": "Fock/Vacuum.lean",
+    "line": 29,
+    "statement": "theorem vacuum_Δ_eigenvalue : ΔOperator vacuumState = (1 / 2 : ℂ) • vacuumState",
+    "docstring": "The vacuum is an eigenvector of the Δ operator with eigenvalue 1/2.",
+    "status": "proved",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Fock.vacuum_Δ_eigenvalue GppVerify.Fock Vacuum delta eigenvalue gpp-verify-fock-vacuum-delta-eigenvalue theorem vacuum_Δ_eigenvalue : ΔOperator vacuumState = (1 / 2 : ℂ) • vacuumState The vacuum is an eigenvector of the Δ operator with eigenvalue 1/2. GppVerify.Fock.Vacuum Fock unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "dependencies": [
+      {
+        "name": "GppVerify.Fock.vacuumState",
+        "slug": "gpp-verify-fock-vacuum-state",
+        "resolved": true
+      },
+      {
+        "name": "GppVerify.Shadow.shadowInvolution",
+        "slug": "gpp-verify-shadow-shadow-involution",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Fock/Vacuum.lean#L29"
+  },
+  {
+    "id": "gpp-verify-primes-euler-product",
+    "slug": "gpp-verify-primes-euler-product",
+    "url": "article.html?slug=gpp-verify-primes-euler-product",
+    "name": "GppVerify.Primes.eulerProduct",
+    "namespace": "GppVerify.Primes",
+    "title": "Euler product",
+    "aliases": [],
+    "authors": [],
+    "kind": "def",
+    "module": "GppVerify.Primes.EulerProduct",
+    "module_slug": "gpp-verify-primes-euler-product",
+    "topic": "Primes",
+    "file": "Primes/EulerProduct.lean",
+    "line": 27,
+    "statement": "def eulerProduct (s : ℂ) : ℂ := ∏' p : Nat.Primes, (1 - (p : ℂ) ^ (-s))⁻¹",
+    "docstring": "The Euler product over primes, as a formal tprod.",
+    "status": "definition",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Primes.eulerProduct GppVerify.Primes Euler product gpp-verify-primes-euler-product def eulerProduct (s : ℂ) : ℂ := ∏' p : Nat.Primes, (1 - (p : ℂ) ^ (-s))⁻¹ The Euler product over primes, as a formal tprod. GppVerify.Primes.EulerProduct Primes definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "dependencies": [],
+    "dependents": [
+      {
+        "name": "GppVerify.Primes.eCorr_sewing_identity",
+        "slug": "gpp-verify-primes-e-corr-sewing-identity"
+      },
+      {
+        "name": "GppVerify.Primes.eulerProduct_ne_zero",
+        "slug": "gpp-verify-primes-euler-product-ne-zero"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Primes/EulerProduct.lean#L27"
+  },
+  {
+    "id": "gpp-verify-primes-euler-product-ne-zero",
+    "slug": "gpp-verify-primes-euler-product-ne-zero",
+    "url": "article.html?slug=gpp-verify-primes-euler-product-ne-zero",
+    "name": "GppVerify.Primes.eulerProduct_ne_zero",
+    "namespace": "GppVerify.Primes",
+    "title": "Euler product ne zero",
+    "aliases": [
+      "Euler product nonvanishing"
+    ],
+    "authors": [
+      "Fixture Author"
+    ],
+    "kind": "theorem",
+    "module": "GppVerify.Primes.EulerProduct",
+    "module_slug": "gpp-verify-primes-euler-product",
+    "topic": "Primes",
+    "file": "Primes/EulerProduct.lean",
+    "line": 45,
+    "statement": "theorem eulerProduct_ne_zero {s : ℂ} (hs : 1 < s.re) : eulerProduct s ≠ 0",
+    "docstring": null,
+    "status": "proved",
+    "entry_state": "audited",
+    "explanation": "Fixture prose. For Re s > 1 the Euler product over primes is nonzero, under exactly the hypothesis stated.",
+    "why_it_matters": "Fixture prose. Nonvanishing in the half-plane of absolute convergence is the baseline the rest of the prime-side construction builds on.",
+    "citations": [
+      {
+        "authors": [
+          "Fixture Author"
+        ],
+        "year": null,
+        "title": "Fixture primary-source example (not a real reference)",
+        "arxiv": null,
+        "doi": null,
+        "url": null,
+        "relation": "primary-source",
+        "note": null
+      }
+    ],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration.",
+    "audited_by": "Fixture Auditor",
+    "audit_date": "2026-12-18",
+    "search_text": "GppVerify.Primes.eulerProduct_ne_zero GppVerify.Primes Euler product ne zero gpp-verify-primes-euler-product-ne-zero Euler product nonvanishing theorem eulerProduct_ne_zero {s : ℂ} (hs : 1 < s.re) : eulerProduct s ≠ 0 Fixture prose. For Re s > 1 the Euler product over primes is nonzero, under exactly the hypothesis stated. Fixture prose. Nonvanishing in the half-plane of absolute convergence is the baseline the rest of the prime-side construction builds on. GppVerify.Primes.EulerProduct Primes Fixture Author classical-transcribed Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration. theorem proved Fixture Auditor Fixture Author Fixture primary-source example (not a real reference) primary-source",
+    "dependencies": [
+      {
+        "name": "GppVerify.Primes.eulerProduct",
+        "slug": "gpp-verify-primes-euler-product",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Primes/EulerProduct.lean#L45"
+  },
+  {
+    "id": "gpp-verify-primes-e-corr-sewing-identity",
+    "slug": "gpp-verify-primes-e-corr-sewing-identity",
+    "url": "article.html?slug=gpp-verify-primes-e-corr-sewing-identity",
+    "name": "GppVerify.Primes.eCorr_sewing_identity",
+    "namespace": "GppVerify.Primes",
+    "title": "E corr sewing identity",
+    "aliases": [],
+    "authors": [],
+    "kind": "theorem",
+    "module": "GppVerify.Primes.EulerProduct",
+    "module_slug": "gpp-verify-primes-euler-product",
+    "topic": "Primes",
+    "file": "Primes/EulerProduct.lean",
+    "line": 63,
+    "statement": "theorem eCorr_sewing_identity (s : ℂ) : eCorr s = eCorr (shadowInvolution 1 s)",
+    "docstring": "Sewing identity for the correction factor. Proof not yet supplied.",
+    "status": "stub",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "stub",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'stub'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Primes.eCorr_sewing_identity GppVerify.Primes E corr sewing identity gpp-verify-primes-e-corr-sewing-identity theorem eCorr_sewing_identity (s : ℂ) : eCorr s = eCorr (shadowInvolution 1 s) Sewing identity for the correction factor. Proof not yet supplied. GppVerify.Primes.EulerProduct Primes stub The provenance label was assigned mechanically from the extraction status 'stub'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. theorem stub",
+    "dependencies": [
+      {
+        "name": "GppVerify.Primes.eulerProduct",
+        "slug": "gpp-verify-primes-euler-product",
+        "resolved": true
+      },
+      {
+        "name": "GppVerify.Shadow.fixedLine_iff",
+        "slug": "gpp-verify-shadow-fixed-line-iff",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Primes/EulerProduct.lean#L63"
+  },
+  {
+    "id": "gpp-verify-primes-s-delta-identification",
+    "slug": "gpp-verify-primes-s-delta-identification",
+    "url": "article.html?slug=gpp-verify-primes-s-delta-identification",
+    "name": "GppVerify.Primes.SDeltaIdentification",
+    "namespace": "GppVerify.Primes",
+    "title": "S delta identification",
+    "aliases": [],
+    "authors": [],
+    "kind": "def",
+    "module": "GppVerify.Primes.EulerProduct",
+    "module_slug": "gpp-verify-primes-euler-product",
+    "topic": "Primes",
+    "file": "Primes/EulerProduct.lean",
+    "line": 71,
+    "statement": "def SDeltaIdentification : Prop := ∀ Δ : ℂ, shadowInvolution 1 Δ = Δ → Δ.re = 1 / 2",
+    "docstring": "Open proposition: the identification statement in the form currently packaged. The identity s = Δ itself is not conditional; this records what remains to be derived in the package.",
+    "status": "open",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "conjecture-open",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'open'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Primes.SDeltaIdentification GppVerify.Primes S delta identification gpp-verify-primes-s-delta-identification def SDeltaIdentification : Prop := ∀ Δ : ℂ, shadowInvolution 1 Δ = Δ → Δ.re = 1 / 2 Open proposition: the identification statement in the form currently packaged. The identity s = Δ itself is not conditional; this records what remains to be derived in the package. GppVerify.Primes.EulerProduct Primes conjecture-open The provenance label was assigned mechanically from the extraction status 'open'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def open",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.fixedLine_iff",
+        "slug": "gpp-verify-shadow-fixed-line-iff",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Primes/EulerProduct.lean#L71"
+  },
+  {
+    "id": "gpp-verify-root-parity-prime",
+    "slug": "gpp-verify-root-parity-prime",
+    "url": "article.html?slug=gpp-verify-root-parity-prime",
+    "name": "GppVerify.rootParity'",
+    "namespace": "GppVerify",
+    "title": "Root parity prime",
+    "aliases": [],
+    "authors": [],
+    "kind": "theorem",
+    "module": "GppVerify.Root",
+    "module_slug": "gpp-verify-root",
+    "topic": "root",
+    "file": "Root.lean",
+    "line": 12,
+    "statement": "theorem rootParity' (d : ℝ) (Δ : ℂ) : shadowInvolution d (shadowInvolution d Δ) = Δ",
+    "docstring": null,
+    "status": "proved",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.rootParity' GppVerify Root parity prime gpp-verify-root-parity-prime theorem rootParity' (d : ℝ) (Δ : ℂ) : shadowInvolution d (shadowInvolution d Δ) = Δ GppVerify.Root root unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.shadowInvolution_involutive",
+        "slug": "gpp-verify-shadow-shadow-involution-involutive",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Root.lean#L12"
+  },
+  {
+    "id": "gpp-verify-shadow-fixed-line-iff",
+    "slug": "gpp-verify-shadow-fixed-line-iff",
+    "url": "article.html?slug=gpp-verify-shadow-fixed-line-iff",
+    "name": "GppVerify.Shadow.fixedLine_iff",
+    "namespace": "GppVerify.Shadow",
+    "title": "Fixed line iff",
+    "aliases": [
+      "critical line fixed as a set",
+      "Re Δ = 1/2"
+    ],
+    "authors": [
+      "Fixture Author"
+    ],
+    "kind": "theorem",
+    "module": "GppVerify.Shadow.FixedLine",
+    "module_slug": "gpp-verify-shadow-fixed-line",
+    "topic": "Shadow",
+    "file": "Shadow/FixedLine.lean",
+    "line": 18,
+    "statement": "theorem fixedLine_iff (t : ℝ) : shadowInvolution 1 (1 / 2 + t * Complex.I) = 1 / 2 - t * Complex.I",
+    "docstring": "At d = 1 the shadow involution fixes the line Re Δ = 1/2 as a set, sending 1/2 + it to 1/2 − it.",
+    "status": "proved",
+    "entry_state": "prose-complete",
+    "explanation": "Fixture prose. At d = 1, the shadow involution fixes the vertical line Re Δ = 1/2 as a set, and it sends the point 1/2 + it to the point 1/2 − it.",
+    "why_it_matters": "Fixture prose. This identifies the fixed line of the involution; it does not by itself say where any zeros lie.",
+    "citations": [
+      {
+        "authors": [
+          "Fixture Author"
+        ],
+        "year": 2026,
+        "title": "Fixture citation example (not a real reference)",
+        "arxiv": null,
+        "doi": null,
+        "url": null,
+        "relation": "gpp-paper",
+        "note": null
+      }
+    ],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration.",
+    "audited_by": "Fixture Auditor",
+    "audit_date": "2026-12-18",
+    "search_text": "GppVerify.Shadow.fixedLine_iff GppVerify.Shadow Fixed line iff gpp-verify-shadow-fixed-line-iff critical line fixed as a set Re Δ = 1/2 theorem fixedLine_iff (t : ℝ) : shadowInvolution 1 (1 / 2 + t * Complex.I) = 1 / 2 - t * Complex.I At d = 1 the shadow involution fixes the line Re Δ = 1/2 as a set, sending 1/2 + it to 1/2 − it. Fixture prose. At d = 1, the shadow involution fixes the vertical line Re Δ = 1/2 as a set, and it sends the point 1/2 + it to the point 1/2 − it. Fixture prose. This identifies the fixed line of the involution; it does not by itself say where any zeros lie. GppVerify.Shadow.FixedLine Shadow Fixture Author gpp-formalization-known Fixture example only: label and citation supplied by this prose file to demonstrate the schema; not an audit of any real declaration. theorem proved Fixture Auditor Fixture Author 2026 Fixture citation example (not a real reference) gpp-paper",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.shadowInvolution",
+        "slug": "gpp-verify-shadow-shadow-involution",
+        "resolved": true
+      },
+      {
+        "name": "GppVerify.Shadow.shadowInvolution_involutive",
+        "slug": "gpp-verify-shadow-shadow-involution-involutive",
+        "resolved": true
+      },
+      {
+        "name": "Mathlib.Data.Complex.Basic",
+        "slug": "mathlib-data-complex-basic",
+        "resolved": false
+      }
+    ],
+    "dependents": [
+      {
+        "name": "GppVerify.Primes.SDeltaIdentification",
+        "slug": "gpp-verify-primes-s-delta-identification"
+      },
+      {
+        "name": "GppVerify.Primes.eCorr_sewing_identity",
+        "slug": "gpp-verify-primes-e-corr-sewing-identity"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/FixedLine.lean#L18"
+  },
+  {
+    "id": "gpp-verify-shadow-shadow-involution",
+    "slug": "gpp-verify-shadow-shadow-involution",
+    "url": "article.html?slug=gpp-verify-shadow-shadow-involution",
+    "name": "GppVerify.Shadow.shadowInvolution",
+    "namespace": "GppVerify.Shadow",
+    "title": "Shadow involution",
+    "aliases": [
+      "shadow map"
+    ],
+    "authors": [],
+    "kind": "def",
+    "module": "GppVerify.Shadow.Involution",
+    "module_slug": "gpp-verify-shadow-involution",
+    "topic": "Shadow",
+    "file": "Shadow/Involution.lean",
+    "line": 24,
+    "statement": "def shadowInvolution (d : ℝ) (Δ : ℂ) : ℂ := d - Δ",
+    "docstring": "The shadow involution Δ ↦ d − Δ at dimension parameter d.",
+    "status": "definition",
+    "entry_state": "draft",
+    "explanation": "Fixture draft prose. The shadow involution sends a point Δ to d − Δ, its half-turn about the centre d/2, which fixes the line Re Δ = d/2 as a set.",
+    "why_it_matters": "Fixture draft prose. Every fixed-line and shadow-pair statement in this fixture is built from this one map.",
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.shadowInvolution GppVerify.Shadow Shadow involution gpp-verify-shadow-shadow-involution shadow map def shadowInvolution (d : ℝ) (Δ : ℂ) : ℂ := d - Δ The shadow involution Δ ↦ d − Δ at dimension parameter d. Fixture draft prose. The shadow involution sends a point Δ to d − Δ, its half-turn about the centre d/2, which fixes the line Re Δ = d/2 as a set. Fixture draft prose. Every fixed-line and shadow-pair statement in this fixture is built from this one map. GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "dependencies": [],
+    "dependents": [
+      {
+        "name": "GppVerify.Fock.vacuum_Δ_eigenvalue",
+        "slug": "gpp-verify-fock-vacuum-delta-eigenvalue"
+      },
+      {
+        "name": "GppVerify.Shadow.ShadowPair",
+        "slug": "gpp-verify-shadow-shadow-pair"
+      },
+      {
+        "name": "GppVerify.Shadow.fixedLine_iff",
+        "slug": "gpp-verify-shadow-fixed-line-iff"
+      },
+      {
+        "name": "GppVerify.Shadow.shadowInvolution_involutive",
+        "slug": "gpp-verify-shadow-shadow-involution-involutive"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/Involution.lean#L24"
+  },
+  {
+    "id": "gpp-verify-shadow-shadow-involution-involutive",
+    "slug": "gpp-verify-shadow-shadow-involution-involutive",
+    "url": "article.html?slug=gpp-verify-shadow-shadow-involution-involutive",
+    "name": "GppVerify.Shadow.shadowInvolution_involutive",
+    "namespace": "GppVerify.Shadow",
+    "title": "Shadow involution involutive",
+    "aliases": [],
+    "authors": [],
+    "kind": "theorem",
+    "module": "GppVerify.Shadow.Involution",
+    "module_slug": "gpp-verify-shadow-involution",
+    "topic": "Shadow",
+    "file": "Shadow/Involution.lean",
+    "line": 31,
+    "statement": "theorem shadowInvolution_involutive (d : ℝ) : Function.Involutive (shadowInvolution d)",
+    "docstring": "Applying the shadow involution twice returns the original point.",
+    "status": "proved",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.shadowInvolution_involutive GppVerify.Shadow Shadow involution involutive gpp-verify-shadow-shadow-involution-involutive theorem shadowInvolution_involutive (d : ℝ) : Function.Involutive (shadowInvolution d) Applying the shadow involution twice returns the original point. GppVerify.Shadow.Involution Shadow unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.shadowInvolution",
+        "slug": "gpp-verify-shadow-shadow-involution",
+        "resolved": true
+      }
+    ],
+    "dependents": [
+      {
+        "name": "GppVerify.Shadow.fixedLine_iff",
+        "slug": "gpp-verify-shadow-fixed-line-iff"
+      },
+      {
+        "name": "GppVerify.rootParity'",
+        "slug": "gpp-verify-root-parity-prime"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/Involution.lean#L31"
+  },
+  {
+    "id": "gpp-verify-shadow-shadow-pair",
+    "slug": "gpp-verify-shadow-shadow-pair",
+    "url": "article.html?slug=gpp-verify-shadow-shadow-pair",
+    "name": "GppVerify.Shadow.ShadowPair",
+    "namespace": "GppVerify.Shadow",
+    "title": "Shadow pair",
+    "aliases": [],
+    "authors": [],
+    "kind": "structure",
+    "module": "GppVerify.Shadow.Involution",
+    "module_slug": "gpp-verify-shadow-involution",
+    "topic": "Shadow",
+    "file": "Shadow/Involution.lean",
+    "line": 40,
+    "statement": "structure ShadowPair (d : ℝ) where\n  point : ℂ\n  shadow : ℂ\n  shadow_eq : shadow = shadowInvolution d point",
+    "docstring": null,
+    "status": "definition",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.ShadowPair GppVerify.Shadow Shadow pair gpp-verify-shadow-shadow-pair structure ShadowPair (d : ℝ) where point : ℂ shadow : ℂ shadow_eq : shadow = shadowInvolution d point GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. structure definition",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.shadowInvolution",
+        "slug": "gpp-verify-shadow-shadow-involution",
+        "resolved": true
+      }
+    ],
+    "dependents": [
+      {
+        "name": "GppVerify.Shadow.instShadowPairInhabited",
+        "slug": "gpp-verify-shadow-inst-shadow-pair-inhabited"
+      }
+    ],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/Involution.lean#L40"
+  },
+  {
+    "id": "gpp-verify-shadow-inst-shadow-pair-inhabited",
+    "slug": "gpp-verify-shadow-inst-shadow-pair-inhabited",
+    "url": "article.html?slug=gpp-verify-shadow-inst-shadow-pair-inhabited",
+    "name": "GppVerify.Shadow.instShadowPairInhabited",
+    "namespace": "GppVerify.Shadow",
+    "title": "Inst shadow pair inhabited",
+    "aliases": [],
+    "authors": [],
+    "kind": "instance",
+    "module": "GppVerify.Shadow.Involution",
+    "module_slug": "gpp-verify-shadow-involution",
+    "topic": "Shadow",
+    "file": "Shadow/Involution.lean",
+    "line": 52,
+    "statement": "instance instShadowPairInhabited (d : ℝ) : Inhabited (ShadowPair d)",
+    "docstring": null,
+    "status": "definition",
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.instShadowPairInhabited GppVerify.Shadow Inst shadow pair inhabited gpp-verify-shadow-inst-shadow-pair-inhabited instance instShadowPairInhabited (d : ℝ) : Inhabited (ShadowPair d) GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. instance definition",
+    "dependencies": [
+      {
+        "name": "GppVerify.Shadow.ShadowPair",
+        "slug": "gpp-verify-shadow-shadow-pair",
+        "resolved": true
+      }
+    ],
+    "dependents": [],
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/Involution.lean#L52"
+  }
+]

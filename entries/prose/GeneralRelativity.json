@@ -1,0 +1,301 @@
+{
+  "gpp-contracted-bianchi-div-einstein-eq-zero": {
+    "aliases": [
+      "divEinstein_eq_zero",
+      "ContractedBianchi"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project, with Claude Code assistance"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The contracted Bianchi identity. The Einstein tensor is divergence free: `g^{lb} ∇_l (R_{bν} - ½ g_{bν} R) = 0`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical identity; second Bianchi identity is assumed, as the header states. The primary citation for this entry is unknown from the source record, which names it only as: Bianchi identities (primary citation unknown from source).",
+    "why_it_matters": "Divergence-freedom is what makes G=8πT compatible with ∇·T=0."
+  },
+  "gpp-diamond-radius-no-go-phase-quotient-does-not-fix-radius": {
+    "aliases": [
+      "phase_quotient_does_not_fix_radius",
+      "DiamondRadiusModularNoGo"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Casini–Huerta–Myers, exact CFT ball modular Hamiltonian (year/title/arXiv unknown from source)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A fixed normalized state tangent can be paired with an independently nonzero geometric volume response: projective state normalization does not logically force dV=0.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "No-go at geometric/finite-model scope; CFT modular theory is not asserted as a Lean theorem.",
+    "why_it_matters": "It blocks a size-fixing argument that uses symmetry alone and names the extra hypothesis needed."
+  },
+  "gpp-rigidity-graviton-shadow-dimension": {
+    "aliases": [
+      "graviton_shadow_dimension",
+      "Rigidity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown",
+        "url": null,
+        "year": 1971
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow dimension of the graviton is Δ_h = 2 (spin 2 in 4D). Under shadow Δ ↦ 2-Δ: Δ_h ↦ 2-2 = 0, the shadow is the conformal factor.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file. This declaration itself is proved; only the module flagship claim is stub.",
+    "why_it_matters": "It records the target uniqueness statement and its classical neighbour without claiming a proof."
+  },
+  "gpp-rigidity-open-lovelock-theorem": {
+    "aliases": [
+      "open_lovelock_theorem",
+      "Rigidity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown",
+        "url": null,
+        "year": 1971
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Not proved. This is a labelled open stub recording the stated claim: Lovelock (1971): in d=4, G_{μν} + Λg_{μν} is the unique divergence-free symmetric tensor from g_{μν} at most second order in derivatives. Gap: differential geometry infrastructure re-verified absent in Mathlib 4.33.1 (2026-09-01: no Ricci curvature anywhere in the tree).",
+    "provenance_label": "stub",
+    "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file.",
+    "why_it_matters": "It records the target uniqueness statement and its classical neighbour without claiming a proof."
+  },
+  "gpp-time-reversal-volume-even-quadratic-direction-not-null": {
+    "aliases": [
+      "even_quadratic_direction_not_null",
+      "TimeReversalEntropyGravity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "entry_state": "prose-complete",
+    "explanation": "A time-even quadratic response can nevertheless detect a nonzero time-odd magnitude at second order. In particular, first-law invisibility cannot be promoted to Fisher nullity.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "No-go for deriving a volume constraint from time-reversal symmetry and entropy invariance alone. The primary citation for this entry is unknown from the source record, which names it only as: ADM constraint / Schmidt entropy (primary citations unknown from source).",
+    "why_it_matters": "It separates time-reversal evenness of gravity from any fixed-volume conclusion."
+  },
+  "gpp-time-reversal-volume-time-even-entropy-response-vanishes-on-odd-mode": {
+    "aliases": [
+      "time_even_entropy_response_vanishes_on_odd_mode",
+      "TimeReversalEntropyGravity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "entry_state": "prose-complete",
+    "explanation": "At a time-reversal fixed background, invariance of an entropy first-variation functional under the linearized reversal T forces it to vanish on any T-odd tangent vector. This is first-order blindness, not quotienting that vector from the physical state space.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "No-go for deriving a volume constraint from time-reversal symmetry and entropy invariance alone. The primary citation for this entry is unknown from the source record, which names it only as: ADM constraint / Schmidt entropy (primary citations unknown from source).",
+    "why_it_matters": "It separates time-reversal evenness of gravity from any fixed-volume conclusion."
+  },
+  "gpp-volume-constraint-stationarity-selects-volume-tangent": {
+    "aliases": [
+      "stationarity_selects_volume_tangent",
+      "VolumeConstraintEntanglement"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header); arXiv/DOI unknown",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "On an admissible real variation space, a nonzero work coefficient and stationarity along ker F force the volume differential to be proportional to F. This is first-order hyperplane uniqueness, not global F=f(V).",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Volume-constraint framing is Daniel's; proved content is conditional on the named geometric inputs.",
+    "why_it_matters": "It isolates what entanglement equilibrium needs from geometry before any physical conclusion is drawn."
+  },
+  "gpp-weyl-tensor-weyl-traceless": {
+    "aliases": [
+      "weyl_traceless",
+      "WeylTraceless"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project, with Claude Code assistance"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Weyl tensor is traceless: `g^{αβ} C_{αμβν} = 0`, for any symmetric metric with symmetric inverse, in any dimension `d ≥ 3`, and for any 4-index array `R`.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical definition and trace identity; no curvature symmetries needed. The primary citation for this entry is unknown from the source record, which names it only as: Weyl tensor (primary citation unknown from source).",
+    "why_it_matters": "It retires a former stub with the exact algebraic statement."
+  },
+  "gpp-york-reduction-adm-york-null-forces-fixed-volume": {
+    "aliases": [
+      "adm_york_null_forces_fixed_volume",
+      "YorkVolumeReduction"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "No external York moment-map hypothesis: the finite ADM momentum trace formula was already proved in YorkVolumeSymplectic. A York-null admissible metric perturbation must have zero proper-volume variation.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+    "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption."
+  },
+  "gpp-york-reduction-nontrivial-volume-excludes-global-york-null": {
+    "aliases": [
+      "nontrivial_volume_excludes_global_york_null",
+      "YorkVolumeReduction"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "If dV is nonzero on some admitted perturbation, the York generator CANNOT be in the presymplectic kernel on the entire unconstrained tangent space. It is not a phase-only gauge direction.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+    "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption."
+  },
+  "gpp-york-reduction-york-form-representative-invariant": {
+    "aliases": [
+      "york_form_representative_invariant",
+      "YorkVolumeReduction"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A bilinear antisymmetric form is independent of representatives shifted along the York direction when both variations have fixed volume. This is the pointwise algebra behind descent to W / span(y), with the geometric quotient and boundary terms still separate.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+    "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption."
+  },
+  "gpp-york-reduction-york-generator-preserves-volume": {
+    "aliases": [
+      "york_generator_preserves_volume",
+      "YorkVolumeReduction"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Daniel Toupin / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The York Hamiltonian flow preserves its own moment map: since an antisymmetric form annihilates (y,y), dV(y)=0 follows automatically. No independent tangency assumption on y is needed.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+    "why_it_matters": "Fixed volume appears as a necessary condition for this reduction, not as an assumption."
+  }
+}

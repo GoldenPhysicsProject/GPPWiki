@@ -1,0 +1,1635 @@
+{
+  "gpp-alternating-harmonic-tendsto-alternating-harmonic-log-two": {
+    "aliases": [
+      "tendsto_alternating_harmonic_log_two",
+      "alternating harmonic series log 2",
+      "eta(1) equals log 2"
+    ],
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "entry_state": "draft",
+    "explanation": "Σ(−1)ᵏ/(k+1) tends to log 2.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "Classical series Σ(−1)ᵏ/(k+1) = log 2, transcribed/formalized in Lean; its role as screening-onset constant is GPP framing (see prime-sewing concept), the series identity is not GPP-native. Audit flag: no external citation: classical source / Mathlib provenance not named in record.",
+    "why_it_matters": "The series identity η(1) = log 2 gives the screening-onset constant in series form."
+  },
+  "gpp-cayley-shadow-adjoint-bridge-beta-norm-one-of-critical": {
+    "aliases": [
+      "beta_norm_one_of_critical",
+      "beta norm one on critical line",
+      "critical line is unit circle"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "On the critical line, |β| = 1.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Elementary Cayley-chart fact: |β| = 1 on Re(s) = 1/2. Audit flag: no external citation: elementary chart algebra, classical Cayley source not named in record.",
+    "why_it_matters": "The line is the unit circle in disk coordinates."
+  },
+  "gpp-cayley-shadow-adjoint-bridge-beta-shadow-eq-adjoint-iff-critical": {
+    "aliases": [
+      "beta_shadow_eq_adjoint_iff_critical",
+      "shadow equals adjoint iff critical line",
+      "reciprocity equals adjoint"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Daniel Toupin",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Unitarity reading of the agreement is GPP framing; the iff is elementary coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For s ≠ 0 and s ≠ 1, beta (1 − s) equals the complex conjugate of beta s exactly when Re(s) = 1/2.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Conservative label: elementary β algebra; the shadow = adjoint = unitarity interpretation is GPP framing, novelty of the iff itself not claimed. Audit flag: novelty audit: interpretation vs elementary iff. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "In the β coordinate, shadow inversion agrees with complex conjugation exactly on the critical line."
+  },
+  "gpp-cayley-shadow-adjoint-bridge-beta-shadow-eq-inv": {
+    "aliases": [
+      "beta_shadow_eq_inv",
+      "beta shadow is inversion",
+      "disk coordinate inversion",
+      "w = s/(1-s)"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Daniel Toupin",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Disk/anti-origin geometric framing is Daniel's (2026-12-18); this theorem is the elementary β-coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "In β = (s−1)/s, the shadow s ↦ 1−s is inversion β ↦ β⁻¹.",
+    "figures": [
+      {
+        "alt_text": "Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.",
+        "caption": "The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s < 1/2 to its interior, and the half-plane Re s > 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only.",
+        "data_basis": "Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates.",
+        "id": "disk-coordinate",
+        "kind": "diagram",
+        "label": "exact coordinate diagram",
+        "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+        "source": "figures/make_figures.py",
+        "src": "assets/figures/disk-coordinate.svg",
+        "title": "The disk coordinate and the shadow inversion"
+      }
+    ],
+    "provenance_label": "definition-construction",
+    "provenance_note": "Elementary Cayley-coordinate algebra in GPP's β = (s−1)/s chart; the hemisphere/anti-origin geometry is Daniel's exposition, not this theorem. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "In the disk picture, the shadow exchanges the interior and the exterior."
+  },
+  "gpp-centered-ps-ps-casimir-ge-one-iff": {
+    "aliases": [
+      "psCasimir_ge_one_iff",
+      "principal series Casimir detector",
+      "Casimir real and at least one iff on line",
+      "centered principal series"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Codex (GPP seat)",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Codex (GPP seat)"
+        ],
+        "doi": null,
+        "note": "Source notes for the centred Casimir formulation.",
+        "relation": "gpp-paper",
+        "title": "2026-10-02_celestial_casimir_bulk_bridge.md §§1–2; 2026-10-03_universal_centered_principal_series.md; 2026-10-03_wall_krylov_shell_test.md §5 (GPP-bridge research/codex/)",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Principal-series context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "C_ps is real and ≥ 1 exactly when Re(s) equals the centre c.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Principal-series Casimir is classical; the centred detector formulation is from Codex's GPP-bridge notes, formalized in Lean. Conservative label pending novelty audit of the centred formulation. Audit flag: novelty audit: centred formulation may be GPP-native.",
+    "why_it_matters": "The centred Casimir detects the centre line Re(s) = c in centred coordinates."
+  },
+  "gpp-centered-ps-ps-casimir-line": {
+    "aliases": [
+      "psCasimir_line",
+      "Casimir on principal line equals 1+gamma squared"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Codex (GPP seat)",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Codex (GPP seat)"
+        ],
+        "doi": null,
+        "note": "Source notes.",
+        "relation": "gpp-paper",
+        "title": "2026-10-02_celestial_casimir_bulk_bridge.md §§1–2; 2026-10-03_universal_centered_principal_series.md; 2026-10-03_wall_krylov_shell_test.md §5 (GPP-bridge research/codex/)",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Principal-series context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "On s = c + iγ, C_ps = 1 + γ².",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Classical principal-series Casimir spectrum, GPP formalization.",
+    "why_it_matters": "The formula gives the principal-series Casimir spectrum on the line."
+  },
+  "gpp-centered-ps-reflect-iff": {
+    "aliases": [
+      "reflect_iff",
+      "centered reflection is Delta to 2-Delta",
+      "shadow involution centered coordinates"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Codex (GPP seat)",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Codex (GPP seat)"
+        ],
+        "doi": null,
+        "note": "Source notes for centred coordinates.",
+        "relation": "gpp-paper",
+        "title": "2026-10-02_celestial_casimir_bulk_bridge.md §§1–2; 2026-10-03_universal_centered_principal_series.md; 2026-10-03_wall_krylov_shell_test.md §5 (GPP-bridge research/codex/)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Reflection s ↦ 2c − s is Δ ↦ 2 − Δ in centred coordinates.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Coordinate identity in the centred (d = 2 normalization) chart.",
+    "why_it_matters": "The identity expresses the shadow involution in the d = 2 normalization."
+  },
+  "gpp-conformal-group-dil-isometry": {
+    "aliases": [
+      "dil_isometry",
+      "dilations are isometries on principal series",
+      "unitarity Re Delta one half"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Principal series Δ=d/2+iν unitarity, blueprint §4.2. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "When Re(Δ) = 1/2 and a > 0, dilation by a preserves the squared L² integral: ∫ ‖dilΔ Δ a f x‖² = ∫ ‖f x‖².",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Classical principal-series unitarity, GPP formalization at d = 1.",
+    "why_it_matters": "Dilation is an isometry at principal-series weight Re(Δ) = 1/2; this theorem states that direction only."
+  },
+  "gpp-conformal-group-weyl-isometry-ioi": {
+    "aliases": [
+      "weyl_isometry_Ioi",
+      "Weyl inversion isometry",
+      "inversion unitary on principal series"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Principal-series unitarity context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "When Re(Δ) = 1/2, the squared integral of weyl Δ f over (0, ∞) equals the squared integral of f over (−∞, 0].",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Classical principal-series unitarity of inversion, GPP formalization.",
+    "why_it_matters": "At principal-series weight, inversion exchanges the two half-lines isometrically in the squared-integral sense stated."
+  },
+  "gpp-conformal-group-weyl-weyl": {
+    "aliases": [
+      "weyl_weyl",
+      "Weyl inversion involution",
+      "conformal group relation W squared"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Celestial conformal action context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For x ≠ 0 and every weight Δ, Weyl inversion applied twice returns the original value: weyl Δ (weyl Δ f) x = f x.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "SL(2,ℝ)/PSL(2,ℝ) weight-Δ action is classical representation theory; GPP formalization.",
+    "why_it_matters": "The identity is a group relation of the conformal action."
+  },
+  "gpp-conformal-shadow-integral-norm-sq-shadow": {
+    "aliases": [
+      "integral_norm_sq_shadow",
+      "shadow is L2 unitary",
+      "shadow preserves norm"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Principal-series unitarity context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The squared L² integral of shadow f over (0, ∞) equals the squared L² integral of f over (0, ∞), as Lean integrals.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Unitarity of shadow inversion on the half-line is classical principal-series content, formalized by GPP.",
+    "why_it_matters": "Shadow inversion preserves the squared integral on the half-line."
+  },
+  "gpp-conformal-shadow-mellin-shadow": {
+    "aliases": [
+      "mellin_shadow",
+      "Mellin transform of shadow",
+      "functional equation reflection in Mellin space"
+    ],
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Celestial Mellin/principal-series context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "The Mellin transform of Jf at s equals that of f at 1 − s.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Mellin reflection s ↦ 1−s is classical; GPP formalization in the d = 1 shadow kinematics. Audit flag: no specific classical Mellin source named in module record.",
+    "why_it_matters": "In Mellin space the shadow is the functional-equation reflection."
+  },
+  "gpp-conformal-shadow-shadow-cpow": {
+    "aliases": [
+      "shadow_cpow",
+      "shadow exchanges weight rho and 1-rho",
+      "primary shadow pairing"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Celestial conformal basis context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For x > 0, the shadow of the primary y ↦ y^(ρ−1) is x ↦ x^((1−ρ)−1): the weight ρ is exchanged with 1 − ρ.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Classical shadow pairing of conformal weights, formalized by GPP at d = 1.",
+    "why_it_matters": "The theorem gives the shadow pairing of dimensions at d = 1."
+  },
+  "gpp-conformal-shadow-shadow-shadow": {
+    "aliases": [
+      "shadow_shadow",
+      "shadow involution",
+      "J squared equals identity",
+      "shadow transform"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Celestial shadow/principal-series context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For x ≠ 0, applying the shadow map twice returns the original value: shadow (shadow f) x = f x.",
+    "figures": [
+      {
+        "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+        "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+        "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+        "id": "shadow-involution-strip",
+        "kind": "diagram",
+        "label": "exact coordinate diagram",
+        "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+        "source": "figures/make_figures.py",
+        "src": "assets/figures/shadow-involution-strip.svg",
+        "title": "The shadow involution and its fixed line"
+      }
+    ],
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Shadow transform is classical celestial CFT; this is GPP's Lean formalization at d = 1, not a GPP-native discovery claim.",
+    "why_it_matters": "The shadow map is an involution."
+  },
+  "gpp-constant-weight-obstruction-no-constant-weight-of-ratio-separation": {
+    "aliases": [
+      "no_constant_weight_of_ratio_separation",
+      "ratio separation obstructs constant weight",
+      "constant weight obstruction lemma"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "e_corr context; numeric ratios 1.976/1.283/0.877 in module record are the regression evidence behind it. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Two core functions with separated weighted/unweighted ratios obstruct every constant weight.",
+    "figures": [
+      {
+        "alt_text": "Table of recorded constant-weight e_corr selector ratios. At window length 0.2 the ratio is 1.976, at window length 0.4 the ratio is 1.283, and at window length 0.6 the ratio is 0.877.",
+        "caption": "The table records the constant-weight e_corr selector ratios at window lengths L = 0.2, 0.4, and 0.6, which are 1.976, 1.283, and 0.877 respectively. A constant weight would require the ratio to take a single value at every window length, and the recorded values do not, which is the numerical falsifier of the constant-weight ansatz. The values are presented as a table rather than a plot so that no trend, interpolation, or limit is implied beyond the three recorded values. This is numerical evidence recorded in the programme record, and it is not a proof.",
+        "data_basis": "Recorded constant-weight falsifier values in the programme record (L = 0.2/0.4/0.6 giving ratios 1.976/1.283/0.877); numerical evidence, not a proof.",
+        "id": "e-corr-constant-weight-ratios",
+        "kind": "table",
+        "label": "numerical evidence table",
+        "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+        "source": "figures/make_figures.py",
+        "src": "assets/figures/e-corr-constant-weight-ratios.svg",
+        "table": {
+          "columns": [
+            "Window length L",
+            "Recorded ratio",
+            "Reading"
+          ],
+          "rows": [
+            [
+              "0.2",
+              "1.976",
+              "ratio above 1"
+            ],
+            [
+              "0.4",
+              "1.283",
+              "ratio above 1"
+            ],
+            [
+              "0.6",
+              "0.877",
+              "ratio below 1"
+            ]
+          ]
+        },
+        "title": "Constant-weight e_corr selector ratios"
+      }
+    ],
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Abstract ratio-separation form of the GPP-native constant-weight refutation.",
+    "why_it_matters": "The theorem is the abstract lemma form of the constant-weight refutation."
+  },
+  "gpp-e-corr-even-annihilator-exists-ecorr-weight-even-continuous-log-growth-not-ae-rho-bar": {
+    "aliases": [
+      "exists_ecorrWeight_even_continuous_logGrowth_not_ae_rhoBar",
+      "even continuous log growth does not select rhoBar",
+      "selector no-go regularity",
+      "witness rhoBar plus cos"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Selector no-gos at exact scope. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "An even, continuous, log-growth weight in the class differs from ρ̄ (witness ρ̄ + cos r).",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Selector no-go with explicit witness ρ̄ + cos r; scope is the annihilator class and the named conditions.",
+    "why_it_matters": "Regularity does not select ρ̄; scope is the annihilator class."
+  },
+  "gpp-e-corr-finite-packet-no-go-autocorr-core-lag-ge": {
+    "aliases": [
+      "autocorr_core_lag_ge",
+      "screening onset log 2",
+      "core autocorrelation vanishes at lag log 2",
+      "prime 2 outside window"
+    ],
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Prime sewing / screening onset in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Core autocorrelations vanish at every lag ≥ log 2.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Screening onset: core window cannot see lag ≥ log 2, where the first prime sits. Support mechanism is elementary; the window/screening framing is GPP's.",
+    "why_it_matters": "The window cannot see the first prime, and this vanishing is the screening onset."
+  },
+  "gpp-e-corr-finite-packet-no-go-cos-mul-annihilator": {
+    "aliases": [
+      "cos_mul_annihilator",
+      "cos(vr) annihilator",
+      "invisible perturbations at prime lags"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Annihilator class / screening onset. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "cos(vr) annihilates every core profile for v ≥ log 2.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Invisible-perturbation witness family for lags v ≥ log 2.",
+    "why_it_matters": "Cosine perturbations at every lag v ≥ log 2 are invisible to the core profiles."
+  },
+  "gpp-e-corr-finite-packet-no-go-exists-ecorr-weight-even-continuous-log-growth-packet-values-eq-not-ae-rho-bar": {
+    "aliases": [
+      "exists_ecorrWeight_even_continuous_logGrowth_packetValues_eq_not_ae_rhoBar",
+      "two packet functionals do not select rhoBar",
+      "finite packet no-go"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For every TwoPacketSelector S, there is an even, continuous, log-growth ECorrWeight w whose packet values under S equal those of rhoBar, yet w is not almost-everywhere equal to rhoBar.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. No-go for any two linear packet functionals, with regularity conditions as stated.",
+    "why_it_matters": "Two packets do not select ρ̄."
+  },
+  "gpp-e-corr-operator-weight-e-corr-weight-const": {
+    "aliases": [
+      "eCorrWeight_const",
+      "constant weight iff window identity",
+      "ECorrWeight constant"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Bridge between constant- and operator-weight formulations. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Constant weight κ satisfies ECorrWeight exactly when the constant-weight window identity holds.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Bridge equivalence between the two GPP formulations.",
+    "why_it_matters": "The equivalence connects the operator-weight and constant-weight formulations."
+  },
+  "gpp-e-corr-operator-weight-e-corr-weight-rho-bar": {
+    "aliases": [
+      "eCorrWeight_rhoBar",
+      "operator weight rhoBar satisfies ECorrWeight",
+      "arithmetic weight in class"
+    ],
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Operator-weight form of e_corr. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "The arithmetic weight rhoBar satisfies the ECorrWeight predicate.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. The operator-weight formulation is GPP's; this says ρ̄ is in the class, it does not select ρ̄ from the class. Audit flag: novelty audit: formulation vs unfolding of definition. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "rhoBar belongs to the operator-weight class; this theorem does not select rhoBar from that class."
+  },
+  "gpp-e-corr-paley-wiener-falsifier-paley-wiener-annihilator-exists": {
+    "aliases": [
+      "paleyWienerAnnihilatorExists",
+      "Paley-Wiener annihilator exists",
+      "analyticity selector falsified",
+      "cos r witness"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "PaleyWienerAnnihilatorExists holds: a nonzero even annihilator with an entire extension of polynomial growth in the strip |Im z| ≤ 1/2 exists, with witness cos r.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Proves the formerly open PaleyWienerAnnihilatorExists proposition (witness cos r); analyticity/strip-growth selector falsified at the stated scope.",
+    "why_it_matters": "The theorem falsifies the analyticity selector as a proved statement."
+  },
+  "gpp-e-corr-paley-wiener-falsifier-selector-intersection-nontrivial": {
+    "aliases": [
+      "selector_intersection_nontrivial",
+      "conditional uniqueness route cannot be discharged",
+      "selector intersection nontrivial"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For every natural n, it is false that every u with SelectorData u n, annihilating every core profile and integrable against every core profile, vanishes at every r.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. At every exponent n the triviality hypothesis needed for conditional uniqueness is false.",
+    "why_it_matters": "That uniqueness route cannot be discharged."
+  },
+  "gpp-e-corr-selector-growth-two-packet-sign-separation": {
+    "aliases": [
+      "twoPacket_sign_separation",
+      "two packet sign separation",
+      "zeta packet positive theta packet negative",
+      "packet discriminator values"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Two-packet discriminator in the selector programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "zetaPacketValue is positive, thetaPacketValue is negative, and their difference is exactly 5377378253 / 100000000000.",
+    "provenance_label": "numerical-evidence",
+    "provenance_note": "Exact rational packet values proved in Lean (separation 5377378253/100000000000); labelled numerical-evidence because the content is certified discriminator values, not a selector theorem.",
+    "why_it_matters": "The values are the certified two-packet discriminator values."
+  },
+  "gpp-e-corr-sewing-selector-exists-even-representative": {
+    "aliases": [
+      "exists_even_representative",
+      "even representative of weight class",
+      "symmetrization of weight"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Evenness as first sewing structure. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Under the stated integrability hypotheses for w and its even part, every ECorrWeight w has an even representative w′ that also satisfies ECorrWeight.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Symmetrization construction; elementary mechanism inside the GPP class, novelty not claimed beyond it. Audit flag: novelty audit: elementary symmetrization.",
+    "why_it_matters": "The weight class always contains an even representative, under the integrability hypotheses stated."
+  },
+  "gpp-e-corr-weight-uniqueness-ecorr-weight-iff-annihilator": {
+    "aliases": [
+      "ecorrWeight_iff_annihilator",
+      "weight uniqueness up to annihilator",
+      "identified object is equivalence class",
+      "ecorrWeight iff annihilator"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "e_corr identified object. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "ECorrWeight w holds exactly when w − ρ̄ annihilates every core profile.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Exact characterization of the identified object as an annihilator equivalence class.",
+    "why_it_matters": "The identified object is an equivalence class, exactly stated."
+  },
+  "gpp-e-corr-weight-uniqueness-exists-ecorr-weight-not-ae-rho-bar": {
+    "aliases": [
+      "exists_ecorrWeight_not_ae_rhoBar",
+      "literal uniqueness false",
+      "odd perturbations invisible",
+      "weight not a.e. unique"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "e_corr selector problem. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Some weight in the class is not a.e. equal to ρ̄.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Falsifies literal a.e. uniqueness from core data alone.",
+    "why_it_matters": "Literal uniqueness from core data is false; selection needs sewing structure."
+  },
+  "gpp-ecorr-no-constant-no-constant-celestial-weight": {
+    "aliases": [
+      "no_constant_celestial_weight",
+      "constant weight refuted",
+      "no constant celestial weight",
+      "e_corr constant weight false"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "e_corr sewing identity in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "No constant C and no window length L > 0 make the constant-weight identity hold on the whole pole-killed class.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "GPP-native refutation: no constant weight works on the whole pole-killed class, for any window length L > 0. Labelled falsifier-nogo; the refutation itself is a GPP-native result. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "Constant-weight e_corr is refuted in full generality."
+  },
+  "gpp-lattice-shadow-lattice-delay-split": {
+    "aliases": [
+      "lattice_delay_split",
+      "lattice scattering delay split",
+      "Eisenstein coefficient time delay",
+      "archimedean plus prime delay",
+      "SL2Z scattering phase"
+    ],
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Celestial/lattice reading: prime delay from the lattice itself is GPP framing. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Lattice scattering delay splits into archimedean plus ζ′/ζ prime parts.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Eisenstein scattering for SL₂(ℤ) is classical; the delay split computation and celestial reading are GPP's formalization/framing. Conservative label pending novelty audit. Audit flag: novelty audit: GPP celestial framing vs classical Eisenstein theory. Audit flag: no specific classical Eisenstein source named in module record.",
+    "why_it_matters": "Primes enter the celestial phase from the lattice SL₂(ℤ) itself."
+  },
+  "gpp-riemann-cayley-unitarity-boundary-cayley-eq-one-iff": {
+    "aliases": [
+      "cayley_eq_one_iff",
+      "Cayley norm one iff sigma one half",
+      "unitary boundary"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Provided σ² + t² > 0, cayleyNormSq σ t = 1 exactly when σ = 1/2.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Elementary Cayley-chart characterization of the critical line. Audit flag: no external citation: elementary chart algebra.",
+    "why_it_matters": "The critical line is the unitary boundary of the Cayley chart."
+  },
+  "gpp-riemann-cayley-unitarity-boundary-cayley-right-shift-defect": {
+    "aliases": [
+      "cayley_right_shift_defect",
+      "Cayley defect formula",
+      "distance from unitarity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "At σ = 1/2 + δ, the exact defect is 1 − |β|² = 2δ/((1/2+δ)² + t²).",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Exact elementary defect formula in GPP's chart; no novelty claimed beyond the stated formula. Audit flag: no external citation: elementary chart algebra.",
+    "why_it_matters": "The formula quantifies the distance from unitarity off the critical line."
+  },
+  "gpp-riemann-cayley-unitarity-boundary-reflected-cayley-norm-sq-reciprocal": {
+    "aliases": [
+      "reflected_cayley_norm_sq_reciprocal",
+      "reflection reciprocates Cayley norm",
+      "contraction expansion reciprocal pair"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Provided σ² + t² > 0 and (σ − 1)² + t² > 0, reflection σ ↦ 1 − σ reciprocates cayleyNormSq: cayleyNormSq (1 − σ) t = 1 / cayleyNormSq σ t.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Elementary reflection algebra in the Cayley chart. Audit flag: no external citation: elementary chart algebra.",
+    "why_it_matters": "Off-line pairs are contraction/expansion reciprocal pairs."
+  },
+  "gpp-sewing-adjunction-independence-global-compat-not-arch-trivial": {
+    "aliases": [
+      "globalCompat_not_archTrivial",
+      "level 2 does not imply level 3",
+      "global compat not arch trivial",
+      "adjunction independence tau nonzero"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Independence receipts. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "There exist α and τ with LocalUnitary α, GlobalCompat α τ, and ¬ ArchTrivial τ (that is, τ ≠ 0, since ArchTrivial τ is defined as τ = 0).",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Independence countermodel with τ ≠ 0: archimedean triviality is genuinely adjoined. GPP-native receipt, labelled falsifier-nogo.",
+    "why_it_matters": "Level 2 does not imply level 3; archimedean triviality is genuinely adjoined."
+  },
+  "gpp-sewing-adjunction-independence-local-unitary-not-global-compat": {
+    "aliases": [
+      "localUnitary_not_globalCompat",
+      "level 1 does not imply level 2",
+      "local unitary not global compat",
+      "adjunction independence flip at 2"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Independence receipts for the three adjoined items. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A locally unitary character exists with no global τ (flip at 2).",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Independence countermodel (flip at prime 2): global compatibility is genuinely adjoined, not implied by local unitarity. GPP-native receipt, labelled falsifier-nogo.",
+    "why_it_matters": "Level 1 does not imply level 2; global compatibility is genuinely adjoined."
+  },
+  "gpp-sewing-form-spec-coeff-eq-zeta": {
+    "aliases": [
+      "coeff_eq_zeta",
+      "adjoined levels give zeta coefficients",
+      "global compatibility plus archimedean triviality",
+      "Euler factor coefficients"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Three adjoined items in the sewing identification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "John Tate"
+        ],
+        "doi": null,
+        "note": "Finite-place unitary characters / Tate functionals are level 1 of the adjoined package; Tate's thesis is the classical source of that local theory.",
+        "relation": "primary-source",
+        "title": "Fourier Analysis in Number Fields and Hecke's Zeta Functions",
+        "url": null,
+        "year": 1950
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Under GlobalCompat α τ and ArchTrivial τ, for every prime p and every k, localCoeff (α p) p k = thetaCoeff 0 p k, the ζ local coefficient.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. What levels 2–3 buy, stated exactly; the adjoined items are hypotheses here, not derived — deriving them is the open work.",
+    "why_it_matters": "States exactly what adjoined levels 2 and 3 give at the level of local coefficients; those levels are hypotheses here, not derived."
+  },
+  "gpp-sewing-form-spec-qspec-consistent": {
+    "aliases": [
+      "Qspec_consistent",
+      "Qspec truncation consistency",
+      "prime terms enter at their lag"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Sewing form specification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For a window core at length L with L < log(N + 1) and N ≤ N′, enlarging the truncation from N to N′ does not change Q_spec on that window.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Consistency of the GPP-defined truncated sewing form past the window.",
+    "why_it_matters": "Prime terms enter only when the window reaches their lag."
+  },
+  "gpp-sewing-form-spec-qspec-eq-qlag": {
+    "aliases": [
+      "Qspec_eq_Qlag",
+      "Qspec spectral equals lag face",
+      "sewing form two faces"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Sewing form Q_spec specification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For every real test function f and every truncation N, Qspec N f = Qlag N f: the spectral and lag faces of Q_spec agree.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Q_spec is GPP-defined; this is the agreement of its two defined faces. Audit flag: novelty audit: defined-object identity vs native result.",
+    "why_it_matters": "The sewing form is one object with two faces."
+  },
+  "gpp-sewing-form-spec-real-theta-excluded": {
+    "aliases": [
+      "real_theta_excluded",
+      "local unitarity forces theta zero",
+      "archimedean parameter rigidified at one prime"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Sewing-form specification / adjoined levels. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "John Tate"
+        ],
+        "doi": null,
+        "note": "Local Tate-functional context for the unitary local character.",
+        "relation": "primary-source",
+        "title": "Fourier Analysis in Number Fields and Hecke's Zeta Functions",
+        "url": null,
+        "year": 1950
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A unitary local character matching a real-θ coefficient at k = 1 forces θ = 0.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "Within the GPP-native e_corr sewing formulation (Daniel/GPP programme); statement is about the GPP-defined window core / annihilator class at the exact scope named. Local unitarity alone rigidifies the real-θ parameter at a single prime, within the GPP sewing specification.",
+    "why_it_matters": "Local unitarity already rigidifies the archimedean parameter at one prime."
+  },
+  "gpp-shadow-theory-arp-of-identification": {
+    "aliases": [
+      "arp_of_identification",
+      "arithmetic reflection positivity from identification",
+      "ARP corollary"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Daniel Toupin",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Programme paper; positivity as corollary, not route. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Axiom package. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The same identification yields arithmetic reflection positivity.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "s = Δ identification framing is Daniel Toupin's (GPP-native); the Lean theorem is conditional on the named identification hypothesis, whose construction is the open programme — s = Δ itself is stated as not conditional, the derivation/package is incomplete. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "Arithmetic reflection positivity appears here as a corollary of the identification, not as the route to it."
+  },
+  "gpp-shadow-theory-model-identification-iff-arp": {
+    "aliases": [
+      "modelIdentification_iff_arp",
+      "model identification iff ARP"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Definitions of ModelIdentification and ArithmeticReflectionPositivity. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Model identification holds exactly when arithmetic reflection positivity holds.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "GPP-native equivalence locating the exact content of the open identification proposition; neither side is proved here.",
+    "why_it_matters": "States the exact content of the open identification proposition as an equivalence with arithmetic reflection positivity; neither side is proved by this theorem."
+  },
+  "gpp-shadow-theory-rh-of-identification": {
+    "aliases": [
+      "rh_of_identification",
+      "identification puts zeros on critical line",
+      "rh of identification"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Daniel Toupin",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Programme paper. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Axiom package. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "An isomorphism between shadowZeta and a reflection-positive theory puts every nontrivial zero on Re = 1/2.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "s = Δ identification framing is Daniel Toupin's (GPP-native); the Lean theorem is conditional on the named identification hypothesis, whose construction is the open programme — s = Δ itself is stated as not conditional, the derivation/package is incomplete. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "The isomorphism transports reflection positivity from the reflection-positive theory to the arithmetic model."
+  },
+  "gpp-shadow-theory-riemann-hypothesis-of-s-eq-delta": {
+    "aliases": [
+      "riemannHypothesis_of_s_eq_delta",
+      "s = Δ implies RH",
+      "closing composition",
+      "identification implies Riemann Hypothesis"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Daniel Toupin",
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "Programme paper for the s = Δ identification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Levent Alpöge"
+        ],
+        "doi": null,
+        "note": "Context only: RH statement proved externally; this theorem is GPP's why-zeros-on-the-line composition, not that proof. External proof of the RH statement, November 2026 per GPP record; title/arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": null,
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "A reflection-positive shadow theory isomorphic to the arithmetic model gives Mathlib's RiemannHypothesis.",
+    "figures": [
+      {
+        "alt_text": "Dependency graph with 6 dependency boxes on the left and the declaration riemannHypothesis_of_s_eq_delta on the right. An arrow runs from each dependency into the declaration, and each box is labelled with the declaration name, its namespace, its kind, and its status.",
+        "caption": "The graph shows the 6 direct dependencies of GppShadowTheory.riemannHypothesis_of_s_eq_delta exactly as recorded in the extracted entry data at pinned commit 29eb87b7, with each arrow pointing from a dependency to the declaration that depends on it. The dependencies are GppBTSigmaSpectralTransform.riemannHypothesis_of_strip, GppShadowTheory.ShadowIso, GppShadowTheory.ShadowTheory, GppShadowTheory.rh_of_identification, GppShadowTheory.shadowZeta, GppZeta.RiemannHypothesis. The declaration itself is recorded as proved in the module GppVerify.RiemannHypothesis.RhOfSEqDelta, and the graph shows direct dependencies only, so it asserts nothing about the transitive dependency closure.",
+        "data_basis": "Direct dependency records in entries/data/entries.json for GppShadowTheory.riemannHypothesis_of_s_eq_delta at the pinned commit.",
+        "id": "dependency-riemann-hypothesis-of-s-eq-delta",
+        "kind": "dependency-graph",
+        "label": "exact data graph",
+        "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+        "source": "figures/make_figures.py",
+        "src": "assets/figures/dependency-riemann-hypothesis-of-s-eq-delta.svg",
+        "title": "Direct dependencies of riemannHypothesis_of_s_eq_delta"
+      }
+    ],
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "s = Δ identification framing is Daniel Toupin's (GPP-native); the Lean theorem is conditional on the named identification hypothesis, whose construction is the open programme — s = Δ itself is stated as not conditional, the derivation/package is incomplete. Audit flag: GPP paper arXiv/DOI unknown. Audit flag: Alpöge title/arXiv/DOI unknown. Audit flag: Mathlib RiemannHypothesis target not separately cited.",
+    "why_it_matters": "The closing composition: a reflection-positive theory identified with the arithmetic model by ShadowIso yields Mathlib's RiemannHypothesis; constructing that identification is the open derivation, and s = Δ itself is not conditional."
+  },
+  "gpp-shadow-theory-shadow-theory-gram-im-eq-zero": {
+    "aliases": [
+      "gram_im_eq_zero",
+      "Gram form is real",
+      "reflected Gram pairing"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Internal lemma of the axiom package. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For every test element f of a shadow theory T, the reflected Gram value T.gram f is real: its imaginary part is zero.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "Internal construction lemma of the GPP ShadowTheory package; no novelty claimed beyond the package.",
+    "why_it_matters": "The theorem makes the statement that the pairing is an inner product a statement about a real quadratic form."
+  },
+  "gpp-shadow-theory-shadow-theory-principal-series-of-shadow-theory": {
+    "aliases": [
+      "principalSeries_of_shadowTheory",
+      "reflection positivity forces principal series",
+      "weights on Re = 1/2"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Axiom package this theorem is proved in. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "Sabrina Pasterski",
+          "Shu-Heng Shao"
+        ],
+        "doi": "10.1103/PhysRevD.96.065022",
+        "note": "Classical celestial principal-series context; not the source of this GPP axiom-package theorem. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).",
+        "relation": "gpp-paper",
+        "title": "A Conformal Basis for Flat Space Amplitudes",
+        "url": "https://arxiv.org/abs/1705.01027",
+        "year": 2017
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin"
+        ],
+        "doi": null,
+        "note": "s = Δ programme context. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.",
+        "relation": "gpp-paper",
+        "title": "s = Δ: The Riemann CFT",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For a shadow theory T, reflection positivity forces every weight ρ in T.W onto Re ρ = 1/2.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "GPP-native axiom-package result: principal-series notion is classical celestial CFT, the ShadowTheory package and this forcing theorem are GPP's. Audit flag: GPP paper arXiv/DOI unknown.",
+    "why_it_matters": "Reflection positivity places the weights of a shadow theory on the fixed line Re = 1/2."
+  },
+  "gpp-shadow-theory-shadow-zeta-reflection-positive-iff-arp": {
+    "aliases": [
+      "shadowZeta_reflectionPositive_iff_arp",
+      "shadowZeta reflection positive iff ARP"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Golden Physics Project"
+        ],
+        "doi": null,
+        "note": "Axiom package / arithmetic model. Turbo build order, Daniel's direction, Flint-audited per module record.",
+        "relation": "gpp-paper",
+        "title": "MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "shadowZeta is reflection positive exactly when arithmetic reflection positivity holds.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "GPP-native equivalence for the arithmetic model shadowZeta; neither side is proved here.",
+    "why_it_matters": "The theorem locates the arithmetic content in the single named proposition ArithmeticReflectionPositivity."
+  },
+  "gpp-weil-criterion-involution-fixed-of-paired-form-nonneg": {
+    "aliases": [
+      "involution_fixed_of_pairedForm_nonneg",
+      "positivity forces involution fixed points",
+      "Weil criterion mechanism"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "André Weil"
+        ],
+        "doi": null,
+        "note": "Positivity criterion mechanism.",
+        "relation": "primary-source",
+        "title": "Sur les 'formules explicites' de la théorie des nombres premiers",
+        "url": null,
+        "year": 1952
+      },
+      {
+        "arxiv": "2408.15135",
+        "authors": [
+          "Enderalp Yakaboylu"
+        ],
+        "doi": null,
+        "note": "Paired-form mechanism as cited in the module. Module cites Theorem 5.1 + Proposition 5.3, arXiv:2408.15135v14 (blueprint also cites v15); year unknown in record — audit flag.",
+        "relation": "primary-source",
+        "title": "Nontrivial Riemann Zeros as Spectrum",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "If ι is involutive on Z, Z is closed under ι, and the paired form is nonnegative on every finite subset of Z, then every ρ₀ in Z is fixed by ι.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Mechanism lemma of the Weil criterion, stated for a general involution; formalization of known content, general form may be GPP's — conservative label. Audit flag: novelty audit: general-involution formulation. Audit flag: Yakaboylu year/version audit.",
+    "why_it_matters": "The lemma gives the mechanism of the Weil criterion."
+  },
+  "gpp-weil-criterion-rh-iff-weil-paired-form-nonneg": {
+    "aliases": [
+      "rh_iff_weil_pairedForm_nonneg",
+      "Weil positivity criterion",
+      "RH iff Weil paired form nonnegative",
+      "Bombieri refinement finite form"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "authors": [
+      "Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "André Weil"
+        ],
+        "doi": null,
+        "note": "Original positivity criterion.",
+        "relation": "primary-source",
+        "title": "Sur les 'formules explicites' de la théorie des nombres premiers",
+        "url": null,
+        "year": 1952
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "E. Bombieri"
+        ],
+        "doi": null,
+        "note": "Refinement named in the module record. Module record names Bombieri's refinement of Weil's criterion.",
+        "relation": "primary-source",
+        "title": "Remarks on Weil's Quadratic Functional in the Theory of Prime Numbers, I",
+        "url": "https://www.bdim.eu/item?id=RLIN_2000_9_11_3_183_0",
+        "year": 2000
+      },
+      {
+        "arxiv": "2408.15135",
+        "authors": [
+          "Enderalp Yakaboylu"
+        ],
+        "doi": null,
+        "note": "Finite paired-form content: Theorem 5.1 + Proposition 5.3 as cited in the module. Module cites Theorem 5.1 + Proposition 5.3, arXiv:2408.15135v14 (blueprint also cites v15); year unknown in record — audit flag.",
+        "relation": "primary-source",
+        "title": "Nontrivial Riemann Zeros as Spectrum",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Every nontrivial zero lies on Re = 1/2 exactly when the Weil paired form is nonnegative on every finite subset of the nontrivial zeros.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "Weil/Bombieri positivity criterion in finite paired-form form, formalized by GPP; in the programme positivity is a corollary of s = Δ, not the route. Not a GPP-native criterion. Audit flag: Yakaboylu year unknown; v14 (module) vs v15 (blueprint) audit.",
+    "why_it_matters": "The theorem states the Weil criterion as an exact equivalence, and positivity is read as a corollary in the programme."
+  }
+}

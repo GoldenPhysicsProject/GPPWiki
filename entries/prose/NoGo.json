@@ -1,0 +1,358 @@
+{
+  "gpp-no-go-euler-degree-defect-shift-invariant": {
+    "aliases": [
+      "defect_shift_invariant",
+      "EulerDegreeBlind"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Codex (2026-10-08), prime-moment defect note / PR #274 (module header)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Euler-degree defect of the two-channel radii (c·t, c/t) is independent of the shift parameter t. The same defect therefore occurs on-line (t=1) and for the shifted off-line product, so the defect detects Euler degree, not zero location.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Exact invariance computation at local two-channel scope.",
+    "why_it_matters": "It retires a proposed off-line-zero detector and names what a detector must use instead."
+  },
+  "gpp-no-go-euler-degree-splitting-sees-shift": {
+    "aliases": [
+      "splitting_sees_shift",
+      "EulerDegreeBlind"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "primary-source",
+        "title": "Codex (2026-10-08), prime-moment defect note / PR #274 (module header)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The splitting witness *does* see the shift: `(ct − c/t)² = 0` iff `t² = 1` (for `c ≠ 0`).",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Exact invariance computation at local two-channel scope.",
+    "why_it_matters": "It retires a proposed off-line-zero detector and names what a detector must use instead."
+  },
+  "gpp-no-go-finite-no-masking-no-masking": {
+    "aliases": [
+      "no_masking",
+      "FiniteNoMasking"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_pick_real_node_resolvent_lean.md §K; PR #11",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "No masking. One off-axis quartet plus any finite family of on-line pairs at distinct heights: at some finite set of positive real nodes the total Pick form is strictly negative on a two-dimensional family of weights.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "GPP no-go result at finite Pick-form scope; does not by itself locate zeta zeros.",
+    "why_it_matters": "Finite on-line mass cannot hide an off-axis quartet's negative directions."
+  },
+  "gpp-no-go-gaussian-heat-os-gaussian-hankel-det-neg": {
+    "aliases": [
+      "gaussian_hankel_det_neg",
+      "GaussianHeatOS"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_os_kms_critical_arithmetic_transport.md §3",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "No-go. For every prime length `a ≠ 0`, the Gaussian heat amplitude fails 2×2 OS–Hankel positivity at `t₁ = 3a²/16`, `t₂ = 5a²/16`.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "No-go for naive transfer; Archimedean/Gamma part must restore positivity.",
+    "why_it_matters": "Positivity cannot be imported prime-by-prime through the heat kernel."
+  },
+  "gpp-no-go-haar-square-not-reflection-autocorr-pos-type": {
+    "aliases": [
+      "autocorr_posType",
+      "HaarSquareNotReflection"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Every finitely supported autocorrelation on ℤ with counting (Haar) measure is of positive type: ΣᵢⱼvᵢvⱼC(pᵢ−pⱼ)≥0. Positive type alone does not give reflection positivity, as the module's Hankel witness shows.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Counterexample at ℤ/finite-support scope.",
+    "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing."
+  },
+  "gpp-no-go-haar-square-not-reflection-hankel-witness": {
+    "aliases": [
+      "hankel_witness",
+      "HaarSquareNotReflection"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The reflected (Hankel) form is negative: at times `t = (0, 1)` and weights `(c, −(1+c²))`, `Σ vᵢ vⱼ C(tᵢ + tⱼ) = −c²(1+c²)`.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Counterexample at ℤ/finite-support scope.",
+    "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing."
+  },
+  "gpp-no-go-haar-square-not-reflection-transform-zero-off-axis": {
+    "aliases": [
+      "transform_zero_off_axis",
+      "HaarSquareNotReflection"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026), GPP-bridge PR #11 comment 6139438663 and work/codex/2026-10-13_haar_lc_affine_modular_os_criterion.md",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Off-axis zero: for `c > 0`, `1 + c e^{z₀} = 0` at `z₀ = −log c + iπ`, with `Re z₀ = −log c ≠ 0` when `c ≠ 1`.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Counterexample at ℤ/finite-support scope.",
+    "why_it_matters": "Positive type and reflection positivity are different conditions, and only the second is load-bearing."
+  },
+  "gpp-no-go-hermite-fourier-indefinite-fourier-h2": {
+    "aliases": [
+      "fourier_h2",
+      "HermiteFourierIndefinite"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026-10-12), GPP-bridge work/codex/2026-10-12_idelic_compact_K_peter_weyl_tate_os_sewing.md, no-go (2)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The second Hermite function h₂(x)=(4πx²−1)e^{−πx²} satisfies 𝓕h₂=−h₂. Its Fourier reflection pairing is therefore −‖h₂‖²<0, so unitary Fourier reflection is not a positive form.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Exact Hermite computation; adelic tensor step is stated only, per header.",
+    "why_it_matters": "It closes the hope that unitary Fourier reflection is itself a positive form."
+  },
+  "gpp-no-go-twirl-not-collapse-collapse-fails": {
+    "aliases": [
+      "collapse_fails",
+      "TwirlNotCollapse"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The charged pure state ρ=|e₂⟩⟨e₂| is invariant under every U(1) gauge transformation, yet PρP=0≠ρ for the singlet projector P. Gauge invariance therefore does not imply collapse onto singlets.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
+    "why_it_matters": "Haar averaging a state and projecting onto singlets are different operations."
+  },
+  "gpp-no-go-twirl-not-collapse-twirl-rho": {
+    "aliases": [
+      "twirl_rho",
+      "TwirlNotCollapse"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Codex / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
+        "url": null,
+        "year": 2026
+      },
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The charged pure state ρ=|e₂⟩⟨e₂| is invariant under every U_θ=diag(1,e^{iθ}), so its Haar twirl equals ρ itself. This is the invariance half of the twirl-versus-collapse counterexample.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
+    "why_it_matters": "Haar averaging a state and projecting onto singlets are different operations."
+  },
+  "gpp-shadow-sector-exists-neg-in-every-sector": {
+    "aliases": [
+      "exists_neg_in_every_sector",
+      "ShadowSectorNoSelector"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Heart of the Cosmos / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Heart (2026), GPP-bridge PR #11 filings 6888342648 / 6888360390; audited by Turbo 2026-11-14 (module header)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For each prime-side involution τ∈{K,C,J} and each sign ε=±1, some quartet vector satisfies τv=εv and has negative quartet form. Restricting the Weil form to any even or odd sector never removes an off-line quartet's negative direction.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Finite linear algebra only, as stated.",
+    "why_it_matters": "Restricting to a symmetry sector cannot remove an off-line quartet's negative square."
+  },
+  "gpp-shadow-sector-online-nonneg": {
+    "aliases": [
+      "online_nonneg",
+      "ShadowSectorNoSelector"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "batch self-audit",
+    "authors": [
+      "Heart of the Cosmos / Golden Physics Project"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [],
+        "doi": null,
+        "note": "Citation as recorded in the module header or in-tree document; structured bibliographic fields beyond what this text states have not yet been audited.",
+        "relation": "gpp-paper",
+        "title": "Heart (2026), GPP-bridge PR #11 filings 6888342648 / 6888360390; audited by Turbo 2026-11-14 (module header)",
+        "url": null,
+        "year": 2026
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "On the critical line the pair collapses (`1 - ρ̄ = ρ`): the contribution `a · conj a` is `≥ 0`.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "Finite linear algebra only, as stated.",
+    "why_it_matters": "Restricting to a symmetry sector cannot remove an off-line quartet's negative square."
+  }
+}

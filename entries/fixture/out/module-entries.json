@@ -1,0 +1,221 @@
+[
+  {
+    "id": "gpp-verify-fock-vacuum",
+    "slug": "gpp-verify-fock-vacuum",
+    "url": "module.html?slug=gpp-verify-fock-vacuum",
+    "module": "GppVerify.Fock.Vacuum",
+    "namespace": "GppVerify.Fock",
+    "title": "Vacuum",
+    "aliases": [],
+    "authors": [],
+    "topic": "Fock",
+    "file": "Fock/Vacuum.lean",
+    "imports": [
+      {
+        "module": "GppVerify.Shadow.Involution",
+        "slug": "gpp-verify-shadow-involution",
+        "resolved": true
+      }
+    ],
+    "declaration_slugs": [
+      "gpp-verify-fock-vacuum-state",
+      "gpp-verify-fock-vacuum-delta-eigenvalue"
+    ],
+    "declaration_count": 2,
+    "proved_count": 1,
+    "stub_count": 0,
+    "open_count": 0,
+    "definition_count": 1,
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Fock.Vacuum GppVerify.Fock Vacuum gpp-verify-fock-vacuum GppVerify.Fock.Vacuum Fock unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "synthesized": false,
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Fock/Vacuum.lean"
+  },
+  {
+    "id": "gpp-verify-primes-euler-product",
+    "slug": "gpp-verify-primes-euler-product",
+    "url": "module.html?slug=gpp-verify-primes-euler-product",
+    "module": "GppVerify.Primes.EulerProduct",
+    "namespace": "GppVerify.Primes",
+    "title": "Euler product",
+    "aliases": [],
+    "authors": [],
+    "topic": "Primes",
+    "file": "Primes/EulerProduct.lean",
+    "imports": [
+      {
+        "module": "GppVerify.Shadow.FixedLine",
+        "slug": "gpp-verify-shadow-fixed-line",
+        "resolved": true
+      },
+      {
+        "module": "Mathlib.NumberTheory.LSeries.RiemannZeta",
+        "slug": "mathlib-number-theory-l-series-riemann-zeta",
+        "resolved": false
+      }
+    ],
+    "declaration_slugs": [
+      "gpp-verify-primes-euler-product",
+      "gpp-verify-primes-euler-product-ne-zero",
+      "gpp-verify-primes-e-corr-sewing-identity",
+      "gpp-verify-primes-s-delta-identification"
+    ],
+    "declaration_count": 4,
+    "proved_count": 1,
+    "stub_count": 1,
+    "open_count": 1,
+    "definition_count": 1,
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Primes.EulerProduct GppVerify.Primes Euler product gpp-verify-primes-euler-product GppVerify.Primes.EulerProduct Primes unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "synthesized": false,
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Primes/EulerProduct.lean"
+  },
+  {
+    "id": "gpp-verify-root",
+    "slug": "gpp-verify-root",
+    "url": "module.html?slug=gpp-verify-root",
+    "module": "GppVerify.Root",
+    "namespace": "GppVerify",
+    "title": "Root",
+    "aliases": [],
+    "authors": [],
+    "topic": "root",
+    "file": "Root.lean",
+    "imports": [
+      {
+        "module": "GppVerify.Shadow.Involution",
+        "slug": "gpp-verify-shadow-involution",
+        "resolved": true
+      }
+    ],
+    "declaration_slugs": [
+      "gpp-verify-root-parity-prime"
+    ],
+    "declaration_count": 1,
+    "proved_count": 1,
+    "stub_count": 0,
+    "open_count": 0,
+    "definition_count": 0,
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Root GppVerify Root gpp-verify-root GppVerify.Root root unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "synthesized": false,
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Root.lean"
+  },
+  {
+    "id": "gpp-verify-shadow-fixed-line",
+    "slug": "gpp-verify-shadow-fixed-line",
+    "url": "module.html?slug=gpp-verify-shadow-fixed-line",
+    "module": "GppVerify.Shadow.FixedLine",
+    "namespace": "GppVerify.Shadow",
+    "title": "Fixed line",
+    "aliases": [],
+    "authors": [],
+    "topic": "Shadow",
+    "file": "Shadow/FixedLine.lean",
+    "imports": [
+      {
+        "module": "GppVerify.Shadow.Involution",
+        "slug": "gpp-verify-shadow-involution",
+        "resolved": true
+      },
+      {
+        "module": "Mathlib.Data.Complex.Basic",
+        "slug": "mathlib-data-complex-basic",
+        "resolved": false
+      }
+    ],
+    "declaration_slugs": [
+      "gpp-verify-shadow-fixed-line-iff"
+    ],
+    "declaration_count": 1,
+    "proved_count": 1,
+    "stub_count": 0,
+    "open_count": 0,
+    "definition_count": 0,
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.FixedLine GppVerify.Shadow Fixed line gpp-verify-shadow-fixed-line GppVerify.Shadow.FixedLine Shadow unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "synthesized": false,
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/FixedLine.lean"
+  },
+  {
+    "id": "gpp-verify-shadow-involution",
+    "slug": "gpp-verify-shadow-involution",
+    "url": "module.html?slug=gpp-verify-shadow-involution",
+    "module": "GppVerify.Shadow.Involution",
+    "namespace": "GppVerify.Shadow",
+    "title": "Involution",
+    "aliases": [
+      "shadow involution module"
+    ],
+    "authors": [],
+    "topic": "Shadow",
+    "file": "Shadow/Involution.lean",
+    "imports": [
+      {
+        "module": "Mathlib.Data.Complex.Basic",
+        "slug": "mathlib-data-complex-basic",
+        "resolved": false
+      }
+    ],
+    "declaration_slugs": [
+      "gpp-verify-shadow-shadow-involution",
+      "gpp-verify-shadow-shadow-involution-involutive",
+      "gpp-verify-shadow-shadow-pair",
+      "gpp-verify-shadow-inst-shadow-pair-inhabited"
+    ],
+    "declaration_count": 4,
+    "proved_count": 1,
+    "stub_count": 0,
+    "open_count": 0,
+    "definition_count": 3,
+    "entry_state": "generated",
+    "explanation": null,
+    "why_it_matters": null,
+    "citations": [],
+    "figures": [],
+    "blueprint_refs": [],
+    "provenance_label": "unclassified-audit-pending",
+    "provenance_note": "Fixture example only: metadata-only module record; provenance unknown, audit pending, entry_state stays generated.",
+    "audited_by": null,
+    "audit_date": null,
+    "search_text": "GppVerify.Shadow.Involution GppVerify.Shadow Involution gpp-verify-shadow-involution shadow involution module GppVerify.Shadow.Involution Shadow unclassified-audit-pending Fixture example only: metadata-only module record; provenance unknown, audit pending, entry_state stays generated.",
+    "synthesized": false,
+    "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify/blob/fixture000000000000000000000000000000000/GppVerify/Shadow/Involution.lean"
+  }
+]

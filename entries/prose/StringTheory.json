@@ -1,0 +1,393 @@
+{
+  "gpp-cayley-dickson-alt-left-oc": {
+    "aliases": [
+      "alternativity octonions"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "entry_state": "prose-complete",
+    "explanation": "Octonion multiplication satisfies left alternativity: (xx)y = x(xy) for all x and y in Oc.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". The source record names a citation that does not yet identify a work: authors 'J. C. Baez and J. Huerta', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "Left alternativity is the weakened associativity that the octonions retain."
+  },
+  "gpp-cayley-dickson-dimension-mem-of-hurwitz": {
+    "aliases": [
+      "Hurwitz dimension conditional"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "A. Hurwitz"
+        ],
+        "doi": null,
+        "note": "cited in module headers as Hurwitz 1898",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1898
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Dimension of A lies in {1,2,4,8}, conditional on the hypothesis.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed (conditional on named open proposition)\".",
+    "why_it_matters": "The theorem is a conditional consequence whose dependence on the hypothesis is visible in its statement."
+  },
+  "gpp-cayley-dickson-hurwitz-classification": {
+    "aliases": [
+      "Hurwitz classification hypothesis"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "A. Hurwitz"
+        ],
+        "doi": null,
+        "note": "cited in module headers as Hurwitz 1898",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1898
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "A. A. Albert"
+        ],
+        "doi": null,
+        "note": "cited in HurwitzHypothesis.lean header",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1947
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "K. Urbanik",
+          "F. B. Wright"
+        ],
+        "doi": null,
+        "note": "cited in HurwitzHypothesis.lean header",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1960
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "HurwitzClassification is the named proposition that absolute-valued algebras have dimension 1, 2, 4, or 8 and are ℝ, Cx, Hq, or Oc respectively.",
+    "provenance_label": "conjecture-open",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"conjecture/named open proposition\".",
+    "why_it_matters": "The classification is imported as a hypothesis with classical citations and is never used as an axiom."
+  },
+  "gpp-cayley-dickson-hurwitz-dimensions-arith": {
+    "aliases": [
+      "Green-Schwarz dimensions arithmetic"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Adding 2 to each element of {1, 2, 4, 8} gives {3, 4, 6, 10}.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The identity is the arithmetic behind the classical Green–Schwarz dimensions and is unconditional."
+  },
+  "gpp-cayley-dickson-not-assoc-oc": {
+    "aliases": [
+      "octonion nonassociativity"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "entry_state": "prose-complete",
+    "explanation": "Octonion multiplication is not associative.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". The source record names a citation that does not yet identify a work: authors 'J. C. Baez and J. Huerta', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "Associativity fails for octonion multiplication."
+  },
+  "gpp-cayley-dickson-nsq-mul-oc": {
+    "aliases": [
+      "octonion norm multiplicativity eight-square"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Norm square is multiplicative on octonions: nsq₃(xy)=nsq₃(x)nsq₃(y).",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". The source record names a citation that does not yet identify a work: authors 'J. C. Baez and J. Huerta', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "The identity is the eight-square identity, and Oc is a composition algebra."
+  },
+  "gpp-cayley-dickson-tri-oc": {
+    "aliases": [
+      "spinor trilinear octonions"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Baez–Huerta spinor trilinear vanishes over Oc.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". The source record names a citation that does not yet identify a work: authors 'J. C. Baez and J. Huerta', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "The vanishing is the trilinear identity at the top of the tower and is distinct from the real-part associator identity."
+  },
+  "gpp-celestial-gaussian-norm-g-principal-le-one": {
+    "aliases": [
+      "Gaussian principal series bounded"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Gaussian factor has norm ≤1 on principal series.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"falsifier/no-go\".",
+    "why_it_matters": "The bound is why the Gaussian factor G passes the boundedness hypothesis in the falsifier."
+  },
+  "gpp-celestial-gaussian-not-unique-under-basic-hypotheses": {
+    "aliases": [
+      "Gaussian falsifier uniqueness celestial"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Two distinct coefficients (1 and G) satisfy meromorphy, shadow covariance, principal-series boundedness.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"falsifier/no-go\".",
+    "why_it_matters": "Those three hypotheses do not determine the coefficient, and extra input is needed."
+  },
+  "gpp-celestial-ope-ope-coeff-comm": {
+    "aliases": [
+      "celestial OPE coefficient symmetry beta"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "OPE coefficient B(Δ₁−1,Δ₂−1) is symmetric.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The identity states the symmetry of the beta coefficient under exchange of its two arguments."
+  },
+  "gpp-celestial-ope-ope-coeff-soft-residue-k": {
+    "aliases": [
+      "soft residues gamma poles k"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Residue at Δ₁=1−k equals opeResidue k Δ₂.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem gives the soft residues at every level through the gamma residues."
+  },
+  "gpp-celestial-ope-ope-coeff-soft-residue1": {
+    "aliases": [
+      "soft residue OPE coefficient"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "The product (Δ₁ − 1)·opeCoeff Δ₁ Δ₂ tends to 1 as Δ₁ tends to 1 in a punctured neighbourhood.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "Soft-residue normalization of the OPE coefficient at Δ₁ = 1."
+  },
+  "gpp-division-algebras-critical-brane-dimensions": {
+    "aliases": [
+      "critical brane dimensions division algebras"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Image under +3 is {4,5,7,11}.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\". The source record names a citation that does not yet identify a work: authors 'J. C. Baez and J. Huerta', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'doubling convention and critical brane dimensions as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "The identity is the finite-set arithmetic behind the critical brane dimensions, and the physics reading is not proved."
+  },
+  "gpp-kerr-cft-zero-spin-not-cardy-all-spins": {
+    "aliases": [
+      "Kerr CFT Cardy zero spin falsifier"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The Cardy count with c = 12J cannot recover A/4G at all spins, and it fails at J = 0.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"falsifier/no-go\".",
+    "why_it_matters": "The theorem refutes the all-spins formulation, the extremal case lies outside the module, and the theorem is not a Cardy derivation."
+  },
+  "gpp-octonion-oc-equiv-o8": {
+    "aliases": [
+      "octonion equivalence bridge"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "entry_state": "prose-complete",
+    "explanation": "The definition gives an equivalence of types Oc ≃ O8 by the coordinate identity.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"definition/construction\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "The equivalence gives one octonion object for downstream use, and companion theorems prove that the operations are preserved."
+  },
+  "gpp-universality-falsifier-not-universality-as-written": {
+    "aliases": [
+      "universality falsifier coupling celestial"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in StringTheory module headers",
+        "relation": "gpp-paper",
+        "title": "Why String Theory Works (v4/v5 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Universality statement as written is false by coupling variation.",
+    "provenance_label": "falsifier-nogo",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"falsifier/no-go\". The source record names a citation that does not yet identify a work: authors 'S. J. Parke and T. R. Taylor', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'four-gluon amplitude form as recorded in UniversalityCouplingFalsifier.lean header'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "Hypotheses (a)–(c) as encoded do not determine the four-gluon observable mhv4sq, because the coupling α_s remains free."
+  }
+}

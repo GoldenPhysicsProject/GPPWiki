@@ -1,0 +1,377 @@
+{
+  "gpp-cpt-sheet-electroweak-anomaly-bookkeeping-bminus-l-preserved": {
+    "aliases": [
+      "B-L preservation electroweak anomaly"
+    ],
+    "entry_state": "draft",
+    "explanation": "B−L change is zero for any generation count and winding.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "The identity is a standard electroweak anomaly-bookkeeping consequence."
+  },
+  "gpp-cpt-sheet-electroweak-anomaly-bookkeeping-two-sheet-oriented-baryon-change-adds": {
+    "aliases": [
+      "two-sheet CPT anomaly relational"
+    ],
+    "entry_state": "draft",
+    "explanation": "Orientation-weighted baryon changes add to twice the single-sheet change: deltaB Ngen k − deltaB Ngen (−k) = 2·deltaB Ngen k.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "The identity gives the two-sheet relational reading of the anomaly bookkeeping."
+  },
+  "gpp-koide-koide-epsilon-eq-sqrt-two": {
+    "aliases": [
+      "Koide epsilon sqrt2"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean",
+        "relation": "gpp-paper",
+        "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "A nonnegative real ε with ε² = 2 equals √2.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The identity is algebra downstream of the empirical Koide ratio, and no masses are derived."
+  },
+  "gpp-pati-salam-hypercharge-delta-r-neutral-component": {
+    "aliases": [
+      "hypercharge neutral triplet breaking"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Triplet component with X=6, T3R=−1 is hypercharge-neutral.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The neutral component is available for the usual breaking pattern as arithmetic only."
+  },
+  "gpp-pati-salam-hypercharge-right-quark-doublet-weights": {
+    "aliases": [
+      "SU2R doublet hypercharge reconstruction"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Observed right-quark hypercharges reconstruct SU(2)_R weights ±1.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "Right-handed quarks form a doublet in the Pati–Salam reading of the charges."
+  },
+  "gpp-prime-pati-salam-spectrum-chiral-family-dimension": {
+    "aliases": [
+      "16 Weyl family Pati-Salam spectrum"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "The count for one chiral family is 4·2 + 4·2 = 16 Weyl slots.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The count is the finite spectrum-carrier count for one generation including ν_R."
+  },
+  "gpp-prime-pati-salam-spectrum-cubic-hypercharge-anomaly-zero": {
+    "aliases": [
+      "cubic anomaly cancellation hypercharge"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Cubic U(1)_Y anomaly coefficient sum vanishes.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The vanishing is one of the exact anomaly-cancellation checks of the standard assignments."
+  },
+  "gpp-prime-pati-salam-spectrum-left-quark-charges": {
+    "aliases": [
+      "quark charges hypercharge B-L"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Left quark doublet charges are 2/3 and −1/3.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The charge assignments are reproduced from isospin and B−L inputs and are not derived from dynamics."
+  },
+  "gpp-prime-pati-salam-spectrum-su3-sq-hypercharge-anomaly-zero": {
+    "aliases": [
+      "SU3 anomaly cancellation"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Mixed SU(3)²U(1)_Y coefficient 2(1/6)−2/3+1/3 vanishes.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\".",
+    "why_it_matters": "The vanishing is the colour-hypercharge anomaly check at finite-arithmetic scope."
+  },
+  "gpp-relational-charge-finite-fock-toy-fock-basis-spectrum": {
+    "aliases": [
+      "finite Fock toy charge spectrum"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Four occupation states have charges 0,+1,−1,0 and energies 0,ε,ε,2ε.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"definition/construction\".",
+    "why_it_matters": "The complete charge and energy table of the four-state finite Fock toy; ε is an input scale and no mass is derived."
+  },
+  "gpp-sm-anomaly-global-conjugacy-lock-anomaly-free-iff-all-orientations-locked": {
+    "aliases": [
+      "anomaly conjugacy lock orientation"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Anomaly-free iff all five orientation bits are equal.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP-native novel result\".",
+    "why_it_matters": "No partial conjugacy flip survives anomaly cancellation within the fixed content, and the novelty label remains pending a literature audit."
+  },
+  "gpp-sm-anomaly-global-conjugacy-lock-no-single-q-conjugacy-flip": {
+    "aliases": [
+      "single flip anomaly no-go"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean",
+        "relation": "gpp-paper",
+        "title": "Which Way Is Forward? (v18/v19 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "Flipping only Q to its conjugate breaks anomaly cancellation.",
+    "provenance_label": "gpp-native-novel",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP-native novel result\".",
+    "why_it_matters": "The theorem is a concrete corollary of the locking theorem."
+  },
+  "gpp-sm-exactly-three-doublings": {
+    "aliases": [
+      "three doublings Cayley-Dickson generations"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "A. Hurwitz"
+        ],
+        "doi": null,
+        "note": "cited in module headers as Hurwitz 1898",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1898
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean",
+        "relation": "gpp-paper",
+        "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "There are exactly three proper Cayley–Dickson doublings in the stage set.",
+    "provenance_label": "definition-construction",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"definition/construction\".",
+    "why_it_matters": "The count is the finite counting layer under the three-generations discussion."
+  },
+  "gpp-sm-hurwitz-dimension-hypothesis": {
+    "aliases": [
+      "Hurwitz hypothesis division algebras"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "A. Hurwitz"
+        ],
+        "doi": null,
+        "note": "cited in module headers as Hurwitz 1898",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 1898
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "HurwitzDimensionHypothesis is the named proposition that normed division algebra dimensions lie in {1, 2, 4, 8}.",
+    "provenance_label": "conjecture-open",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"conjecture/named open proposition\".",
+    "why_it_matters": "The proposition records the classification as a hypothesis with its formalization caveat, not as a proved theorem."
+  },
+  "gpp-sm-three-generations-of-link6-and-anomaly": {
+    "aliases": [
+      "Link 6 three generations conditional anomaly"
+    ],
+    "citations": [
+      {
+        "arxiv": null,
+        "authors": [
+          "L. Boyle",
+          "N. Turok"
+        ],
+        "doi": null,
+        "note": "cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021",
+        "relation": "primary-source",
+        "title": null,
+        "url": null,
+        "year": 2021
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "Daniel Toupin (Golden Physics Project)"
+        ],
+        "doi": null,
+        "note": "GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean",
+        "relation": "gpp-paper",
+        "title": "On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)",
+        "url": null,
+        "year": null
+      }
+    ],
+    "entry_state": "draft",
+    "explanation": "The theorem derives nGen = 3 conditionally from Link 6 together with the anomaly-counting input.",
+    "provenance_label": "conjecture-open",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"conjecture/named open proposition\".",
+    "why_it_matters": "The theorem gives the exact logical shape of the generation argument with every physics input explicit, and Link 6 remains open."
+  },
+  "gpp-weinberg-su5-weinberg-su5": {
+    "aliases": [
+      "Weinberg angle SU5 3/8"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "entry_state": "prose-complete",
+    "explanation": "Under the stated hypotheses, g′²/(g² + g′²) = 3/8, the SU(5) value of sin²θ_W at the unification scale.",
+    "provenance_label": "classical-transcribed",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"classical transcribed\". The source record names a citation that does not yet identify a work: authors 'H. Georgi and S. L. Glashow', year 'unknown (not given in source)', title 'unknown (title not given in source)', reference 'SU(5) embedding derivation as recorded in WeinbergSU5.lean header'. The bibliographic fields are unknown until a source is cited.",
+    "why_it_matters": "The theorem is the classical SU(5) angle algebra, and the running to M_Z is not included."
+  }
+}

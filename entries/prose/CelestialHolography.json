@@ -1,0 +1,439 @@
+{
+  "gpp-arithmetic-tempered-principal-series-centered-tempered-iff-principal": {
+    "aliases": [
+      "tempered principal series selector"
+    ],
+    "entry_state": "draft",
+    "explanation": "Centered Mellin character is tempered exactly when Re ρ = 1/2.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "Temperedness selects the principal axis; no zero location follows without a bridge."
+  },
+  "gpp-conformal-primary-wavefunction-box-conformal-primary": {
+    "aliases": [
+      "wave equation null primary"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The conformal primary wavefunction satisfies the wave equation for null q.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "Massless primary wavefunctions are on-shell solutions, as the celestial basis requires."
+  },
+  "gpp-conformal-primary-wavefunction-mellin-plane-wave-eq": {
+    "aliases": [
+      "Mellin plane wave conformal primary gamma"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      },
+      {
+        "arxiv": "1701.00049",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao",
+          "A. Strominger"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049",
+        "relation": "primary-source",
+        "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Regularised Mellin transform of the plane wave equals Γ(Δ)(ε−σ i q·X)^(−Δ).",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem gives the closed form of the conformal primary wavefunction from its Mellin definition."
+  },
+  "gpp-conformal-shadow-principal-series-anti-linear-shadow-fixed-iff": {
+    "aliases": [
+      "anti-linear shadow fixed locus"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The anti-linear reflection Δ ↦ d−conj(Δ) fixes exactly Re Δ = d/2 pointwise.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem distinguishes the axis-fixing unitary-interface reflection from the holomorphic shadow pairing."
+  },
+  "gpp-conformal-shadow-principal-series-conformal-shadow-eq-conj-iff": {
+    "aliases": [
+      "principal series conjugation axis"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "A. W. Knapp",
+          "E. M. Stein"
+        ],
+        "doi": null,
+        "note": "Ann. of Math. (2) 93 (1971), 489-578",
+        "relation": "primary-source",
+        "title": "Intertwining operators for semisimple groups",
+        "url": null,
+        "year": 1971
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Shadow equals complex conjugation exactly when Re Δ = d/2.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem characterizes the principal-series axis as the conjugation locus."
+  },
+  "gpp-conformal-shadow-principal-series-conformal-shadow-involutive": {
+    "aliases": [
+      "shadow involution"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow label map Δ ↦ d−Δ applied twice returns Δ.",
+    "figures": [
+      {
+        "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+        "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+        "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+        "id": "shadow-involution-strip",
+        "kind": "diagram",
+        "label": "exact coordinate diagram",
+        "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+        "source": "figures/make_figures.py",
+        "src": "assets/figures/shadow-involution-strip.svg",
+        "title": "The shadow involution and its fixed line"
+      }
+    ],
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem establishes the shadow as an involution pairing spectral points."
+  },
+  "gpp-conformal-shadow-principal-series-doubled-arithmetic-shadow-eq-two-dimensional": {
+    "aliases": [
+      "Delta=2s doubling celestial shadow"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1701.00049",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao",
+          "A. Strominger"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049",
+        "relation": "primary-source",
+        "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Doubling intertwines s↦1−s with the d=2 shadow Δ↦2−Δ.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The identity reconciles the d = 1 and d = 2 conventions so that neither is mistaken for a distinct claim."
+  },
+  "gpp-conformal-shadow-principal-series-one-dimensional-shadow-eq-arithmetic": {
+    "aliases": [
+      "d=1 shadow arithmetic reflection"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "At d=1 the shadow is s ↦ 1−s.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The identity identifies the d = 1 celestial shadow with the arithmetic functional-equation reflection."
+  },
+  "gpp-conformal-shadow-principal-series-one-dimensional-shadow-eq-conj-iff": {
+    "aliases": [
+      "critical line principal series"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "At d=1, shadow equals conjugation exactly on Re s = 1/2.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The critical line is the principal-series axis in the d = 1 convention."
+  },
+  "gpp-half-density-dilation-norm-eigen-eq-one-iff-shadow": {
+    "aliases": [
+      "half-density dilation unitarity shadow"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Dilation eigenvalue has unit modulus iff shadow equals conjugation.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem ties dilation unitarity to the principal axis in every dimension."
+  },
+  "gpp-mellin-power-law-classification": {
+    "aliases": [
+      "Mellin power law classification scale"
+    ],
+    "entry_state": "draft",
+    "explanation": "Continuous multiplicative self-maps of positive reals are exactly power laws ω^α for unique real α.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "Power laws are the characters of scale; α positivity is correctly not part of the classification."
+  },
+  "gpp-mellin-scale-shadow-norm-sq": {
+    "aliases": [
+      "scale shadow L2 unitarity"
+    ],
+    "entry_state": "draft",
+    "explanation": "Half-density scale shadow preserves squared L² mass on (0,∞).",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\". No citation is recorded in the source for this declaration, and the citation fields are unknown until a source is cited.",
+    "why_it_matters": "Scale inversion is unitary at half-density weight, the d=1 shadow mechanism."
+  },
+  "gpp-principal-series-dilation-bridge-celestial-principal-iff-dilation-unitary": {
+    "aliases": [
+      "celestial principal dilation unitary"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1701.00049",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao",
+          "A. Strominger"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065026; arXiv:1701.00049",
+        "relation": "primary-source",
+        "title": "Flat space amplitudes and conformal symmetry of the celestial sphere",
+        "url": null,
+        "year": 2017
+      },
+      {
+        "arxiv": null,
+        "authors": [
+          "A. W. Knapp",
+          "E. M. Stein"
+        ],
+        "doi": null,
+        "note": "Ann. of Math. (2) 93 (1971), 489-578",
+        "relation": "primary-source",
+        "title": "Intertwining operators for semisimple groups",
+        "url": null,
+        "year": 1971
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Re Δ = 1 holds exactly when the half-density dilation character has unit modulus.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem is the celestial-axis form of dilation unitarity."
+  },
+  "gpp-pss-shadow-transform-shadow-dilate": {
+    "aliases": [
+      "shadow dilation covariance weight"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "For λ > 0, shadow intertwines dilation of weight Δ with dilation of weight d − Δ.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The intertwining identity states that the shadow output transforms as a primary of dimension d − Δ."
+  },
+  "gpp-pss-shadow-transform-shadow-massless-primary-of-kernel-identity": {
+    "aliases": [
+      "kernel identity massless primary conditional"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "Under the named kernel identity, the massless-primary shadow formula S_{d−Δ}φ_{d−Δ} = (−X²)^(Δ−d/2)φ_Δ holds.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result (conditional on named open proposition)\".",
+    "why_it_matters": "The theorem shows exactly what the open kernel identity would give, with the obligation named rather than assumed silently."
+  },
+  "gpp-pss-shadow-transform-shadow-translate": {
+    "aliases": [
+      "shadow transform translation covariance"
+    ],
+    "audit_date": "2026-12-18",
+    "audited_by": "GPPWiki audit lane",
+    "citations": [
+      {
+        "arxiv": "1705.01027",
+        "authors": [
+          "S. Pasterski",
+          "S.-H. Shao"
+        ],
+        "doi": null,
+        "note": "Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027",
+        "relation": "primary-source",
+        "title": "Conformal basis for flat space amplitudes",
+        "url": null,
+        "year": 2017
+      }
+    ],
+    "entry_state": "prose-complete",
+    "explanation": "The shadow integral operator commutes with translations.",
+    "provenance_label": "gpp-formalization-known",
+    "provenance_note": "The provenance label was recorded by prose batch celestial-sm-ym-string from the module header and blueprint at the pinned commit. The original label read \"GPP formalization of known result\".",
+    "why_it_matters": "The theorem proves translation covariance of the shadow integral operator as an equality of Lean integrals for every function f."
+  }
+}
