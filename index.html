@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GPPWiki — the encyclopedia of GPPVerify</title>
+<meta name="description" content="An article for every Lean statement, module, and concept in GPPVerify, with the dependency web between them.">
+<link rel="stylesheet" href="./assets/css/main.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="./">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="./index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="./index.html" aria-current="page">Home</a><a href="./article.html">Statements</a><a href="./module.html">Modules</a><a href="./concept.html">Concepts</a><a href="./graph.html">Dependency web</a><a href="./blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<section class="hero">
+  <p class="eyebrow">Golden Physics Project · Encyclopedia</p>
+  <h1>GPPWiki</h1>
+  <p class="lede">GPPWiki is the encyclopedia of <strong>GPPVerify</strong>, which is the Lean formalisation of the Golden Physics Project. The encyclopedia contains an article for every statement, every module, and every concept, together with the dependency web that joins them and reading paths through the whole.</p>
+  <p class="formula">s = Δ &nbsp;·&nbsp; Δ ↦ 1 − Δ &nbsp;·&nbsp; Re Δ = 1/2 &nbsp;·&nbsp; w = s/(1−s)</p>
+  <div class="counts" aria-label="Exact counts from the loaded data">
+    <div class="count"><div class="n" data-count="modules">—</div><div class="l">Modules</div></div>
+    <div class="count"><div class="n" data-count="entries">—</div><div class="l">Entries</div></div>
+    <div class="count"><div class="n" data-count="proved">—</div><div class="l">Proved</div></div>
+    <div class="count"><div class="n" data-count="stub">—</div><div class="l">Stubs</div></div>
+    <div class="count"><div class="n" data-count="open">—</div><div class="l">Open</div></div>
+    <div class="count"><div class="n" data-count="topics">—</div><div class="l">Topics</div></div>
+  </div>
+  <p class="small muted">Counts are exact for the data this page loaded, pinned at commit
+  <span class="mono" data-pinned-commit>loading…</span>. Status is stated as it stands. The status
+  <span class="badge proved">proved</span> means that the statement is kernel-checked. The status
+  <span class="badge stub">stub</span> means that the statement is present and the work is pending. The status
+  <span class="badge open">open</span> means that the item is a named obligation that has not yet been built.
+  Provenance is stated the same way, including
+  <span class="badge provenance prov-unclassified-audit-pending">Unclassified — audit pending</span>
+  for generated entries whose origin has not yet been audited.</p>
+</section>
+
+<h2>Reading paths</h2>
+<div class="paths">
+  <article class="card path"><h3>The identification, in order</h3>
+    <p>This path states what s = Δ says and what remains to be derived.</p>
+    <ol>
+      <li><a href="concepts/shadow-involution-and-disk.html">The shadow involution and the disk</a></li>
+      <li><a href="concepts/s-equals-delta.html">s = Δ</a></li>
+      <li><a href="concepts/e-corr-and-sewing.html">e_corr and the sewing identity</a></li>
+      <li><a href="article.html?slug=gpp-shadow-theory-riemann-hypothesis-of-s-eq-delta">riemannHypothesis_of_s_eq_delta (entry)</a></li>
+    </ol></article>
+  <article class="card path"><h3>Why the zeros are on the line</h3>
+    <p>The statement is proved, and the mission is the theory of why the zeros are on the line.</p>
+    <ol>
+      <li><a href="concepts/s-equals-delta.html">s = Δ</a></li>
+      <li><a href="article.html?slug=gpp-shadow-theory-riemann-hypothesis-of-s-eq-delta">Identification implies the Riemann hypothesis statement</a></li>
+      <li><a href="article.html?slug=gpp-riemann-cayley-unitarity-boundary-cayley-eq-one-iff">The critical line as the unit circle</a></li>
+      <li><a href="graph.html">The dependency web</a></li>
+    </ol></article>
+  <article class="card path"><h3>How this encyclopedia is made</h3>
+    <p>This path describes the extraction, the canon, and the curated blueprint layer.</p>
+    <ol>
+      <li><a href="concepts/blueprint-and-canon.html">The blueprint and the canon</a></li>
+      <li><a href="module.html">Modules</a></li>
+      <li><a href="article.html">All statements</a></li>
+      <li><a href="blueprint/">The blueprint</a></li>
+    </ol></article>
+</div>
+
+<h2>Simulations</h2>
+<p>Three interactive simulations compute the mathematics they display, and each page
+states which of its claims are exact and which are illustrative. A simulation is an
+instrument for seeing a formula move, and it is never presented as a proof.</p>
+<div class="grid">
+  <article class="card"><h3><a href="simulations/disk-shadow.html">The disk and shadow explorer</a></h3>
+    <p>The disk coordinate w = s/(1−s) is computed exactly as s moves, with its shadow
+    1−s, the conjugate quartet, and the critical line as the unit circle.</p></article>
+  <article class="card"><h3><a href="simulations/prime-window.html">The prime-window explorer</a></h3>
+    <p>A cosine annihilator term at lag v is visible in a window of length L exactly when
+    v is less than L, and the prime lags log 2, log 3, and log 5 are marked.</p></article>
+  <article class="card"><h3><a href="simulations/virasoro-modes.html">The Virasoro mode explorer</a></h3>
+    <p>The parameters c = 1 + 12τ², h = 1/4 + τ², and κ = 1/2 + iτ are computed exactly,
+    with the shadow τ ↦ −τ and the formalisation status stated on the page.</p></article>
+</div>
+
+<h2>Provenance</h2>
+<p>Every entry states where its result comes from: a GPP-native novel result,
+a GPP formalization of a known result, work imported from elsewhere, a
+classical result transcribed, a definition or construction, a falsifier or
+no-go result, a conjecture or open obligation, a stub, numerical evidence,
+or, stated plainly, unclassified, with its provenance audit still pending.
+Entries in that last state are generated drafts, not finished articles.</p>
+<div class="grid" id="provenance-index"><p class="skeleton">Loading provenance counts from data…</p></div>
+
+<h2>Topics</h2>
+<div class="grid" id="topic-index"><p class="skeleton">Loading topics from data…</p></div>
+
+<h2>Concepts</h2>
+<div class="grid" id="concept-index"><p class="skeleton">Loading concepts from data…</p></div>
+
+<h2>Modules</h2>
+<div class="grid" id="module-index"><p class="skeleton">Loading modules from data…</p></div>
+
+<div class="callout">
+  <h3 style="margin-top:0">The blueprint</h3>
+  <p>The <a href="blueprint/">blueprint</a> is the curated narrative layer of the project —
+  the argument told in order. This encyclopedia is the reference layer beneath the blueprint. It contains every statement and module exactly as extracted, together with the status of each item and its place in the dependency web.</p>
+</div>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="./article.html">Statements</a> · <a href="./module.html">Modules</a> ·
+      <a href="./concept.html">Concepts</a> · <a href="./graph.html">Dependency web</a> ·
+      <a href="./blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="./assets/js/app.js"></script>
+<script src="assets/js/home.js"></script>
+</body>
+</html>

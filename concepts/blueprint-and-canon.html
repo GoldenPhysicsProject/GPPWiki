@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The blueprint and the canon — GPPWiki</title>
+<meta name="description" content="The blueprint is the curated narrative layer; the encyclopedia states what exists and is proved, and labels the rest.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html" aria-current="page">Concepts</a><a href="../graph.html">Dependency web</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / <a href="../concept.html">Concepts</a></nav>
+<p class="eyebrow">Concept</p>
+<h1>The blueprint and the canon</h1>
+<p class="lede">The blueprint is the curated narrative layer; the encyclopedia states what exists and is proved, and labels the rest.</p>
+
+<p>The project publishes two layers. The <a href="../blueprint/">blueprint</a> is the
+curated narrative layer: the argument told in order, for a reader who is following the proof from the beginning. This encyclopedia is the reference layer. It contains an article for every statement, module, and concept in GPPVerify, generated from the source at a pinned commit, with dependencies and dependents linked in both directions.</p>
+<p>The canon of both layers is the same: claim what has been done and nothing more.
+What exists and is proved is stated plainly. Hypotheses are named, conjectures are
+labelled, and an open item is called open. Every article here carries its status, which is proved, stub, or open, for exactly that reason.</p>
+
+<figure class="wiki-figure" id="fig-counts-by-topic"><img src="../assets/figures/counts-by-topic.svg" alt="Horizontal bar chart with one row per topic and two panels. The left panel gives the module count per topic and the right panel gives the proved-declaration count per topic, each on a linear count scale with the exact count printed beside every bar. The RiemannHypothesis topic is the largest in both panels." loading="lazy"><figcaption><strong>Modules and proved declarations by topic.</strong> The chart gives the exact module count and proved-declaration count for each of the 20 topics in GPPVerify at pinned commit 29eb87b7, taken from the generated coverage data. The corpus holds 18,388 declarations in 1,714 module entries, of which 13,931 declarations are proved, 4,405 are definitions, and 52 are stubs. Both panels use linear count scales, so the RiemannHypothesis topic dominates each panel in proportion to its actual size, and every bar carries its exact count as a label. <span class="figure-meta">exact data plot · entries/data/coverage.json per-topic counts generated from the extraction at the pinned commit. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+<h2>Related entries</h2>
+<ul class="dep-list"><li><a href="../article.html?slug=gpp-shadow-theory-riemann-hypothesis-of-s-eq-delta">Identification implies the Riemann hypothesis statement</a></li></ul>
+<p class="small muted">Entry links resolve against the loaded data; statuses are shown on each article.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+
+</body>
+</html>

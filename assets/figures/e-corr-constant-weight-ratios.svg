@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="445" viewBox="0 0 780 445" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Constant-weight e_corr selector ratios</title>
+<desc id="fig-desc">Table of recorded constant-weight e_corr selector ratios. At window length 0.2 the ratio is 1.976, at window length 0.4 the ratio is 1.283, and at window length 0.6 the ratio is 0.877.</desc>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter,
+         Helvetica, Arial, sans-serif; fill: #1c1e22; }
+  .muted { fill: #555b64; }
+  .small { font-size: 13px; }
+  .label { font-size: 15px; }
+  .strong { font-size: 15px; font-weight: 650; }
+  .title { font-size: 20px; font-weight: 700; }
+  .mono { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; }
+  .axis { stroke: #8a8f98; stroke-width: 1.2; }
+  .grid { stroke: #8a8f98; stroke-width: 0.7; opacity: 0.45; }
+  .gold { stroke: #D99A16; fill: none; }
+  .gold-fill { fill: #D99A16; }
+  .wash { fill: #D99A16; opacity: 0.10; }
+  .wash2 { fill: #8a8f98; opacity: 0.10; }
+  .box { fill: #8a8f98; fill-opacity: 0.08; stroke: #8a8f98; stroke-width: 1.1; }
+  .edge { stroke: #8a8f98; stroke-width: 1.4; fill: none; }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #e8e6e1; }
+    .muted { fill: #a7adb8; }
+  }
+</style>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#D99A16"/></marker><marker id="arrow-grey" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#8a8f98"/></marker></defs>
+<text x="40.0" y="44.0" class="title" text-anchor="start" >Constant-weight e_corr: recorded selector ratios</text>
+<text x="40.0" y="70.0" class="small muted" text-anchor="start" >Numerical evidence, presented as a table so that no trend is implied.</text>
+<text x="40.0" y="120.0" class="strong" text-anchor="start" >Window length L</text>
+<text x="300.0" y="120.0" class="strong" text-anchor="start" >Recorded ratio</text>
+<text x="520.0" y="120.0" class="strong" text-anchor="start" >Reading</text>
+<line x1="40.0" y1="134.0" x2="740.0" y2="134.0" class="gold" stroke-width="2.5"/>
+<text x="40.0" y="172.0" class="label mono" text-anchor="start" >0.2</text>
+<text x="300.0" y="172.0" class="label mono" text-anchor="start" >1.976</text>
+<text x="520.0" y="172.0" class="label" text-anchor="start" >ratio above 1</text>
+<line x1="40.0" y1="186.0" x2="740.0" y2="186.0" class="grid" />
+<text x="40.0" y="218.0" class="label mono" text-anchor="start" >0.4</text>
+<text x="300.0" y="218.0" class="label mono" text-anchor="start" >1.283</text>
+<text x="520.0" y="218.0" class="label" text-anchor="start" >ratio above 1</text>
+<line x1="40.0" y1="232.0" x2="740.0" y2="232.0" class="grid" />
+<text x="40.0" y="264.0" class="label mono" text-anchor="start" >0.6</text>
+<text x="300.0" y="264.0" class="label mono" text-anchor="start" >0.877</text>
+<text x="520.0" y="264.0" class="label" text-anchor="start" >ratio below 1</text>
+<line x1="40.0" y1="278.0" x2="740.0" y2="278.0" class="grid" />
+<text x="40.0" y="330.0" class="label" text-anchor="start" >A constant weight would require the ratio to take one value at every window length.</text>
+<text x="40.0" y="356.0" class="label" text-anchor="start" >The recorded values do not, and that is the falsifier.</text>
+<text x="40.0" y="396.0" class="small muted" text-anchor="start" >Source: recorded constant-weight falsifier values in the programme record.</text>
+<text x="40.0" y="418.0" class="small muted" text-anchor="start" >GPPVerify pinned commit 29eb87b7. Numerical evidence, not a proof.</text>
+</svg>

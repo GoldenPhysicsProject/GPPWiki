@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dependency web — GPPWiki</title>
+<meta name="description" content="The dependency web of GPPVerify: every entry a node, every dependency an edge.">
+<link rel="stylesheet" href="./assets/css/main.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="./">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="./index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="./index.html">Home</a><a href="./article.html">Statements</a><a href="./module.html">Modules</a><a href="./concept.html">Concepts</a><a href="./graph.html" aria-current="page">Dependency web</a><a href="./blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<p class="eyebrow">Encyclopedia</p>
+<h1>The dependency web</h1>
+<p class="lede">Every entry is a node, and every dependency is an arrow from the entry that is used to the entry that uses it. The reader can drag nodes, scroll to zoom, drag the background to pan, and click a node to open its article. The reader can also filter the web by topic, module, or status.</p>
+<div class="filters">
+  <label>Topic<select id="g-topic"><option value="">All topics</option></select></label>
+  <label>Module<select id="g-module"><option value="">All modules</option></select></label>
+  <label>Status<select id="g-status"><option value="">All statuses</option>
+    <option>proved</option><option>stub</option><option>open</option></select></label>
+  <label>Provenance<select id="g-provenance"><option value="">All provenance</option></select></label>
+  <button class="btn" id="g-reset" type="button">Reset view</button>
+</div>
+<div class="graph-shell">
+  <div class="graph-bar"><span id="graph-count">Loading graph from data…</span></div>
+  <canvas id="graph-canvas" aria-label="Dependency graph canvas. A list of the same nodes follows below."></canvas>
+</div>
+<div id="graph-tip" hidden></div>
+<div class="legend">
+  <span><span class="dot filled"></span>proved</span>
+  <span><span class="dot"></span>stub</span>
+  <span><span class="dot" style="border-style:dashed"></span>open</span>
+  <span>Node size grows with the number of dependency edges.</span>
+</div>
+<h2>Visible nodes</h2>
+<p class="muted small">The following list contains the same nodes as the canvas in a keyboard-navigable form.</p>
+<ul class="entry-list" id="graph-node-list"></ul>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="./article.html">Statements</a> · <a href="./module.html">Modules</a> ·
+      <a href="./concept.html">Concepts</a> · <a href="./graph.html">Dependency web</a> ·
+      <a href="./blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="./assets/js/app.js"></script>
+<script src="assets/js/graph.js"></script>
+</body>
+</html>

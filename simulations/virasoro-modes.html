@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Virasoro mode explorer — GPPWiki simulations</title>
+<meta name="description" content="An interactive explorer for c = 1 + 12τ², h = 1/4 + τ², and κ = 1/2 + iτ, with the shadow τ ↦ −τ and an honest statement of the formalisation status.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="./simulations.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html">Concepts</a><a href="../graph.html">Dependency web</a><a href="./disk-shadow.html" aria-current="page">Simulations</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / Simulations / The Virasoro mode explorer</nav>
+<p class="eyebrow">Simulation</p>
+<h1>The Virasoro mode explorer</h1>
+<p class="lede">This page computes the mode parameters c = 1 + 12τ², h = 1/4 + τ², and
+κ = 1/2 + iτ as the real parameter τ moves, together with the shadow τ ↦ −τ. The shadow
+leaves c and h unchanged, and it sends κ to 1 − κ on the line Re κ = 1/2.</p>
+
+<p><span class="scope-label exact">Exact algebra</span> The formulas on this page are exact
+algebra in the real parameter τ, and every displayed number is those formulas evaluated in
+double precision. The convention for the central charge is stated in the formula itself,
+c = 1 + 12τ², and the weight satisfies h = κ(1−κ) exactly, since
+(1/2 + iτ)(1/2 − iτ) = 1/4 + τ². The shadow τ ↦ −τ leaves c and h unchanged because both
+depend on τ², and it sends κ = 1/2 + iτ to 1 − κ = 1/2 − iτ, which for real τ is also the
+complex conjugate of κ.</p>
+<p><span class="scope-label illustrative">Status</span> The Virasoro stack is not on the
+main branch of GPPVerify at the pinned commit for this encyclopedia. That statement was
+checked against the extraction data for the pin: a case-insensitive search of the module
+names and the declaration names finds no module and no declaration whose name contains
+Virasoro, Witt, or Feigin. The parametrisation displayed here is therefore the stated
+parametrisation of work that stands on a branch, and this page does not present it as a
+formalised result. When the stack merges, this page and its status statement are to be
+revised together. A simulation is never a proof.</p>
+
+<div class="sim-controls">
+  <div class="sim-control">
+    <label for="tau-range">τ, the mode parameter</label>
+    <div class="row">
+      <input id="tau-range" type="range" min="0" max="5" step="0.01" value="1">
+      <input id="tau-number" type="number" min="0" max="5" step="0.01" value="1"
+        aria-label="Tau, numeric value">
+    </div>
+    <span class="range-note">The range of τ is 0 to 5, in steps of 0.01. Over this range c
+    runs from 1 to 301, and h runs from 0.25 to 25.25. The shadow parameter −τ is computed
+    and displayed, and it needs no separate control because c and h do not change under
+    it.</span>
+  </div>
+</div>
+<div class="sim-presets" role="group" aria-label="Preset values of tau">
+  <button type="button" data-preset-tau="0">τ = 0, where c = 1 and h = 1/4</button>
+  <button type="button" data-preset-tau="1">τ = 1, where c = 13 and h = 5/4</button>
+  <button type="button" data-preset-tau="2.5">τ = 2.5, where c = 76 and h = 6.5</button>
+  <button type="button" data-preset-tau="5">τ = 5, where c = 301 and h = 25.25</button>
+</div>
+<p class="small muted">Every control on this page is a slider, a number input, or a button,
+so the page is fully operable from the keyboard. Nothing on this page animates, so the
+page is still under a reduced-motion setting.</p>
+
+<div class="sim-panels">
+  <section class="sim-panel">
+    <h3>κ and its shadow</h3>
+    <canvas id="kappa-plane" role="img"
+      aria-label="The kappa plane, with kappa and its shadow on the line Re kappa = 1/2."></canvas>
+    <p class="panel-note">The gold line is the line Re κ = 1/2, and the vertical axis is
+    Im κ from −5 to 5. The filled point is κ = 1/2 + iτ, and the open point is its shadow
+    1 − κ = 1/2 − iτ. The two points coincide at τ = 0.</p>
+  </section>
+  <section class="sim-panel">
+    <h3>c and h against τ</h3>
+    <canvas id="curve-plane" role="img"
+      aria-label="The curves for c and h against tau, each against its own labelled axis."></canvas>
+    <p class="panel-note">The horizontal axis is τ from 0 to 5. The gold curve is
+    c = 1 + 12τ² against the left axis, and the plain curve is h = 1/4 + τ² against the
+    right axis. The two vertical scales differ, because c reaches 301 while h reaches
+    25.25, and each axis is labelled with its own values.</p>
+  </section>
+</div>
+
+<div class="sim-verdict"><p id="virasoro-verdict" aria-live="polite">At τ = 1, the central
+charge is c = 13 and the weight is h = 1.25.</p></div>
+
+<h2>Readout</h2>
+<table class="sim-readout">
+  <tbody>
+    <tr><th scope="row">τ</th><td class="num"><output id="read-tau">1</output></td></tr>
+    <tr><th scope="row">Shadow parameter −τ</th><td class="num"><output id="read-shadow-tau">−1</output></td></tr>
+    <tr><th scope="row">Central charge c = 1 + 12τ²</th><td class="num"><output id="read-c">13</output></td></tr>
+    <tr><th scope="row">Weight h = 1/4 + τ²</th><td class="num"><output id="read-h">1.25</output></td></tr>
+    <tr><th scope="row">κ = 1/2 + iτ</th><td class="num"><output id="read-kappa">0.5 + 1i</output></td></tr>
+    <tr><th scope="row">Shadow 1 − κ</th><td class="num"><output id="read-shadow-kappa">0.5 − 1i</output></td></tr>
+  </tbody>
+</table>
+
+<h2>What this page does not show</h2>
+<p>This page shows three formulas and one symmetry, and it shows them exactly. It does not
+show a Virasoro algebra acting on anything, it does not show a Fock space, and it does not
+tie these parameters to any zero of any function. Those constructions are the branch work
+whose status is stated above, and their status will be stated on the article pages of the
+encyclopedia when they are extracted from the tree. The reader who wants the surrounding
+concepts should read <a href="../concepts/s-equals-delta.html">the s = Δ concept
+article</a> and
+<a href="../concepts/shadow-involution-and-disk.html">the shadow involution and disk
+article</a>, whose shadow map is the same involution that appears here as τ ↦ −τ.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="./disk-shadow.html">Simulations</a> · <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+<script src="./sim-core.js"></script>
+<script src="./sim-ui.js"></script>
+<script src="./virasoro-modes.js"></script>
+</body>
+</html>

@@ -1,0 +1,500 @@
+{
+  "pinned_commit": "sample-data (not a real commit)",
+  "sample": true,
+  "nodes": [
+    {
+      "slug": "shadow-involution-def",
+      "name": "GppVerify.Shadow.involution",
+      "title": "The shadow involution",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "shadow-fixed-line",
+      "name": "GppVerify.Shadow.fixedLine",
+      "title": "Fixed line of the shadow involution",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "gpp-formalization-known"
+    },
+    {
+      "slug": "shadow-involution-involutive",
+      "name": "GppVerify.Shadow.involutive",
+      "title": "The involution is involutive",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "gpp-formalization-known"
+    },
+    {
+      "slug": "disk-coordinate-def",
+      "name": "GppVerify.Shadow.diskCoord",
+      "title": "The disk coordinate w = s / (1 − s)",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "critical-line-unit-circle",
+      "name": "GppVerify.Shadow.criticalLineUnitCircle",
+      "title": "Critical line as unit circle",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "gpp-formalization-known"
+    },
+    {
+      "slug": "exterior-interior-parity",
+      "name": "GppVerify.Shadow.exteriorInterior",
+      "title": "Exterior and interior",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "status": "stub",
+      "provenance_label": "stub"
+    },
+    {
+      "slug": "anti-origin",
+      "name": "GppVerify.Shadow.antiOrigin",
+      "title": "The anti-origin: infinity as −0",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "status": "open",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "four-hemispheres",
+      "name": "GppVerify.Shadow.fourHemispheres",
+      "title": "Four hemispheres, two spheres",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "s-equals-delta-identification",
+      "name": "GppVerify.Identification.sEqDelta",
+      "title": "The s = Δ identification",
+      "kind": "theorem",
+      "module": "GppVerify.Identification.Main",
+      "topic": "Shadow and s = Δ",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "identification-implies-rh",
+      "name": "GppVerify.Identification.impliesRH",
+      "title": "Identification implies the Riemann hypothesis statement",
+      "kind": "theorem",
+      "module": "GppVerify.Identification.Main",
+      "topic": "Shadow and s = Δ",
+      "status": "proved",
+      "provenance_label": "gpp-native-novel"
+    },
+    {
+      "slug": "e-corr-def",
+      "name": "GppVerify.Sewing.eCorr",
+      "title": "The sewing correction e_corr",
+      "kind": "definition",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "e-corr-constant-weight-refuted",
+      "name": "GppVerify.Sewing.constantWeightRefuted",
+      "title": "Constant-weight e_corr is refuted",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "status": "proved",
+      "provenance_label": "falsifier-nogo"
+    },
+    {
+      "slug": "e-corr-sewing-identity",
+      "name": "GppVerify.Sewing.sewingIdentity",
+      "title": "The e_corr sewing identity",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "finite-place-characters",
+      "name": "GppVerify.Sewing.finitePlaceCharacters",
+      "title": "Finite-place unitary characters and Tate functionals",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "global-compatibility",
+      "name": "GppVerify.Sewing.globalCompatibility",
+      "title": "Global compatibility",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "archimedean-character",
+      "name": "GppVerify.Sewing.archimedeanCharacter",
+      "title": "Archimedean character trivial on ℝ>0",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "status": "stub",
+      "provenance_label": "stub"
+    },
+    {
+      "slug": "zeta-zeros-on-line-statement",
+      "name": "GppVerify.Zeta.zerosOnLine",
+      "title": "Zeros on the line: the statement",
+      "kind": "theorem",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "status": "proved",
+      "provenance_label": "external-imported"
+    },
+    {
+      "slug": "control-function-theta",
+      "name": "GppVerify.Zeta.controlTheta",
+      "title": "The control function F_θ",
+      "kind": "definition",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "self-dual-separation",
+      "name": "GppVerify.Zeta.selfDualSeparation",
+      "title": "Separating self-dual data from shifted controls",
+      "kind": "theorem",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "status": "stub",
+      "provenance_label": "stub"
+    },
+    {
+      "slug": "haar-measure-normalisation",
+      "name": "GppVerify.Analysis.haarNormalisation",
+      "title": "Haar measure normalisation",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "status": "proved",
+      "provenance_label": "classical-transcribed"
+    },
+    {
+      "slug": "schur-orthogonality",
+      "name": "GppVerify.Analysis.schurOrthogonality",
+      "title": "Schur orthogonality",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "status": "proved",
+      "provenance_label": "classical-transcribed"
+    },
+    {
+      "slug": "reference-measure-covariance",
+      "name": "GppVerify.Analysis.referenceMeasureCovariance",
+      "title": "Reference-measure covariance of e_corr",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "witt-algebra-def",
+      "name": "GppVerify.Virasoro.wittAlgebra",
+      "title": "The Witt algebra",
+      "kind": "definition",
+      "module": "GppVerify.Virasoro.Witt",
+      "topic": "Virasoro and Fock space",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "virasoro-central-extension",
+      "name": "GppVerify.Virasoro.centralExtension",
+      "title": "Virasoro central extension",
+      "kind": "theorem",
+      "module": "GppVerify.Virasoro.Witt",
+      "topic": "Virasoro and Fock space",
+      "status": "stub",
+      "provenance_label": "stub"
+    },
+    {
+      "slug": "fock-space-def",
+      "name": "GppVerify.Virasoro.fockSpace",
+      "title": "Fock space",
+      "kind": "definition",
+      "module": "GppVerify.Virasoro.Fock",
+      "topic": "Virasoro and Fock space",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "direct-integral-tie",
+      "name": "GppVerify.Virasoro.directIntegralTie",
+      "title": "Direct-integral tie to s = Δ",
+      "kind": "theorem",
+      "module": "GppVerify.Virasoro.Fock",
+      "topic": "Virasoro and Fock space",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    },
+    {
+      "slug": "tate-functional-def",
+      "name": "GppVerify.Tate.tateFunctional",
+      "title": "Tate functionals",
+      "kind": "definition",
+      "module": "GppVerify.Tate.Local",
+      "topic": "Tate theory and adeles",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "adele-ring-def",
+      "name": "GppVerify.Tate.adeleRing",
+      "title": "The adele ring",
+      "kind": "definition",
+      "module": "GppVerify.Tate.Local",
+      "topic": "Tate theory and adeles",
+      "status": "proved",
+      "provenance_label": "definition-construction"
+    },
+    {
+      "slug": "global-zeta-integral",
+      "name": "GppVerify.Tate.globalZetaIntegral",
+      "title": "The global zeta integral",
+      "kind": "theorem",
+      "module": "GppVerify.Tate.Global",
+      "topic": "Tate theory and adeles",
+      "status": "stub",
+      "provenance_label": "stub"
+    },
+    {
+      "slug": "finite-lattice-gap",
+      "name": "GppVerify.Lattice.finiteLatticeGap",
+      "title": "Finite lattice gap",
+      "kind": "theorem",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "status": "proved",
+      "provenance_label": "unclassified-audit-pending"
+    },
+    {
+      "slug": "fock-gibbs-state",
+      "name": "GppVerify.Lattice.fockGibbs",
+      "title": "Fock–Gibbs state",
+      "kind": "definition",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "status": "proved",
+      "provenance_label": "unclassified-audit-pending"
+    },
+    {
+      "slug": "prime-screening-onset",
+      "name": "GppVerify.Lattice.primeScreeningOnset",
+      "title": "Prime screening onset",
+      "kind": "theorem",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "status": "open",
+      "provenance_label": "conjecture-open"
+    }
+  ],
+  "edges": [
+    {
+      "source": "shadow-involution-def",
+      "target": "shadow-fixed-line"
+    },
+    {
+      "source": "shadow-involution-def",
+      "target": "shadow-involution-involutive"
+    },
+    {
+      "source": "shadow-involution-def",
+      "target": "disk-coordinate-def"
+    },
+    {
+      "source": "disk-coordinate-def",
+      "target": "critical-line-unit-circle"
+    },
+    {
+      "source": "shadow-fixed-line",
+      "target": "critical-line-unit-circle"
+    },
+    {
+      "source": "disk-coordinate-def",
+      "target": "exterior-interior-parity"
+    },
+    {
+      "source": "shadow-involution-def",
+      "target": "exterior-interior-parity"
+    },
+    {
+      "source": "disk-coordinate-def",
+      "target": "anti-origin"
+    },
+    {
+      "source": "anti-origin",
+      "target": "four-hemispheres"
+    },
+    {
+      "source": "critical-line-unit-circle",
+      "target": "four-hemispheres"
+    },
+    {
+      "source": "shadow-fixed-line",
+      "target": "s-equals-delta-identification"
+    },
+    {
+      "source": "critical-line-unit-circle",
+      "target": "s-equals-delta-identification"
+    },
+    {
+      "source": "s-equals-delta-identification",
+      "target": "identification-implies-rh"
+    },
+    {
+      "source": "disk-coordinate-def",
+      "target": "e-corr-def"
+    },
+    {
+      "source": "e-corr-def",
+      "target": "e-corr-constant-weight-refuted"
+    },
+    {
+      "source": "e-corr-def",
+      "target": "e-corr-sewing-identity"
+    },
+    {
+      "source": "e-corr-constant-weight-refuted",
+      "target": "e-corr-sewing-identity"
+    },
+    {
+      "source": "shadow-involution-def",
+      "target": "e-corr-sewing-identity"
+    },
+    {
+      "source": "e-corr-def",
+      "target": "finite-place-characters"
+    },
+    {
+      "source": "finite-place-characters",
+      "target": "global-compatibility"
+    },
+    {
+      "source": "e-corr-sewing-identity",
+      "target": "global-compatibility"
+    },
+    {
+      "source": "finite-place-characters",
+      "target": "archimedean-character"
+    },
+    {
+      "source": "shadow-fixed-line",
+      "target": "zeta-zeros-on-line-statement"
+    },
+    {
+      "source": "shadow-involution-def",
+      "target": "control-function-theta"
+    },
+    {
+      "source": "control-function-theta",
+      "target": "self-dual-separation"
+    },
+    {
+      "source": "shadow-fixed-line",
+      "target": "self-dual-separation"
+    },
+    {
+      "source": "haar-measure-normalisation",
+      "target": "schur-orthogonality"
+    },
+    {
+      "source": "haar-measure-normalisation",
+      "target": "reference-measure-covariance"
+    },
+    {
+      "source": "e-corr-def",
+      "target": "reference-measure-covariance"
+    },
+    {
+      "source": "witt-algebra-def",
+      "target": "virasoro-central-extension"
+    },
+    {
+      "source": "witt-algebra-def",
+      "target": "fock-space-def"
+    },
+    {
+      "source": "fock-space-def",
+      "target": "direct-integral-tie"
+    },
+    {
+      "source": "virasoro-central-extension",
+      "target": "direct-integral-tie"
+    },
+    {
+      "source": "s-equals-delta-identification",
+      "target": "direct-integral-tie"
+    },
+    {
+      "source": "haar-measure-normalisation",
+      "target": "tate-functional-def"
+    },
+    {
+      "source": "tate-functional-def",
+      "target": "adele-ring-def"
+    },
+    {
+      "source": "adele-ring-def",
+      "target": "global-zeta-integral"
+    },
+    {
+      "source": "tate-functional-def",
+      "target": "global-zeta-integral"
+    },
+    {
+      "source": "global-compatibility",
+      "target": "global-zeta-integral"
+    },
+    {
+      "source": "fock-space-def",
+      "target": "fock-gibbs-state"
+    },
+    {
+      "source": "finite-lattice-gap",
+      "target": "fock-gibbs-state"
+    },
+    {
+      "source": "finite-lattice-gap",
+      "target": "prime-screening-onset"
+    },
+    {
+      "source": "e-corr-sewing-identity",
+      "target": "prime-screening-onset"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The shadow involution and the disk — GPPWiki</title>
+<meta name="description" content="Δ ↦ 1 − Δ at d = 1, fixed line Re Δ = 1/2; in the coordinate w = s/(1−s) the critical line is the unit circle.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html" aria-current="page">Concepts</a><a href="../graph.html">Dependency web</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / <a href="../concept.html">Concepts</a></nav>
+<p class="eyebrow">Concept</p>
+<h1>The shadow involution and the disk</h1>
+<p class="lede">The shadow involution at d = 1 is Δ ↦ 1 − Δ, and its fixed line is Re Δ = 1/2. In the coordinate w = s/(1−s), the critical line is the unit circle.</p>
+
+<p>The shadow involution at d = 1 is the map Δ ↦ 1 − Δ. It exchanges the two halves of
+the plane across the line Re Δ = 1/2, which it fixes as a set: the point
+1/2 + it is sent to the point 1/2 − it, and the centre 1/2 alone is fixed
+pointwise. Neither half is
+the negation of the other: the two sides are each other's explicit opposites, and sign
+lives in the reading.</p>
+<figure class="wiki-figure" id="fig-shadow-involution-strip"><img src="../assets/figures/shadow-involution-strip.svg" alt="Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre." loading="lazy"><figcaption><strong>The shadow involution and its fixed line.</strong> The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other&#x27;s explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only. <span class="figure-meta">exact coordinate diagram · Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+
+<h2>The disk coordinate</h2>
+<p>In the coordinate w = s/(1−s) the shadow map reads w ↦ 1/w, and the critical line
+Re s = 1/2 becomes the unit circle |w| = 1. The exterior of the circle and its interior
+are exchanged by the involution, identical in content and exactly opposite in parity.</p>
+<figure class="wiki-figure" id="fig-disk-coordinate"><img src="../assets/figures/disk-coordinate.svg" alt="Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one." loading="lazy"><figcaption><strong>The disk coordinate and the shadow inversion.</strong> The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s &lt; 1/2 to its interior, and the half-plane Re s &gt; 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only. <span class="figure-meta">exact coordinate diagram · Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+
+<h2>Origin, anti-origin, hemispheres</h2>
+<p>The discs pulled out by 0 and by −0 — the anti-origin, which is infinity read as the
+second origin — give four hemispheres and two spheres. The economy of the picture is
+that there is no independent content on the far side: what is there is the same content,
+read with opposite parity.</p>
+<figure class="wiki-figure" id="fig-four-hemispheres-two-spheres"><img src="../assets/figures/four-hemispheres-two-spheres.svg" alt="Schematic diagram of two spheres side by side. Each sphere is split by a gold equator labelled as the fold seam into a front face and a back face, giving four hemispheres in total. The first sphere is labelled as the disc pulled out by 0 and the second as the disc pulled out by minus zero, the anti-origin, and a double-headed arrow between them is labelled same content, opposite parity." loading="lazy"><figcaption><strong>Four hemispheres and two spheres.</strong> The discs pulled out by 0 and by −0, the anti-origin, give four hemispheres and two spheres, with the front and back faces of each sphere read as two hemispheres and the equator as the fold seam between them. The economy of the picture is that there is no independent content on the far side, because what is there is the same content read with opposite parity. This figure is a schematic exposition of that picture, and it claims no Lean module and no proved statement. <span class="figure-meta">illustrative schematic · Schematic exposition of the four-hemispheres picture recorded on 2026-12-18; no Lean module is claimed. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+
+<div class="callout"><p><strong>Status.</strong> The involution, its fixed line, the disk
+coordinate, and the unit-circle reading are elementary and proved in the formalisation.
+The anti-origin and the four-hemispheres picture are open items. They are named, and they are labelled open until they are built.</p></div>
+
+<h2>Related entries</h2>
+<ul class="dep-list"><li><a href="../article.html?slug=gpp-conformal-shadow-shadow-shadow">The shadow involution</a></li><li><a href="../article.html?slug=gpp-cayley-shadow-adjoint-bridge-beta-shadow-eq-inv">The disk coordinate and shadow inversion</a></li><li><a href="../article.html?slug=gpp-riemann-cayley-unitarity-boundary-cayley-eq-one-iff">Critical line as unit circle</a></li></ul>
+<p>The anti-origin and the four-hemispheres picture are exposition on this page, and they have no separate declaration entry at the pinned commit.</p>
+<p class="small muted">Entry links resolve against the loaded data; statuses are shown on each article.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+
+</body>
+</html>

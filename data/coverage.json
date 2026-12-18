@@ -1,0 +1,1467 @@
+{
+ "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+ "source_repo": "GoldenPhysicsProject/GPPVerify",
+ "totals": {
+  "declarations": 18388,
+  "modules": 1714,
+  "proved": 13931,
+  "stubs": 52,
+  "open": 0,
+  "definitions": 4405,
+  "by_kind": {
+   "abbrev": 155,
+   "class": 2,
+   "def": 4029,
+   "inductive": 2,
+   "instance": 131,
+   "lemma": 848,
+   "structure": 86,
+   "theorem": 13135
+  },
+  "entry_states": {
+   "generated": 18177,
+   "draft": 37,
+   "prose-complete": 174,
+   "audited": 0
+  },
+  "module_entry_states": {
+   "generated": 1714,
+   "draft": 0,
+   "prose-complete": 0,
+   "audited": 0
+  },
+  "provenance_labels": {
+   "gpp-native-novel": 35,
+   "gpp-formalization-known": 74,
+   "external-imported": 1,
+   "classical-transcribed": 45,
+   "definition-construction": 4417,
+   "falsifier-nogo": 30,
+   "conjecture-open": 3,
+   "stub": 52,
+   "numerical-evidence": 1,
+   "unclassified-audit-pending": 13730
+  },
+  "module_provenance_labels": {
+   "gpp-native-novel": 0,
+   "gpp-formalization-known": 0,
+   "external-imported": 0,
+   "classical-transcribed": 0,
+   "definition-construction": 0,
+   "falsifier-nogo": 0,
+   "conjecture-open": 0,
+   "stub": 0,
+   "numerical-evidence": 0,
+   "unclassified-audit-pending": 1714
+  },
+  "citation_coverage": {
+   "entries_with_citations": 193,
+   "entries_total": 18388,
+   "citations_total": 226,
+   "fraction_with_citations": 0.010496
+  },
+  "module_citation_coverage": {
+   "entries_with_citations": 38,
+   "entries_total": 1714,
+   "citations_total": 55,
+   "fraction_with_citations": 0.02217
+  },
+  "figure_coverage": {
+   "entries_with_figures": 5,
+   "figures_total": 5,
+   "modules_with_figures": 0,
+   "module_figures_total": 0
+  }
+ },
+ "per_topic": {
+  "Analysis": {
+   "declarations": 111,
+   "modules": 11,
+   "proved": 95,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 16,
+   "by_kind": {
+    "abbrev": 1,
+    "def": 15,
+    "lemma": 10,
+    "theorem": 85
+   },
+   "entry_states": {
+    "generated": 99,
+    "draft": 0,
+    "prose-complete": 12,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 11,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 5,
+    "gpp-formalization-known": 3,
+    "external-imported": 0,
+    "classical-transcribed": 4,
+    "definition-construction": 16,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 83
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 11
+   },
+   "citation_coverage": {
+    "entries_with_citations": 12,
+    "entries_total": 111,
+    "citations_total": 12,
+    "fraction_with_citations": 0.108108
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 11,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "CelestialHolography": {
+   "declarations": 2903,
+   "modules": 345,
+   "proved": 2109,
+   "stubs": 10,
+   "open": 0,
+   "definitions": 784,
+   "by_kind": {
+    "abbrev": 38,
+    "def": 702,
+    "inductive": 2,
+    "instance": 2,
+    "lemma": 5,
+    "structure": 40,
+    "theorem": 2114
+   },
+   "entry_states": {
+    "generated": 2887,
+    "draft": 3,
+    "prose-complete": 13,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 345,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 16,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 784,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 10,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 2093
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 345
+   },
+   "citation_coverage": {
+    "entries_with_citations": 17,
+    "entries_total": 2903,
+    "citations_total": 22,
+    "fraction_with_citations": 0.005856
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 18,
+    "entries_total": 345,
+    "citations_total": 31,
+    "fraction_with_citations": 0.052174
+   },
+   "figure_coverage": {
+    "entries_with_figures": 1,
+    "figures_total": 1,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "Certificates": {
+   "declarations": 62,
+   "modules": 1,
+   "proved": 33,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 29,
+   "by_kind": {
+    "def": 28,
+    "structure": 1,
+    "theorem": 33
+   },
+   "entry_states": {
+    "generated": 62,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 1,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 29,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 33
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 1
+   },
+   "citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 62,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 1,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "Cosmology": {
+   "declarations": 32,
+   "modules": 4,
+   "proved": 32,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 0,
+   "by_kind": {
+    "theorem": 32
+   },
+   "entry_states": {
+    "generated": 24,
+    "draft": 0,
+    "prose-complete": 8,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 4,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 2,
+    "gpp-formalization-known": 6,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 24
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 4
+   },
+   "citation_coverage": {
+    "entries_with_citations": 8,
+    "entries_total": 32,
+    "citations_total": 8,
+    "fraction_with_citations": 0.25
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 4,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "GeneralRelativity": {
+   "declarations": 192,
+   "modules": 20,
+   "proved": 127,
+   "stubs": 2,
+   "open": 0,
+   "definitions": 63,
+   "by_kind": {
+    "abbrev": 1,
+    "def": 61,
+    "lemma": 3,
+    "structure": 1,
+    "theorem": 126
+   },
+   "entry_states": {
+    "generated": 180,
+    "draft": 0,
+    "prose-complete": 12,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 20,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 5,
+    "gpp-formalization-known": 1,
+    "external-imported": 0,
+    "classical-transcribed": 2,
+    "definition-construction": 63,
+    "falsifier-nogo": 3,
+    "conjecture-open": 0,
+    "stub": 2,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 116
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 20
+   },
+   "citation_coverage": {
+    "entries_with_citations": 8,
+    "entries_total": 192,
+    "citations_total": 10,
+    "fraction_with_citations": 0.041667
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 2,
+    "entries_total": 20,
+    "citations_total": 3,
+    "fraction_with_citations": 0.1
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "Gunter": {
+   "declarations": 8,
+   "modules": 1,
+   "proved": 7,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 1,
+   "by_kind": {
+    "def": 1,
+    "theorem": 7
+   },
+   "entry_states": {
+    "generated": 8,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 1,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 1,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 7
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 1
+   },
+   "citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 8,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 1,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "NoGo": {
+   "declarations": 249,
+   "modules": 26,
+   "proved": 166,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 83,
+   "by_kind": {
+    "abbrev": 5,
+    "def": 78,
+    "lemma": 46,
+    "theorem": 120
+   },
+   "entry_states": {
+    "generated": 237,
+    "draft": 0,
+    "prose-complete": 12,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 26,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 83,
+    "falsifier-nogo": 12,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 154
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 26
+   },
+   "citation_coverage": {
+    "entries_with_citations": 12,
+    "entries_total": 249,
+    "citations_total": 14,
+    "fraction_with_citations": 0.048193
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 26,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "NumberTheory": {
+   "declarations": 402,
+   "modules": 25,
+   "proved": 333,
+   "stubs": 6,
+   "open": 0,
+   "definitions": 63,
+   "by_kind": {
+    "abbrev": 1,
+    "def": 62,
+    "lemma": 32,
+    "theorem": 307
+   },
+   "entry_states": {
+    "generated": 388,
+    "draft": 0,
+    "prose-complete": 14,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 25,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 5,
+    "gpp-formalization-known": 2,
+    "external-imported": 1,
+    "classical-transcribed": 4,
+    "definition-construction": 63,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 6,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 321
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 25
+   },
+   "citation_coverage": {
+    "entries_with_citations": 13,
+    "entries_total": 402,
+    "citations_total": 13,
+    "fraction_with_citations": 0.032338
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 25,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "QuantumFieldTheory": {
+   "declarations": 138,
+   "modules": 12,
+   "proved": 103,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 35,
+   "by_kind": {
+    "abbrev": 4,
+    "def": 31,
+    "theorem": 103
+   },
+   "entry_states": {
+    "generated": 138,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 12,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 35,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 103
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 12
+   },
+   "citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 138,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 12,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "QuantumGravity": {
+   "declarations": 343,
+   "modules": 53,
+   "proved": 274,
+   "stubs": 10,
+   "open": 0,
+   "definitions": 59,
+   "by_kind": {
+    "abbrev": 1,
+    "def": 58,
+    "lemma": 17,
+    "theorem": 267
+   },
+   "entry_states": {
+    "generated": 331,
+    "draft": 0,
+    "prose-complete": 12,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 53,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 4,
+    "gpp-formalization-known": 5,
+    "external-imported": 0,
+    "classical-transcribed": 1,
+    "definition-construction": 59,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 10,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 264
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 53
+   },
+   "citation_coverage": {
+    "entries_with_citations": 11,
+    "entries_total": 343,
+    "citations_total": 12,
+    "fraction_with_citations": 0.03207
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 53,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "QuantumInformation": {
+   "declarations": 22,
+   "modules": 4,
+   "proved": 13,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 9,
+   "by_kind": {
+    "def": 9,
+    "theorem": 13
+   },
+   "entry_states": {
+    "generated": 14,
+    "draft": 0,
+    "prose-complete": 8,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 4,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 3,
+    "external-imported": 0,
+    "classical-transcribed": 5,
+    "definition-construction": 9,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 5
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 4
+   },
+   "citation_coverage": {
+    "entries_with_citations": 8,
+    "entries_total": 22,
+    "citations_total": 8,
+    "fraction_with_citations": 0.363636
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 4,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "RiemannHypothesis": {
+   "declarations": 11334,
+   "modules": 990,
+   "proved": 8769,
+   "stubs": 21,
+   "open": 0,
+   "definitions": 2544,
+   "by_kind": {
+    "abbrev": 57,
+    "class": 1,
+    "def": 2349,
+    "instance": 102,
+    "lemma": 672,
+    "structure": 35,
+    "theorem": 8118
+   },
+   "entry_states": {
+    "generated": 11287,
+    "draft": 5,
+    "prose-complete": 42,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 990,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 11,
+    "gpp-formalization-known": 12,
+    "external-imported": 0,
+    "classical-transcribed": 1,
+    "definition-construction": 2556,
+    "falsifier-nogo": 10,
+    "conjecture-open": 0,
+    "stub": 21,
+    "numerical-evidence": 1,
+    "unclassified-audit-pending": 8722
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 990
+   },
+   "citation_coverage": {
+    "entries_with_citations": 49,
+    "entries_total": 11334,
+    "citations_total": 63,
+    "fraction_with_citations": 0.004323
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 17,
+    "entries_total": 990,
+    "citations_total": 20,
+    "fraction_with_citations": 0.017172
+   },
+   "figure_coverage": {
+    "entries_with_figures": 4,
+    "figures_total": 4,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "StandardModel": {
+   "declarations": 1606,
+   "modules": 144,
+   "proved": 1106,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 500,
+   "by_kind": {
+    "abbrev": 42,
+    "def": 455,
+    "instance": 2,
+    "lemma": 5,
+    "structure": 1,
+    "theorem": 1101
+   },
+   "entry_states": {
+    "generated": 1590,
+    "draft": 12,
+    "prose-complete": 4,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 144,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 2,
+    "gpp-formalization-known": 2,
+    "external-imported": 0,
+    "classical-transcribed": 8,
+    "definition-construction": 501,
+    "falsifier-nogo": 0,
+    "conjecture-open": 2,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 1091
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 144
+   },
+   "citation_coverage": {
+    "entries_with_citations": 14,
+    "entries_total": 1606,
+    "citations_total": 17,
+    "fraction_with_citations": 0.008717
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 1,
+    "entries_total": 144,
+    "citations_total": 1,
+    "fraction_with_citations": 0.006944
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "StringTheory": {
+   "declarations": 240,
+   "modules": 9,
+   "proved": 164,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 76,
+   "by_kind": {
+    "abbrev": 3,
+    "class": 1,
+    "def": 56,
+    "instance": 11,
+    "structure": 5,
+    "theorem": 164
+   },
+   "entry_states": {
+    "generated": 224,
+    "draft": 4,
+    "prose-complete": 12,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 9,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 7,
+    "external-imported": 0,
+    "classical-transcribed": 3,
+    "definition-construction": 75,
+    "falsifier-nogo": 4,
+    "conjecture-open": 1,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 150
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 9
+   },
+   "citation_coverage": {
+    "entries_with_citations": 13,
+    "entries_total": 240,
+    "citations_total": 15,
+    "fraction_with_citations": 0.054167
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 9,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "ThreadS": {
+   "declarations": 4,
+   "modules": 1,
+   "proved": 1,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 3,
+   "by_kind": {
+    "def": 3,
+    "theorem": 1
+   },
+   "entry_states": {
+    "generated": 3,
+    "draft": 0,
+    "prose-complete": 1,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 1,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 1,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 3,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 0
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 1
+   },
+   "citation_coverage": {
+    "entries_with_citations": 1,
+    "entries_total": 4,
+    "citations_total": 2,
+    "fraction_with_citations": 0.25
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 1,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "ThreadWeilParity": {
+   "declarations": 70,
+   "modules": 16,
+   "proved": 59,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 11,
+   "by_kind": {
+    "def": 11,
+    "theorem": 59
+   },
+   "entry_states": {
+    "generated": 67,
+    "draft": 0,
+    "prose-complete": 3,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 16,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 3,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 11,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 56
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 16
+   },
+   "citation_coverage": {
+    "entries_with_citations": 1,
+    "entries_total": 70,
+    "citations_total": 1,
+    "fraction_with_citations": 0.014286
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 16,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "ThreadWeilSemibound": {
+   "declarations": 9,
+   "modules": 1,
+   "proved": 9,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 0,
+   "by_kind": {
+    "theorem": 9
+   },
+   "entry_states": {
+    "generated": 5,
+    "draft": 0,
+    "prose-complete": 4,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 1,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 4,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 5
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 1
+   },
+   "citation_coverage": {
+    "entries_with_citations": 4,
+    "entries_total": 9,
+    "citations_total": 4,
+    "fraction_with_citations": 0.444444
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 1,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "Upstream": {
+   "declarations": 402,
+   "modules": 35,
+   "proved": 338,
+   "stubs": 0,
+   "open": 0,
+   "definitions": 64,
+   "by_kind": {
+    "def": 49,
+    "instance": 14,
+    "lemma": 45,
+    "structure": 1,
+    "theorem": 293
+   },
+   "entry_states": {
+    "generated": 388,
+    "draft": 0,
+    "prose-complete": 14,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 35,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 1,
+    "external-imported": 0,
+    "classical-transcribed": 13,
+    "definition-construction": 64,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 324
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 35
+   },
+   "citation_coverage": {
+    "entries_with_citations": 14,
+    "entries_total": 402,
+    "citations_total": 17,
+    "fraction_with_citations": 0.034826
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 35,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "YangMills": {
+   "declarations": 155,
+   "modules": 6,
+   "proved": 121,
+   "stubs": 2,
+   "open": 0,
+   "definitions": 32,
+   "by_kind": {
+    "abbrev": 2,
+    "def": 29,
+    "structure": 1,
+    "theorem": 123
+   },
+   "entry_states": {
+    "generated": 139,
+    "draft": 13,
+    "prose-complete": 3,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 6,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 1,
+    "gpp-formalization-known": 8,
+    "external-imported": 0,
+    "classical-transcribed": 4,
+    "definition-construction": 32,
+    "falsifier-nogo": 1,
+    "conjecture-open": 0,
+    "stub": 2,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 107
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 6
+   },
+   "citation_coverage": {
+    "entries_with_citations": 8,
+    "entries_total": 155,
+    "citations_total": 8,
+    "fraction_with_citations": 0.051613
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 6,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  },
+  "root": {
+   "declarations": 106,
+   "modules": 10,
+   "proved": 72,
+   "stubs": 1,
+   "open": 0,
+   "definitions": 33,
+   "by_kind": {
+    "def": 32,
+    "lemma": 13,
+    "structure": 1,
+    "theorem": 60
+   },
+   "entry_states": {
+    "generated": 106,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "module_entry_states": {
+    "generated": 10,
+    "draft": 0,
+    "prose-complete": 0,
+    "audited": 0
+   },
+   "provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 33,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 1,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 72
+   },
+   "module_provenance_labels": {
+    "gpp-native-novel": 0,
+    "gpp-formalization-known": 0,
+    "external-imported": 0,
+    "classical-transcribed": 0,
+    "definition-construction": 0,
+    "falsifier-nogo": 0,
+    "conjecture-open": 0,
+    "stub": 0,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 10
+   },
+   "citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 106,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "module_citation_coverage": {
+    "entries_with_citations": 0,
+    "entries_total": 10,
+    "citations_total": 0,
+    "fraction_with_citations": 0.0
+   },
+   "figure_coverage": {
+    "entries_with_figures": 0,
+    "figures_total": 0,
+    "modules_with_figures": 0,
+    "module_figures_total": 0
+   }
+  }
+ },
+ "unresolved_dependencies": 0,
+ "counts_cross_check": {
+  "modules": {
+   "counts_json": 1713,
+   "computed": 1714,
+   "match": false
+  },
+  "proved": {
+   "counts_json": 13608,
+   "computed": 13931,
+   "match": false
+  },
+  "stubs": {
+   "counts_json": 52,
+   "computed": 52,
+   "match": true
+  },
+  "axioms": {
+   "counts_json": 0,
+   "computed": null,
+   "match": null
+  },
+  "sorries": {
+   "counts_json": 0,
+   "computed": null,
+   "match": null
+  }
+ },
+ "warnings": [
+  "There are 31 declaration base-slug collision groups affecting 62 declarations. Each colliding slug carries a suffix consisting of two hyphens followed by the first six hexadecimal characters of the SHA-256 hash of the full name. Every non-colliding slug is unchanged.",
+  "counts.json gives modules=1713, while the records give 1714.",
+  "counts.json gives proved=13608, while the records give 13931."
+ ]
+}

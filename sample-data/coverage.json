@@ -1,0 +1,62 @@
+{
+  "pinned_commit": "sample-data (not a real commit)",
+  "generated_at": "sample",
+  "sample": true,
+  "counts": {
+    "modules": 12,
+    "entries": 32,
+    "proved": 18,
+    "stub": 5,
+    "open": 9,
+    "topics": 7
+  },
+  "provenance_counts": {
+    "gpp-native-novel": 1,
+    "gpp-formalization-known": 3,
+    "external-imported": 1,
+    "classical-transcribed": 2,
+    "definition-construction": 9,
+    "falsifier-nogo": 1,
+    "conjecture-open": 8,
+    "stub": 5,
+    "numerical-evidence": 0,
+    "unclassified-audit-pending": 2
+  },
+  "topics": [
+    {
+      "name": "Shadow and s = Δ",
+      "description": "The shadow involution, the disk coordinate, and the identification of Riemann's s with Δ.",
+      "entries": 10
+    },
+    {
+      "name": "Sewing and e_corr",
+      "description": "The sewing identity and its correction term e_corr, the centre of the identification programme.",
+      "entries": 6
+    },
+    {
+      "name": "Zeta and zeros",
+      "description": "The zeta function, its zeros, and the shifted controls that separate self-dual data.",
+      "entries": 3
+    },
+    {
+      "name": "Analysis foundations",
+      "description": "Measure, orthogonality, and the analytic machinery the local computations stand on.",
+      "entries": 3
+    },
+    {
+      "name": "Virasoro and Fock space",
+      "description": "Witt and Virasoro algebras, Fock space, and their tie to the identification.",
+      "entries": 4
+    },
+    {
+      "name": "Tate theory and adeles",
+      "description": "Local zeta integrals, adeles, and factorisation over the places.",
+      "entries": 3
+    },
+    {
+      "name": "Lattice and gaps",
+      "description": "Finite lattice models and gap estimates, in their falsifier role.",
+      "entries": 3
+    }
+  ]
+}

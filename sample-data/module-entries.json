@@ -1,0 +1,267 @@
+{
+  "pinned_commit": "sample-data (not a real commit)",
+  "sample": true,
+  "modules": [
+    {
+      "name": "GppVerify.Analysis.Haar",
+      "slug": "gppverify-analysis-haar",
+      "title": "Haar",
+      "topic": "Analysis foundations",
+      "description": "Haar measure, Schur orthogonality, reference-measure covariance.",
+      "figures": [],
+      "entries": [
+        "haar-measure-normalisation",
+        "schur-orthogonality",
+        "reference-measure-covariance"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 0,
+        "open": 1
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Identification.Main",
+      "slug": "gppverify-identification-main",
+      "title": "Main",
+      "topic": "Shadow and s = Δ",
+      "description": "The s = Δ identification and its consequence for the Riemann hypothesis statement.",
+      "figures": [],
+      "entries": [
+        "s-equals-delta-identification",
+        "identification-implies-rh"
+      ],
+      "counts": {
+        "proved": 1,
+        "stub": 0,
+        "open": 1
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Lattice.Gap",
+      "slug": "gppverify-lattice-gap",
+      "title": "Gap",
+      "topic": "Lattice and gaps",
+      "description": "Finite lattice gaps, Gibbs states, prime screening.",
+      "figures": [],
+      "entries": [
+        "finite-lattice-gap",
+        "fock-gibbs-state",
+        "prime-screening-onset"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 0,
+        "open": 1
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Sewing.ECorr",
+      "slug": "gppverify-sewing-ecorr",
+      "title": "ECorr",
+      "topic": "Sewing and e_corr",
+      "description": "e_corr and the sewing identity.",
+      "figures": [],
+      "entries": [
+        "e-corr-def",
+        "e-corr-constant-weight-refuted",
+        "e-corr-sewing-identity"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 0,
+        "open": 1
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Sewing.Places",
+      "slug": "gppverify-sewing-places",
+      "title": "Places",
+      "topic": "Sewing and e_corr",
+      "description": "Local data at the finite and archimedean places, and global compatibility.",
+      "figures": [],
+      "entries": [
+        "finite-place-characters",
+        "global-compatibility",
+        "archimedean-character"
+      ],
+      "counts": {
+        "proved": 0,
+        "stub": 1,
+        "open": 2
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Shadow.Basic",
+      "slug": "gppverify-shadow-basic",
+      "title": "Basic",
+      "topic": "Shadow and s = Δ",
+      "description": "The shadow involution Δ ↦ 1 − Δ at d = 1 and its fixed line.",
+      "figures": [],
+      "entries": [
+        "shadow-involution-def",
+        "shadow-fixed-line",
+        "shadow-involution-involutive"
+      ],
+      "counts": {
+        "proved": 3,
+        "stub": 0,
+        "open": 0
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Shadow.Disk",
+      "slug": "gppverify-shadow-disk",
+      "title": "Disk",
+      "topic": "Shadow and s = Δ",
+      "description": "The disk coordinate w = s/(1−s): unit circle, hemispheres, anti-origin.",
+      "figures": [
+        {
+          "id": "disk-coordinate",
+          "kind": "diagram",
+          "title": "The disk coordinate and the shadow inversion",
+          "caption": "The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s < 1/2 to its interior, and the half-plane Re s > 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only.",
+          "alt_text": "Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.",
+          "src": "assets/figures/disk-coordinate.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        },
+        {
+          "id": "four-hemispheres-two-spheres",
+          "kind": "diagram",
+          "title": "Four hemispheres and two spheres",
+          "caption": "The discs pulled out by 0 and by −0, the anti-origin, give four hemispheres and two spheres, with the front and back faces of each sphere read as two hemispheres and the equator as the fold seam between them. The economy of the picture is that there is no independent content on the far side, because what is there is the same content read with opposite parity. This figure is a schematic exposition of that picture, and it claims no Lean module and no proved statement.",
+          "alt_text": "Schematic diagram of two spheres side by side. Each sphere is split by a gold equator labelled as the fold seam into a front face and a back face, giving four hemispheres in total. The first sphere is labelled as the disc pulled out by 0 and the second as the disc pulled out by minus zero, the anti-origin, and a double-headed arrow between them is labelled same content, opposite parity.",
+          "src": "assets/figures/four-hemispheres-two-spheres.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Schematic exposition of the four-hemispheres picture recorded on 2026-12-18; no Lean module is claimed.",
+          "label": "illustrative schematic"
+        }
+      ],
+      "entries": [
+        "disk-coordinate-def",
+        "critical-line-unit-circle",
+        "exterior-interior-parity",
+        "anti-origin",
+        "four-hemispheres"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 1,
+        "open": 2
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Tate.Global",
+      "slug": "gppverify-tate-global",
+      "title": "Global",
+      "topic": "Tate theory and adeles",
+      "description": "The global zeta integral and factorisation over places.",
+      "figures": [],
+      "entries": [
+        "global-zeta-integral"
+      ],
+      "counts": {
+        "proved": 0,
+        "stub": 1,
+        "open": 0
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Tate.Local",
+      "slug": "gppverify-tate-local",
+      "title": "Local",
+      "topic": "Tate theory and adeles",
+      "description": "Tate functionals and the adele ring.",
+      "figures": [],
+      "entries": [
+        "tate-functional-def",
+        "adele-ring-def"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 0,
+        "open": 0
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Virasoro.Fock",
+      "slug": "gppverify-virasoro-fock",
+      "title": "Fock",
+      "topic": "Virasoro and Fock space",
+      "description": "Fock space and the direct-integral tie.",
+      "figures": [],
+      "entries": [
+        "fock-space-def",
+        "direct-integral-tie"
+      ],
+      "counts": {
+        "proved": 1,
+        "stub": 0,
+        "open": 1
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Virasoro.Witt",
+      "slug": "gppverify-virasoro-witt",
+      "title": "Witt",
+      "topic": "Virasoro and Fock space",
+      "description": "The Witt algebra and its Virasoro central extension.",
+      "figures": [],
+      "entries": [
+        "witt-algebra-def",
+        "virasoro-central-extension"
+      ],
+      "counts": {
+        "proved": 1,
+        "stub": 1,
+        "open": 0
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "name": "GppVerify.Zeta.Basic",
+      "slug": "gppverify-zeta-basic",
+      "title": "Basic",
+      "topic": "Zeta and zeros",
+      "description": "Zeta, its zeros, and the control function F_θ.",
+      "figures": [],
+      "entries": [
+        "zeta-zeros-on-line-statement",
+        "control-function-theta",
+        "self-dual-separation"
+      ],
+      "counts": {
+        "proved": 2,
+        "stub": 1,
+        "open": 0
+      },
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    }
+  ]
+}

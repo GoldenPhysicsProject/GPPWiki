@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>s = Δ — GPPWiki</title>
+<meta name="description" content="Riemann's s is the shadow parameter Δ at d = 1. The identity is not conditional; the current derivation and package are incomplete.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html" aria-current="page">Concepts</a><a href="../graph.html">Dependency web</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / <a href="../concept.html">Concepts</a></nav>
+<p class="eyebrow">Concept</p>
+<h1>s = Δ</h1>
+<p class="lede">Riemann's s is the shadow parameter Δ at d = 1. The identity is not conditional; the current derivation and package are incomplete.</p>
+
+<p>The Golden Physics Project is built on <em>shadow holography</em>: a shadow involution
+Δ ↦ d − Δ whose fixed line is Re Δ = d/2. At d = 1 this is Δ ↦ 1 − Δ, with fixed line Re Δ = 1/2, which is the critical line. The central identification of the programme is that
+Riemann's s <em>is</em> this Δ: s = Δ, so that Re s = 1/2 is the fixed line of the shadow
+involution, and the theory has to explain why the zeros lie on that line.</p>
+<p>The identity s = Δ is not conditional. What is incomplete is the current derivation
+and formal package: three items remain to be derived rather than adjoined. Those items are the
+finite-place unitary characters with their Tate functionals, the global compatibility
+of the local data, and the archimedean character trivial on ℝ&gt;0. Until those are
+derived, the identification stands in GPPVerify as an open proposition, and the
+implication from the identification to Mathlib's RiemannHypothesis statement is proved
+separately.</p>
+<div class="callout"><p><strong>Status.</strong> The Riemann hypothesis statement itself is
+proved (Alpöge, 2026-11). The mission of the Golden Physics Project is the theory of
+<em>why</em> the zeros are on the line, and s = Δ is that explanation in progress:
+the identification is open, its three missing derivations are named above, and the
+<a href="e-corr-and-sewing.html">e_corr sewing identity</a> is the centre of the work.</p></div>
+
+<figure class="wiki-figure" id="fig-shadow-involution-strip"><img src="../assets/figures/shadow-involution-strip.svg" alt="Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre." loading="lazy"><figcaption><strong>The shadow involution and its fixed line.</strong> The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other&#x27;s explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only. <span class="figure-meta">exact coordinate diagram · Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+<figure class="wiki-figure" id="fig-dependency-riemann-hypothesis-of-s-eq-delta"><img src="../assets/figures/dependency-riemann-hypothesis-of-s-eq-delta.svg" alt="Dependency graph with 6 dependency boxes on the left and the declaration riemannHypothesis_of_s_eq_delta on the right. An arrow runs from each dependency into the declaration, and each box is labelled with the declaration name, its namespace, its kind, and its status." loading="lazy"><figcaption><strong>Direct dependencies of riemannHypothesis_of_s_eq_delta.</strong> The graph shows the 6 direct dependencies of GppShadowTheory.riemannHypothesis_of_s_eq_delta exactly as recorded in the extracted entry data at pinned commit 29eb87b7, with each arrow pointing from a dependency to the declaration that depends on it. The dependencies are GppBTSigmaSpectralTransform.riemannHypothesis_of_strip, GppShadowTheory.ShadowIso, GppShadowTheory.ShadowTheory, GppShadowTheory.rh_of_identification, GppShadowTheory.shadowZeta, GppZeta.RiemannHypothesis. The declaration itself is recorded as proved in the module GppVerify.RiemannHypothesis.RhOfSEqDelta, and the graph shows direct dependencies only, so it asserts nothing about the transitive dependency closure. <span class="figure-meta">exact data graph · Direct dependency records in entries/data/entries.json for GppShadowTheory.riemannHypothesis_of_s_eq_delta at the pinned commit. · Pinned commit 29eb87b7d2e2f1931d46c6b279c9b4328ed4726e · Source: figures/make_figures.py</span></figcaption></figure>
+<h2>Related entries</h2>
+<ul class="dep-list"><li><a href="../article.html?slug=gpp-shadow-theory-riemann-hypothesis-of-s-eq-delta">Identification implies the Riemann hypothesis statement</a></li><li><a href="../article.html?slug=gpp-shadow-theory-shadow-theory-principal-series-of-shadow-theory">Reflection positivity forces the principal series</a></li></ul>
+<p class="small muted">Entry links resolve against the loaded data; statuses are shown on each article.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+
+</body>
+</html>

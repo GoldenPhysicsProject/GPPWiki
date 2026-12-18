@@ -1,0 +1,1584 @@
+{
+  "pinned_commit": "sample-data (not a real commit)",
+  "sample": true,
+  "counts": {
+    "modules": 12,
+    "entries": 32,
+    "proved": 18,
+    "stub": 5,
+    "open": 9,
+    "topics": 7
+  },
+  "entries": [
+    {
+      "slug": "shadow-involution-def",
+      "name": "GppVerify.Shadow.involution",
+      "title": "The shadow involution",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "statement": "def involution (Δ : ℂ) : ℂ := 1 - Δ",
+      "docstring": "Sample entry. The shadow involution at d = 1, Δ ↦ 1 − Δ.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The map Δ ↦ 1 − Δ at d = 1: every conformal weight paired with its shadow.",
+      "what_it_does": "It is the involution whose fixed line, as a set, is Re Δ = 1/2, and the symmetry the whole identification is built on.",
+      "aliases": [
+        "shadow map",
+        "Δ ↦ 1 − Δ",
+        "shadow transform"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. GPP's defining map at d = 1; the shadow involution itself is classical CFT data.",
+      "figures": [
+        {
+          "id": "shadow-involution-strip",
+          "kind": "diagram",
+          "title": "The shadow involution and its fixed line",
+          "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+          "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+          "src": "assets/figures/shadow-involution-strip.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        }
+      ],
+      "search_text": "The shadow involution GppVerify.Shadow.involution shadow-involution-def definition GppVerify.Shadow.Basic Shadow and s = Δ proved definition-construction Definition / construction Sample. GPP's defining map at d = 1; the shadow involution itself is classical CFT data. shadow map Δ ↦ 1 − Δ shadow transform Daniel Toupin Sample entry. The shadow involution at d = 1, Δ ↦ 1 − Δ. def involution (Δ : ℂ) : ℂ := 1 - Δ The map Δ ↦ 1 − Δ at d = 1: every conformal weight paired with its shadow. It is the involution whose fixed line, as a set, is Re Δ = 1/2, and the symmetry the whole identification is built on. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [],
+      "dependents": [
+        "shadow-fixed-line",
+        "shadow-involution-involutive",
+        "disk-coordinate-def",
+        "exterior-interior-parity",
+        "e-corr-sewing-identity",
+        "control-function-theta"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "shadow-fixed-line",
+      "name": "GppVerify.Shadow.fixedLine",
+      "title": "Fixed line of the shadow involution",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem fixedLine (t : ℝ) : involution (1 / 2 + t * Complex.I) = 1 / 2 - t * Complex.I",
+      "docstring": "Sample entry. The line Re Δ = 1/2 is fixed as a set by Δ ↦ 1 − Δ: the point 1/2 + it is sent to 1/2 − it, and the centre 1/2 alone is fixed pointwise.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The shadow involution fixes the line Re Δ = 1/2 as a set.",
+      "what_it_does": "It pairs each point 1/2 + it on the line with the point 1/2 − it, so the line is the axis of the half-turn about the centre 1/2.",
+      "aliases": [
+        "fixed line as a set",
+        "Re Δ = 1/2",
+        "critical line",
+        "1/2 + it"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "gpp-formalization-known",
+      "provenance_note": "Sample. Elementary computation, formalized in GPPVerify. The line is fixed as a set, not point by point.",
+      "figures": [
+        {
+          "id": "shadow-involution-strip",
+          "kind": "diagram",
+          "title": "The shadow involution and its fixed line",
+          "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+          "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+          "src": "assets/figures/shadow-involution-strip.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        }
+      ],
+      "search_text": "Fixed line of the shadow involution GppVerify.Shadow.fixedLine shadow-fixed-line theorem GppVerify.Shadow.Basic Shadow and s = Δ proved gpp-formalization-known GPP formalization of a known result Sample. Elementary computation, formalized in GPPVerify. The line is fixed as a set, not point by point. fixed line as a set Re Δ = 1/2 critical line 1/2 + it Daniel Toupin Sample entry. The line Re Δ = 1/2 is fixed as a set by Δ ↦ 1 − Δ: the point 1/2 + it is sent to 1/2 − it, and the centre 1/2 alone is fixed pointwise. theorem fixedLine (t : ℝ) : involution (1 / 2 + t * Complex.I) = 1 / 2 - t * Complex.I The shadow involution fixes the line Re Δ = 1/2 as a set. It pairs each point 1/2 + it on the line with the point 1/2 − it, so the line is the axis of the half-turn about the centre 1/2. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "shadow-involution-def"
+      ],
+      "dependents": [
+        "critical-line-unit-circle",
+        "s-equals-delta-identification",
+        "zeta-zeros-on-line-statement",
+        "self-dual-separation"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "shadow-involution-involutive",
+      "name": "GppVerify.Shadow.involutive",
+      "title": "The involution is involutive",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Basic",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem involutive : Function.Involutive involution",
+      "docstring": "Sample entry. Applying the shadow map twice returns the original point.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "involutive",
+        "applying shadow twice"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [],
+      "provenance_label": "gpp-formalization-known",
+      "provenance_note": "Sample. Immediate from the definition; formalized in GPPVerify.",
+      "figures": [],
+      "search_text": "The involution is involutive GppVerify.Shadow.involutive shadow-involution-involutive theorem GppVerify.Shadow.Basic Shadow and s = Δ proved gpp-formalization-known GPP formalization of a known result Sample. Immediate from the definition; formalized in GPPVerify. involutive applying shadow twice Daniel Toupin Sample entry. Applying the shadow map twice returns the original point. theorem involutive : Function.Involutive involution   ",
+      "dependencies": [
+        "shadow-involution-def"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "disk-coordinate-def",
+      "name": "GppVerify.Shadow.diskCoord",
+      "title": "The disk coordinate w = s / (1 − s)",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "statement": "def diskCoord (s : ℂ) : ℂ := s / (1 - s)",
+      "docstring": "Sample entry. The coordinate w = s/(1−s), in which the shadow map reads w ↦ 1/w.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The coordinate w = s/(1−s), which sends the critical line to the unit circle.",
+      "what_it_does": "In this coordinate the shadow map reads w ↦ 1/w, so interior and exterior are the two parity copies.",
+      "aliases": [
+        "w = s/(1−s)",
+        "Möbius coordinate",
+        "disk coordinate"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. GPP's disk reading of the critical line; the Möbius coordinate itself is classical.",
+      "figures": [
+        {
+          "id": "disk-coordinate",
+          "kind": "diagram",
+          "title": "The disk coordinate and the shadow inversion",
+          "caption": "The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s < 1/2 to its interior, and the half-plane Re s > 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only.",
+          "alt_text": "Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.",
+          "src": "assets/figures/disk-coordinate.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        }
+      ],
+      "search_text": "The disk coordinate w = s / (1 − s) GppVerify.Shadow.diskCoord disk-coordinate-def definition GppVerify.Shadow.Disk Shadow and s = Δ proved definition-construction Definition / construction Sample. GPP's disk reading of the critical line; the Möbius coordinate itself is classical. w = s/(1−s) Möbius coordinate disk coordinate Daniel Toupin Sample entry. The coordinate w = s/(1−s), in which the shadow map reads w ↦ 1/w. def diskCoord (s : ℂ) : ℂ := s / (1 - s) The coordinate w = s/(1−s), which sends the critical line to the unit circle. In this coordinate the shadow map reads w ↦ 1/w, so interior and exterior are the two parity copies. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "shadow-involution-def"
+      ],
+      "dependents": [
+        "critical-line-unit-circle",
+        "exterior-interior-parity",
+        "anti-origin",
+        "e-corr-def"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "critical-line-unit-circle",
+      "name": "GppVerify.Shadow.criticalLineUnitCircle",
+      "title": "Critical line as unit circle",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem criticalLineUnitCircle (s : ℂ) (hs : s.re = 1 / 2) : ‖diskCoord s‖ = 1",
+      "docstring": "Sample entry. On Re s = 1/2 the disk coordinate has modulus one: the critical line is the unit circle.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "On Re s = 1/2 the disk coordinate has modulus one.",
+      "what_it_does": "It turns the fixed line into a circle, the form in which unitarity forces the zeros onto it.",
+      "aliases": [
+        "unit circle",
+        "‖w‖ = 1",
+        "critical line as circle"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "gpp-formalization-known",
+      "provenance_note": "Sample. The modulus computation is elementary; its reading as the critical line is GPP's.",
+      "figures": [
+        {
+          "id": "disk-coordinate",
+          "kind": "diagram",
+          "title": "The disk coordinate and the shadow inversion",
+          "caption": "The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s < 1/2 to its interior, and the half-plane Re s > 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only.",
+          "alt_text": "Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.",
+          "src": "assets/figures/disk-coordinate.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        }
+      ],
+      "search_text": "Critical line as unit circle GppVerify.Shadow.criticalLineUnitCircle critical-line-unit-circle theorem GppVerify.Shadow.Disk Shadow and s = Δ proved gpp-formalization-known GPP formalization of a known result Sample. The modulus computation is elementary; its reading as the critical line is GPP's. unit circle ‖w‖ = 1 critical line as circle Daniel Toupin Sample entry. On Re s = 1/2 the disk coordinate has modulus one: the critical line is the unit circle. theorem criticalLineUnitCircle (s : ℂ) (hs : s.re = 1 / 2) : ‖diskCoord s‖ = 1 On Re s = 1/2 the disk coordinate has modulus one. It turns the fixed line into a circle, the form in which unitarity forces the zeros onto it. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "disk-coordinate-def",
+        "shadow-fixed-line"
+      ],
+      "dependents": [
+        "four-hemispheres",
+        "s-equals-delta-identification"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "exterior-interior-parity",
+      "name": "GppVerify.Shadow.exteriorInterior",
+      "title": "Exterior and interior",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem exteriorInterior (s : ℂ) : ‖diskCoord (1 - s)‖ = ‖diskCoord s‖⁻¹",
+      "docstring": "Sample entry (stub). Exterior and interior of the unit circle are exchanged by the shadow map.",
+      "status": "stub",
+      "entry_state": "stub",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "exterior interior",
+        "parity copies"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "stub",
+      "provenance_note": "Sample stub. The identity is elementary; the parity reading is GPP's and the entry is not finished.",
+      "figures": [],
+      "search_text": "Exterior and interior GppVerify.Shadow.exteriorInterior exterior-interior-parity theorem GppVerify.Shadow.Disk Shadow and s = Δ stub stub Stub Sample stub. The identity is elementary; the parity reading is GPP's and the entry is not finished. exterior interior parity copies Daniel Toupin Sample entry (stub). Exterior and interior of the unit circle are exchanged by the shadow map. theorem exteriorInterior (s : ℂ) : ‖diskCoord (1 - s)‖ = ‖diskCoord s‖⁻¹   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "disk-coordinate-def",
+        "shadow-involution-def"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "anti-origin",
+      "name": "GppVerify.Shadow.antiOrigin",
+      "title": "The anti-origin: infinity as −0",
+      "kind": "definition",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "statement": "def antiOrigin : ℂ∞ := ∞  -- read as −0, the second origin",
+      "docstring": "Sample entry (open). Infinity read as −0, the anti-origin paired with 0.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "Infinity read as −0: the second origin, paired with 0.",
+      "what_it_does": "The discs pulled out by 0 and −0 give the four hemispheres and two spheres of the disk picture.",
+      "aliases": [
+        "minus zero",
+        "-0",
+        "infinity as anti-origin",
+        "second origin"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. Daniel's coinage: infinity read as −0, paired with 0. Status open; the definition is the content.",
+      "figures": [],
+      "search_text": "The anti-origin: infinity as −0 GppVerify.Shadow.antiOrigin anti-origin definition GppVerify.Shadow.Disk Shadow and s = Δ open definition-construction Definition / construction Sample. Daniel's coinage: infinity read as −0, paired with 0. Status open; the definition is the content. minus zero -0 infinity as anti-origin second origin Daniel Toupin Sample entry (open). Infinity read as −0, the anti-origin paired with 0. def antiOrigin : ℂ∞ := ∞  -- read as −0, the second origin Infinity read as −0: the second origin, paired with 0. The discs pulled out by 0 and −0 give the four hemispheres and two spheres of the disk picture. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "disk-coordinate-def"
+      ],
+      "dependents": [
+        "four-hemispheres"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "four-hemispheres",
+      "name": "GppVerify.Shadow.fourHemispheres",
+      "title": "Four hemispheres, two spheres",
+      "kind": "theorem",
+      "module": "GppVerify.Shadow.Disk",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem fourHemispheres : True  -- statement to be written in full",
+      "docstring": "Sample entry (open). The discs pulled out by 0 and −0 give four hemispheres and two spheres.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "4 hemispheres",
+        "two spheres",
+        "hemispheres"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation. Daniel's disk picture, statement still to be written in full.",
+      "figures": [
+        {
+          "id": "four-hemispheres-two-spheres",
+          "kind": "diagram",
+          "title": "Four hemispheres and two spheres",
+          "caption": "The discs pulled out by 0 and by −0, the anti-origin, give four hemispheres and two spheres, with the front and back faces of each sphere read as two hemispheres and the equator as the fold seam between them. The economy of the picture is that there is no independent content on the far side, because what is there is the same content read with opposite parity. This figure is a schematic exposition of that picture, and it claims no Lean module and no proved statement.",
+          "alt_text": "Schematic diagram of two spheres side by side. Each sphere is split by a gold equator labelled as the fold seam into a front face and a back face, giving four hemispheres in total. The first sphere is labelled as the disc pulled out by 0 and the second as the disc pulled out by minus zero, the anti-origin, and a double-headed arrow between them is labelled same content, opposite parity.",
+          "src": "assets/figures/four-hemispheres-two-spheres.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Schematic exposition of the four-hemispheres picture recorded on 2026-12-18; no Lean module is claimed.",
+          "label": "illustrative schematic"
+        }
+      ],
+      "search_text": "Four hemispheres, two spheres GppVerify.Shadow.fourHemispheres four-hemispheres theorem GppVerify.Shadow.Disk Shadow and s = Δ open conjecture-open Conjecture / open obligation Sample open obligation. Daniel's disk picture, statement still to be written in full. 4 hemispheres two spheres hemispheres Daniel Toupin Sample entry (open). The discs pulled out by 0 and −0 give four hemispheres and two spheres. theorem fourHemispheres : True  -- statement to be written in full   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "anti-origin",
+        "critical-line-unit-circle"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "s-equals-delta-identification",
+      "name": "GppVerify.Identification.sEqDelta",
+      "title": "The s = Δ identification",
+      "kind": "theorem",
+      "module": "GppVerify.Identification.Main",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem sEqDelta : ShadowIso  -- open proposition; isomorphism unbuilt",
+      "docstring": "Sample entry (open). The identification of Riemann's s with the shadow parameter Δ. The identity s = Δ is not conditional; the current derivation/package is incomplete.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "The identification of Riemann's s with the shadow parameter Δ at d = 1.",
+      "what_it_does": "Once built, it reads the zeros' location off the fixed line of the shadow involution.",
+      "aliases": [
+        "s = Δ",
+        "ShadowIso",
+        "the identification"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open proposition. The identity s = Δ is not conditional; the current derivation/package is incomplete.",
+      "figures": [],
+      "search_text": "The s = Δ identification GppVerify.Identification.sEqDelta s-equals-delta-identification theorem GppVerify.Identification.Main Shadow and s = Δ open conjecture-open Conjecture / open obligation Sample open proposition. The identity s = Δ is not conditional; the current derivation/package is incomplete. s = Δ ShadowIso the identification Daniel Toupin Sample entry (open). The identification of Riemann's s with the shadow parameter Δ. The identity s = Δ is not conditional; the current derivation/package is incomplete. theorem sEqDelta : ShadowIso  -- open proposition; isomorphism unbuilt The identification of Riemann's s with the shadow parameter Δ at d = 1. Once built, it reads the zeros' location off the fixed line of the shadow involution. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "shadow-fixed-line",
+        "critical-line-unit-circle"
+      ],
+      "dependents": [
+        "identification-implies-rh",
+        "direct-integral-tie"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "identification-implies-rh",
+      "name": "GppVerify.Identification.impliesRH",
+      "title": "Identification implies the Riemann hypothesis statement",
+      "kind": "theorem",
+      "module": "GppVerify.Identification.Main",
+      "topic": "Shadow and s = Δ",
+      "statement": "theorem impliesRH (h : ShadowIso) : RiemannHypothesis",
+      "docstring": "Sample entry. The identification, once built, yields Mathlib's RiemannHypothesis statement.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The implication from the s = Δ identification to Mathlib's RiemannHypothesis statement.",
+      "what_it_does": "It is the bridge that turns the identification, once built, into the zeros-on-the-line statement.",
+      "aliases": [
+        "identification implies RH",
+        "ShadowIso implies RiemannHypothesis"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        },
+        {
+          "authors": [
+            "Levent Alpöge"
+          ],
+          "year": 2026,
+          "title": "Proof of the Riemann hypothesis statement",
+          "relation": "external result imported by GPP (sample citation; full reference supplied by the data lane)"
+        }
+      ],
+      "provenance_label": "gpp-native-novel",
+      "provenance_note": "Sample. Canon-supported: the implication from the identification to Mathlib's RiemannHypothesis is merged in GPPVerify (PR #749).",
+      "figures": [],
+      "search_text": "Identification implies the Riemann hypothesis statement GppVerify.Identification.impliesRH identification-implies-rh theorem GppVerify.Identification.Main Shadow and s = Δ proved gpp-native-novel GPP-native novel result Sample. Canon-supported: the implication from the identification to Mathlib's RiemannHypothesis is merged in GPPVerify (PR #749). identification implies RH ShadowIso implies RiemannHypothesis Daniel Toupin Sample entry. The identification, once built, yields Mathlib's RiemannHypothesis statement. theorem impliesRH (h : ShadowIso) : RiemannHypothesis The implication from the s = Δ identification to Mathlib's RiemannHypothesis statement. It is the bridge that turns the identification, once built, into the zeros-on-the-line statement. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation) Levent Alpöge 2026 Proof of the Riemann hypothesis statement    external result imported by GPP (sample citation; full reference supplied by the data lane)",
+      "dependencies": [
+        "s-equals-delta-identification"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "e-corr-def",
+      "name": "GppVerify.Sewing.eCorr",
+      "title": "The sewing correction e_corr",
+      "kind": "definition",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "statement": "def eCorr : ℂ → ℂ := fun s => sewingWeight s - 1",
+      "docstring": "Sample entry. The correction term in the sewing identity, at the centre of the identification programme.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The correction term in the sewing identity, at the centre of the identification programme.",
+      "what_it_does": "Its operator weight is where the selecting data must come from; constant weight is refuted.",
+      "aliases": [
+        "e_corr",
+        "sewing correction",
+        "correction term"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. GPP's sewing correction term, defined inside the identification programme.",
+      "figures": [],
+      "search_text": "The sewing correction e_corr GppVerify.Sewing.eCorr e-corr-def definition GppVerify.Sewing.ECorr Sewing and e_corr proved definition-construction Definition / construction Sample. GPP's sewing correction term, defined inside the identification programme. e_corr sewing correction correction term Daniel Toupin Sample entry. The correction term in the sewing identity, at the centre of the identification programme. def eCorr : ℂ → ℂ := fun s => sewingWeight s - 1 The correction term in the sewing identity, at the centre of the identification programme. Its operator weight is where the selecting data must come from; constant weight is refuted. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "disk-coordinate-def"
+      ],
+      "dependents": [
+        "e-corr-constant-weight-refuted",
+        "e-corr-sewing-identity",
+        "finite-place-characters",
+        "reference-measure-covariance"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "e-corr-constant-weight-refuted",
+      "name": "GppVerify.Sewing.constantWeightRefuted",
+      "title": "Constant-weight e_corr is refuted",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "statement": "theorem constantWeightRefuted : ¬ ∃ c : ℂ, ∀ s, eCorr s = c",
+      "docstring": "Sample entry. No constant weight satisfies the sewing identity; the operator weight must be derived.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "constant weight refuted",
+        "no constant e_corr"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "falsifier-nogo",
+      "provenance_note": "Sample. Canon-supported falsifier: constant-weight e_corr is refuted; the weight must be derived, never defined by fiat.",
+      "figures": [
+        {
+          "id": "e-corr-constant-weight-ratios",
+          "kind": "table",
+          "title": "Constant-weight e_corr selector ratios",
+          "caption": "The table records the constant-weight e_corr selector ratios at window lengths L = 0.2, 0.4, and 0.6, which are 1.976, 1.283, and 0.877 respectively. A constant weight would require the ratio to take a single value at every window length, and the recorded values do not, which is the numerical falsifier of the constant-weight ansatz. The values are presented as a table rather than a plot so that no trend, interpolation, or limit is implied beyond the three recorded values. This is numerical evidence recorded in the programme record, and it is not a proof.",
+          "alt_text": "Table of recorded constant-weight e_corr selector ratios. At window length 0.2 the ratio is 1.976, at window length 0.4 the ratio is 1.283, and at window length 0.6 the ratio is 0.877.",
+          "src": "assets/figures/e-corr-constant-weight-ratios.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Recorded constant-weight falsifier values in the programme record (L = 0.2/0.4/0.6 giving ratios 1.976/1.283/0.877); numerical evidence, not a proof.",
+          "label": "numerical evidence table",
+          "table": {
+            "columns": [
+              "Window length L",
+              "Recorded ratio",
+              "Reading"
+            ],
+            "rows": [
+              [
+                "0.2",
+                "1.976",
+                "ratio above 1"
+              ],
+              [
+                "0.4",
+                "1.283",
+                "ratio above 1"
+              ],
+              [
+                "0.6",
+                "0.877",
+                "ratio below 1"
+              ]
+            ]
+          }
+        }
+      ],
+      "search_text": "Constant-weight e_corr is refuted GppVerify.Sewing.constantWeightRefuted e-corr-constant-weight-refuted theorem GppVerify.Sewing.ECorr Sewing and e_corr proved falsifier-nogo Falsifier / no-go result Sample. Canon-supported falsifier: constant-weight e_corr is refuted; the weight must be derived, never defined by fiat. constant weight refuted no constant e_corr Daniel Toupin Sample entry. No constant weight satisfies the sewing identity; the operator weight must be derived. theorem constantWeightRefuted : ¬ ∃ c : ℂ, ∀ s, eCorr s = c   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "e-corr-def"
+      ],
+      "dependents": [
+        "e-corr-sewing-identity"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "e-corr-sewing-identity",
+      "name": "GppVerify.Sewing.sewingIdentity",
+      "title": "The e_corr sewing identity",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.ECorr",
+      "topic": "Sewing and e_corr",
+      "statement": "theorem sewingIdentity (s : ℂ) : eCorr s = eCorr (1 - s)  -- to be derived, not adjoined",
+      "docstring": "Sample entry (open). The sewing identity for e_corr: one of the items still to derive rather than adjoin.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "The sewing identity for e_corr under the shadow map.",
+      "what_it_does": "It is one of the items still to derive; the must in s = Δ lives here.",
+      "aliases": [
+        "sewing identity",
+        "e_corr symmetry"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation: to be derived rather than adjoined.",
+      "figures": [],
+      "search_text": "The e_corr sewing identity GppVerify.Sewing.sewingIdentity e-corr-sewing-identity theorem GppVerify.Sewing.ECorr Sewing and e_corr open conjecture-open Conjecture / open obligation Sample open obligation: to be derived rather than adjoined. sewing identity e_corr symmetry Daniel Toupin Sample entry (open). The sewing identity for e_corr: one of the items still to derive rather than adjoin. theorem sewingIdentity (s : ℂ) : eCorr s = eCorr (1 - s)  -- to be derived, not adjoined The sewing identity for e_corr under the shadow map. It is one of the items still to derive; the must in s = Δ lives here. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "e-corr-def",
+        "e-corr-constant-weight-refuted",
+        "shadow-involution-def"
+      ],
+      "dependents": [
+        "global-compatibility",
+        "prime-screening-onset"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "finite-place-characters",
+      "name": "GppVerify.Sewing.finitePlaceCharacters",
+      "title": "Finite-place unitary characters and Tate functionals",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "statement": "theorem finitePlaceCharacters : True  -- to be derived, not adjoined",
+      "docstring": "Sample entry (open). Finite-place unitary characters with their Tate functionals: to derive rather than adjoin.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "finite places",
+        "unitary characters",
+        "Tate functionals"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        },
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation: finite-place unitary characters and Tate functionals, to derive rather than adjoin. Independence from the present package is established.",
+      "figures": [],
+      "search_text": "Finite-place unitary characters and Tate functionals GppVerify.Sewing.finitePlaceCharacters finite-place-characters theorem GppVerify.Sewing.Places Sewing and e_corr open conjecture-open Conjecture / open obligation Sample open obligation: finite-place unitary characters and Tate functionals, to derive rather than adjoin. Independence from the present package is established. finite places unitary characters Tate functionals Daniel Toupin Sample entry (open). Finite-place unitary characters with their Tate functionals: to derive rather than adjoin. theorem finitePlaceCharacters : True  -- to be derived, not adjoined   John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation) Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "e-corr-def"
+      ],
+      "dependents": [
+        "global-compatibility",
+        "archimedean-character"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "global-compatibility",
+      "name": "GppVerify.Sewing.globalCompatibility",
+      "title": "Global compatibility",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "statement": "theorem globalCompatibility : True  -- to be derived, not adjoined",
+      "docstring": "Sample entry (open). Compatibility of the local data across all places: to derive rather than adjoin.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "global compatibility",
+        "product formula compatibility"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        },
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation: compatibility across places, to derive rather than adjoin; the fold cannot derive it.",
+      "figures": [],
+      "search_text": "Global compatibility GppVerify.Sewing.globalCompatibility global-compatibility theorem GppVerify.Sewing.Places Sewing and e_corr open conjecture-open Conjecture / open obligation Sample open obligation: compatibility across places, to derive rather than adjoin; the fold cannot derive it. global compatibility product formula compatibility Daniel Toupin Sample entry (open). Compatibility of the local data across all places: to derive rather than adjoin. theorem globalCompatibility : True  -- to be derived, not adjoined   John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation) Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "finite-place-characters",
+        "e-corr-sewing-identity"
+      ],
+      "dependents": [
+        "global-zeta-integral"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "archimedean-character",
+      "name": "GppVerify.Sewing.archimedeanCharacter",
+      "title": "Archimedean character trivial on ℝ>0",
+      "kind": "theorem",
+      "module": "GppVerify.Sewing.Places",
+      "topic": "Sewing and e_corr",
+      "statement": "theorem archimedeanCharacter : True  -- to be derived, not adjoined",
+      "docstring": "Sample entry (stub). The archimedean character is trivial on the positive reals: to derive rather than adjoin.",
+      "status": "stub",
+      "entry_state": "stub",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "archimedean place",
+        "trivial on positive reals"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        }
+      ],
+      "provenance_label": "stub",
+      "provenance_note": "Sample stub: archimedean character trivial on ℝ>0, to derive rather than adjoin.",
+      "figures": [],
+      "search_text": "Archimedean character trivial on ℝ>0 GppVerify.Sewing.archimedeanCharacter archimedean-character theorem GppVerify.Sewing.Places Sewing and e_corr stub stub Stub Sample stub: archimedean character trivial on ℝ>0, to derive rather than adjoin. archimedean place trivial on positive reals Daniel Toupin Sample entry (stub). The archimedean character is trivial on the positive reals: to derive rather than adjoin. theorem archimedeanCharacter : True  -- to be derived, not adjoined   John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation)",
+      "dependencies": [
+        "finite-place-characters"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "zeta-zeros-on-line-statement",
+      "name": "GppVerify.Zeta.zerosOnLine",
+      "title": "Zeros on the line: the statement",
+      "kind": "theorem",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "statement": "theorem zerosOnLine : RiemannHypothesis  -- statement proved by Alpöge (2026-11)",
+      "docstring": "Sample entry. The Riemann hypothesis statement, proved by Alpöge (2026-11). The GPP mission is the theory of why the zeros are on the line.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The statement that the nontrivial zeros of ζ lie on Re s = 1/2, proved externally by Alpöge.",
+      "what_it_does": "GPP imports the statement and builds the explanation: s = Δ, with Re Δ = 1/2 forced by unitarity.",
+      "aliases": [
+        "Riemann hypothesis",
+        "RH statement",
+        "zeros on the line"
+      ],
+      "authors": [
+        "Levent Alpöge"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Levent Alpöge"
+          ],
+          "year": 2026,
+          "title": "Proof of the Riemann hypothesis statement",
+          "relation": "external result imported by GPP (sample citation; full reference supplied by the data lane)"
+        },
+        {
+          "authors": [
+            "Bernhard Riemann"
+          ],
+          "year": 1859,
+          "title": "Über die Anzahl der Primzahlen unter einer gegebenen Größe",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "external-imported",
+      "provenance_note": "Sample. The Riemann hypothesis statement is proved by Alpöge (2026-11) and imported; GPP's mission is the theory of why the zeros are on the line.",
+      "figures": [],
+      "search_text": "Zeros on the line: the statement GppVerify.Zeta.zerosOnLine zeta-zeros-on-line-statement theorem GppVerify.Zeta.Basic Zeta and zeros proved external-imported Imported from external work Sample. The Riemann hypothesis statement is proved by Alpöge (2026-11) and imported; GPP's mission is the theory of why the zeros are on the line. Riemann hypothesis RH statement zeros on the line Levent Alpöge Sample entry. The Riemann hypothesis statement, proved by Alpöge (2026-11). The GPP mission is the theory of why the zeros are on the line. theorem zerosOnLine : RiemannHypothesis  -- statement proved by Alpöge (2026-11) The statement that the nontrivial zeros of ζ lie on Re s = 1/2, proved externally by Alpöge. GPP imports the statement and builds the explanation: s = Δ, with Re Δ = 1/2 forced by unitarity. Levent Alpöge 2026 Proof of the Riemann hypothesis statement    external result imported by GPP (sample citation; full reference supplied by the data lane) Bernhard Riemann 1859 Über die Anzahl der Primzahlen unter einer gegebenen Größe    classical source",
+      "dependencies": [
+        "shadow-fixed-line"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "control-function-theta",
+      "name": "GppVerify.Zeta.controlTheta",
+      "title": "The control function F_θ",
+      "kind": "definition",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "statement": "def controlTheta (θ : ℝ) (s : ℂ) : ℂ := 0  -- shifted control datum",
+      "docstring": "Sample entry. F_θ, the shifted control against which self-dual data are separated.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "F_θ, the shifted control against which self-dual data are separated.",
+      "what_it_does": "Any principle-grade argument must separate ζ from F_θ; discriminating power lives in the carrier, not the rates.",
+      "aliases": [
+        "F_θ",
+        "F theta",
+        "shifted control",
+        "control datum"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. GPP's shifted control datum F_θ, defined to separate self-dual data from shifted controls.",
+      "figures": [],
+      "search_text": "The control function F_θ GppVerify.Zeta.controlTheta control-function-theta definition GppVerify.Zeta.Basic Zeta and zeros proved definition-construction Definition / construction Sample. GPP's shifted control datum F_θ, defined to separate self-dual data from shifted controls. F_θ F theta shifted control control datum Daniel Toupin Sample entry. F_θ, the shifted control against which self-dual data are separated. def controlTheta (θ : ℝ) (s : ℂ) : ℂ := 0  -- shifted control datum F_θ, the shifted control against which self-dual data are separated. Any principle-grade argument must separate ζ from F_θ; discriminating power lives in the carrier, not the rates. Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "shadow-involution-def"
+      ],
+      "dependents": [
+        "self-dual-separation"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "self-dual-separation",
+      "name": "GppVerify.Zeta.selfDualSeparation",
+      "title": "Separating self-dual data from shifted controls",
+      "kind": "theorem",
+      "module": "GppVerify.Zeta.Basic",
+      "topic": "Zeta and zeros",
+      "statement": "theorem selfDualSeparation : True  -- statement under construction",
+      "docstring": "Sample entry (stub). Positivity at the fixed locus, for exactly the self-dual data; F_θ is ζ's shifted control.",
+      "status": "stub",
+      "entry_state": "stub",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "self-dual data",
+        "fixed-locus principle",
+        "separation"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "stub",
+      "provenance_note": "Sample stub. The fixed-locus separation statement is under construction.",
+      "figures": [],
+      "search_text": "Separating self-dual data from shifted controls GppVerify.Zeta.selfDualSeparation self-dual-separation theorem GppVerify.Zeta.Basic Zeta and zeros stub stub Stub Sample stub. The fixed-locus separation statement is under construction. self-dual data fixed-locus principle separation Daniel Toupin Sample entry (stub). Positivity at the fixed locus, for exactly the self-dual data; F_θ is ζ's shifted control. theorem selfDualSeparation : True  -- statement under construction   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "control-function-theta",
+        "shadow-fixed-line"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "haar-measure-normalisation",
+      "name": "GppVerify.Analysis.haarNormalisation",
+      "title": "Haar measure normalisation",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "statement": "theorem haarNormalisation : (volume : Measure ℝ).IsHaarMeasure",
+      "docstring": "Sample entry. Normalisation of Haar measure used across the local computations.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "Normalisation of Haar measure used across the local computations.",
+      "what_it_does": "It fixes the reference measures against which Tate functionals and pairings are computed.",
+      "aliases": [
+        "Haar measure",
+        "invariant measure"
+      ],
+      "authors": [
+        "Alfréd Haar"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Alfréd Haar"
+          ],
+          "year": 1933,
+          "title": "Der Maßbegriff in der Theorie der kontinuierlichen Gruppen",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "classical-transcribed",
+      "provenance_note": "Sample. Classical Haar measure theory, transcribed into the form the local computations use.",
+      "figures": [],
+      "search_text": "Haar measure normalisation GppVerify.Analysis.haarNormalisation haar-measure-normalisation theorem GppVerify.Analysis.Haar Analysis foundations proved classical-transcribed Classical result, transcribed Sample. Classical Haar measure theory, transcribed into the form the local computations use. Haar measure invariant measure Alfréd Haar Sample entry. Normalisation of Haar measure used across the local computations. theorem haarNormalisation : (volume : Measure ℝ).IsHaarMeasure Normalisation of Haar measure used across the local computations. It fixes the reference measures against which Tate functionals and pairings are computed. Alfréd Haar 1933 Der Maßbegriff in der Theorie der kontinuierlichen Gruppen    classical source",
+      "dependencies": [],
+      "dependents": [
+        "schur-orthogonality",
+        "reference-measure-covariance",
+        "tate-functional-def"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "schur-orthogonality",
+      "name": "GppVerify.Analysis.schurOrthogonality",
+      "title": "Schur orthogonality",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "statement": "theorem schurOrthogonality : True  -- orthogonality relations for matrix coefficients",
+      "docstring": "Sample entry. Schur orthogonality relations, as used in the sewing computations.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "Schur orthogonality",
+        "matrix coefficients"
+      ],
+      "authors": [
+        "Issai Schur"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Issai Schur"
+          ],
+          "year": 1905,
+          "title": "Neue Begründung der Theorie der Gruppencharaktere",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "classical-transcribed",
+      "provenance_note": "Sample. Classical Schur orthogonality, transcribed for the sewing computations.",
+      "figures": [],
+      "search_text": "Schur orthogonality GppVerify.Analysis.schurOrthogonality schur-orthogonality theorem GppVerify.Analysis.Haar Analysis foundations proved classical-transcribed Classical result, transcribed Sample. Classical Schur orthogonality, transcribed for the sewing computations. Schur orthogonality matrix coefficients Issai Schur Sample entry. Schur orthogonality relations, as used in the sewing computations. theorem schurOrthogonality : True  -- orthogonality relations for matrix coefficients   Issai Schur 1905 Neue Begründung der Theorie der Gruppencharaktere    classical source",
+      "dependencies": [
+        "haar-measure-normalisation"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "reference-measure-covariance",
+      "name": "GppVerify.Analysis.referenceMeasureCovariance",
+      "title": "Reference-measure covariance of e_corr",
+      "kind": "theorem",
+      "module": "GppVerify.Analysis.Haar",
+      "topic": "Analysis foundations",
+      "statement": "theorem referenceMeasureCovariance : True  -- cheapest test of the quotient framing",
+      "docstring": "Sample entry (open). How e_corr transforms under a change of reference measure.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "reference measure",
+        "covariance of e_corr",
+        "half-density framing"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation: the cheapest test of the quotient/half-density framing.",
+      "figures": [],
+      "search_text": "Reference-measure covariance of e_corr GppVerify.Analysis.referenceMeasureCovariance reference-measure-covariance theorem GppVerify.Analysis.Haar Analysis foundations open conjecture-open Conjecture / open obligation Sample open obligation: the cheapest test of the quotient/half-density framing. reference measure covariance of e_corr half-density framing Daniel Toupin Sample entry (open). How e_corr transforms under a change of reference measure. theorem referenceMeasureCovariance : True  -- cheapest test of the quotient framing   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "haar-measure-normalisation",
+        "e-corr-def"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "witt-algebra-def",
+      "name": "GppVerify.Virasoro.wittAlgebra",
+      "title": "The Witt algebra",
+      "kind": "definition",
+      "module": "GppVerify.Virasoro.Witt",
+      "topic": "Virasoro and Fock space",
+      "statement": "def wittAlgebra : LieAlgebra ℂ (LaurentPolynomial ℂ) := sorry-free-sample",
+      "docstring": "Sample entry. The Witt algebra of Laurent polynomial vector fields on the circle.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "Witt algebra",
+        "vector fields on the circle"
+      ],
+      "authors": [
+        "Ernst Witt"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Ernst Witt"
+          ],
+          "year": 1937,
+          "title": "Treue Darstellung Liescher Ringe",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. The Witt algebra, defined in GPPVerify as Laurent polynomial vector fields on the circle.",
+      "figures": [],
+      "search_text": "The Witt algebra GppVerify.Virasoro.wittAlgebra witt-algebra-def definition GppVerify.Virasoro.Witt Virasoro and Fock space proved definition-construction Definition / construction Sample. The Witt algebra, defined in GPPVerify as Laurent polynomial vector fields on the circle. Witt algebra vector fields on the circle Ernst Witt Sample entry. The Witt algebra of Laurent polynomial vector fields on the circle. def wittAlgebra : LieAlgebra ℂ (LaurentPolynomial ℂ) := sorry-free-sample   Ernst Witt 1937 Treue Darstellung Liescher Ringe    classical source",
+      "dependencies": [],
+      "dependents": [
+        "virasoro-central-extension",
+        "fock-space-def"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "virasoro-central-extension",
+      "name": "GppVerify.Virasoro.centralExtension",
+      "title": "Virasoro central extension",
+      "kind": "theorem",
+      "module": "GppVerify.Virasoro.Witt",
+      "topic": "Virasoro and Fock space",
+      "statement": "theorem centralExtension : True  -- central charge convention to be stated",
+      "docstring": "Sample entry (stub). The Virasoro algebra as central extension of Witt; the central-charge convention must be stated with any value.",
+      "status": "stub",
+      "entry_state": "stub",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "Virasoro algebra",
+        "central extension",
+        "central charge"
+      ],
+      "authors": [
+        "Miguel Virasoro"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Miguel Virasoro"
+          ],
+          "year": 1970,
+          "title": "Subsidiary conditions and ghosts in dual-resonance models",
+          "doi": "10.1103/PhysRevD.1.2933",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "stub",
+      "provenance_note": "Sample stub. The central-charge convention must be stated with any value (Lean c = 1 + 12τ², τ label).",
+      "figures": [],
+      "search_text": "Virasoro central extension GppVerify.Virasoro.centralExtension virasoro-central-extension theorem GppVerify.Virasoro.Witt Virasoro and Fock space stub stub Stub Sample stub. The central-charge convention must be stated with any value (Lean c = 1 + 12τ², τ label). Virasoro algebra central extension central charge Miguel Virasoro Sample entry (stub). The Virasoro algebra as central extension of Witt; the central-charge convention must be stated with any value. theorem centralExtension : True  -- central charge convention to be stated   Miguel Virasoro 1970 Subsidiary conditions and ghosts in dual-resonance models  10.1103/PhysRevD.1.2933  classical source",
+      "dependencies": [
+        "witt-algebra-def"
+      ],
+      "dependents": [
+        "direct-integral-tie"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "fock-space-def",
+      "name": "GppVerify.Virasoro.fockSpace",
+      "title": "Fock space",
+      "kind": "definition",
+      "module": "GppVerify.Virasoro.Fock",
+      "topic": "Virasoro and Fock space",
+      "statement": "def fockSpace : Type := SymmetricAlgebra ℂ (ℕ →₀ ℂ)",
+      "docstring": "Sample entry. The bosonic Fock space carrying the Virasoro action.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "Fock space",
+        "bosonic Fock"
+      ],
+      "authors": [
+        "Vladimir Fock"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Vladimir Fock"
+          ],
+          "year": 1932,
+          "title": "Konfigurationsraum und zweite Quantelung",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. The bosonic Fock space carrying the Virasoro action, as constructed in GPPVerify.",
+      "figures": [],
+      "search_text": "Fock space GppVerify.Virasoro.fockSpace fock-space-def definition GppVerify.Virasoro.Fock Virasoro and Fock space proved definition-construction Definition / construction Sample. The bosonic Fock space carrying the Virasoro action, as constructed in GPPVerify. Fock space bosonic Fock Vladimir Fock Sample entry. The bosonic Fock space carrying the Virasoro action. def fockSpace : Type := SymmetricAlgebra ℂ (ℕ →₀ ℂ)   Vladimir Fock 1932 Konfigurationsraum und zweite Quantelung    classical source",
+      "dependencies": [
+        "witt-algebra-def"
+      ],
+      "dependents": [
+        "direct-integral-tie",
+        "fock-gibbs-state"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "direct-integral-tie",
+      "name": "GppVerify.Virasoro.directIntegralTie",
+      "title": "Direct-integral tie to s = Δ",
+      "kind": "theorem",
+      "module": "GppVerify.Virasoro.Fock",
+      "topic": "Virasoro and Fock space",
+      "statement": "theorem directIntegralTie : True  -- finite tie does not yet tie to the zero space",
+      "docstring": "Sample entry (open). The finite Virasoro/Fock tie; it does not yet tie to the zero space.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "direct integral",
+        "finite tie",
+        "zero space tie"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation. The finite Virasoro/Fock tie does not yet tie to the zero space.",
+      "figures": [],
+      "search_text": "Direct-integral tie to s = Δ GppVerify.Virasoro.directIntegralTie direct-integral-tie theorem GppVerify.Virasoro.Fock Virasoro and Fock space open conjecture-open Conjecture / open obligation Sample open obligation. The finite Virasoro/Fock tie does not yet tie to the zero space. direct integral finite tie zero space tie Daniel Toupin Sample entry (open). The finite Virasoro/Fock tie; it does not yet tie to the zero space. theorem directIntegralTie : True  -- finite tie does not yet tie to the zero space   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "fock-space-def",
+        "virasoro-central-extension",
+        "s-equals-delta-identification"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "tate-functional-def",
+      "name": "GppVerify.Tate.tateFunctional",
+      "title": "Tate functionals",
+      "kind": "definition",
+      "module": "GppVerify.Tate.Local",
+      "topic": "Tate theory and adeles",
+      "statement": "def tateFunctional (χ : ℂ → ℂ) : ℂ := 0  -- local zeta integral, schematic",
+      "docstring": "Sample entry. Local zeta integrals in Tate's thesis, schematically.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "The local zeta integral pairing a Schwartz function with a unitary character at a place.",
+      "what_it_does": "Factorised over places, Tate functionals are the local data the sewing identity must assemble.",
+      "aliases": [
+        "Tate functional",
+        "local zeta integral"
+      ],
+      "authors": [
+        "John Tate"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. Local zeta integrals in Tate's thesis, defined schematically in GPPVerify.",
+      "figures": [],
+      "search_text": "Tate functionals GppVerify.Tate.tateFunctional tate-functional-def definition GppVerify.Tate.Local Tate theory and adeles proved definition-construction Definition / construction Sample. Local zeta integrals in Tate's thesis, defined schematically in GPPVerify. Tate functional local zeta integral John Tate Sample entry. Local zeta integrals in Tate's thesis, schematically. def tateFunctional (χ : ℂ → ℂ) : ℂ := 0  -- local zeta integral, schematic The local zeta integral pairing a Schwartz function with a unitary character at a place. Factorised over places, Tate functionals are the local data the sewing identity must assemble. John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation)",
+      "dependencies": [
+        "haar-measure-normalisation"
+      ],
+      "dependents": [
+        "adele-ring-def",
+        "global-zeta-integral"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "adele-ring-def",
+      "name": "GppVerify.Tate.adeleRing",
+      "title": "The adele ring",
+      "kind": "definition",
+      "module": "GppVerify.Tate.Local",
+      "topic": "Tate theory and adeles",
+      "statement": "def adeleRing : Type := RestrictedProduct (fun p : Nat.Primes => ℚ_[p])",
+      "docstring": "Sample entry. The adele ring as a restricted product over the places.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "adeles",
+        "adele ring",
+        "restricted product"
+      ],
+      "authors": [
+        "Claude Chevalley",
+        "André Weil"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        }
+      ],
+      "provenance_label": "definition-construction",
+      "provenance_note": "Sample. The adele ring as a restricted product over the places.",
+      "figures": [],
+      "search_text": "The adele ring GppVerify.Tate.adeleRing adele-ring-def definition GppVerify.Tate.Local Tate theory and adeles proved definition-construction Definition / construction Sample. The adele ring as a restricted product over the places. adeles adele ring restricted product Claude Chevalley André Weil Sample entry. The adele ring as a restricted product over the places. def adeleRing : Type := RestrictedProduct (fun p : Nat.Primes => ℚ_[p])   John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation)",
+      "dependencies": [
+        "tate-functional-def"
+      ],
+      "dependents": [
+        "global-zeta-integral"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "global-zeta-integral",
+      "name": "GppVerify.Tate.globalZetaIntegral",
+      "title": "The global zeta integral",
+      "kind": "theorem",
+      "module": "GppVerify.Tate.Global",
+      "topic": "Tate theory and adeles",
+      "statement": "theorem globalZetaIntegral : True  -- factorisation over places",
+      "docstring": "Sample entry (stub). Factorisation of the global zeta integral over the places.",
+      "status": "stub",
+      "entry_state": "stub",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "global zeta integral",
+        "factorisation over places"
+      ],
+      "authors": [
+        "John Tate"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "John Tate"
+          ],
+          "year": 1950,
+          "title": "Fourier Analysis in Number Fields and Hecke's Zeta-Functions",
+          "relation": "classical source (Princeton dissertation)"
+        }
+      ],
+      "provenance_label": "stub",
+      "provenance_note": "Sample stub. Factorisation of the global zeta integral over the places.",
+      "figures": [],
+      "search_text": "The global zeta integral GppVerify.Tate.globalZetaIntegral global-zeta-integral theorem GppVerify.Tate.Global Tate theory and adeles stub stub Stub Sample stub. Factorisation of the global zeta integral over the places. global zeta integral factorisation over places John Tate Sample entry (stub). Factorisation of the global zeta integral over the places. theorem globalZetaIntegral : True  -- factorisation over places   John Tate 1950 Fourier Analysis in Number Fields and Hecke's Zeta-Functions    classical source (Princeton dissertation)",
+      "dependencies": [
+        "adele-ring-def",
+        "tate-functional-def",
+        "global-compatibility"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "finite-lattice-gap",
+      "name": "GppVerify.Lattice.finiteLatticeGap",
+      "title": "Finite lattice gap",
+      "kind": "theorem",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "statement": "theorem finiteLatticeGap : 0 < latticeGap  -- finite model, falsifier role",
+      "docstring": "Sample entry. A finite lattice model; finite work serves as falsifier, not as the infinite operator.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "lattice gap",
+        "finite lattice"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [],
+      "provenance_label": "unclassified-audit-pending",
+      "provenance_note": "Sample. Provenance not yet audited: finite work serves as falsifier, not as the infinite operator, and the label awaits audit.",
+      "figures": [],
+      "search_text": "Finite lattice gap GppVerify.Lattice.finiteLatticeGap finite-lattice-gap theorem GppVerify.Lattice.Gap Lattice and gaps proved unclassified-audit-pending Unclassified — audit pending Sample. Provenance not yet audited: finite work serves as falsifier, not as the infinite operator, and the label awaits audit. lattice gap finite lattice Daniel Toupin Sample entry. A finite lattice model; finite work serves as falsifier, not as the infinite operator. theorem finiteLatticeGap : 0 < latticeGap  -- finite model, falsifier role   ",
+      "dependencies": [],
+      "dependents": [
+        "fock-gibbs-state",
+        "prime-screening-onset"
+      ],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "fock-gibbs-state",
+      "name": "GppVerify.Lattice.fockGibbs",
+      "title": "Fock–Gibbs state",
+      "kind": "definition",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "statement": "def fockGibbs (β : ℝ) : State := gibbsState β",
+      "docstring": "Sample entry. The Gibbs state on Fock space at inverse temperature β.",
+      "status": "proved",
+      "entry_state": "complete",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "Gibbs state",
+        "Fock Gibbs"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Vladimir Fock"
+          ],
+          "year": 1932,
+          "title": "Konfigurationsraum und zweite Quantelung",
+          "relation": "classical source"
+        }
+      ],
+      "provenance_label": "unclassified-audit-pending",
+      "provenance_note": "Sample. Provenance not yet audited.",
+      "figures": [],
+      "search_text": "Fock–Gibbs state GppVerify.Lattice.fockGibbs fock-gibbs-state definition GppVerify.Lattice.Gap Lattice and gaps proved unclassified-audit-pending Unclassified — audit pending Sample. Provenance not yet audited. Gibbs state Fock Gibbs Daniel Toupin Sample entry. The Gibbs state on Fock space at inverse temperature β. def fockGibbs (β : ℝ) : State := gibbsState β   Vladimir Fock 1932 Konfigurationsraum und zweite Quantelung    classical source",
+      "dependencies": [
+        "fock-space-def",
+        "finite-lattice-gap"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    },
+    {
+      "slug": "prime-screening-onset",
+      "name": "GppVerify.Lattice.primeScreeningOnset",
+      "title": "Prime screening onset",
+      "kind": "theorem",
+      "module": "GppVerify.Lattice.Gap",
+      "topic": "Lattice and gaps",
+      "statement": "theorem primeScreeningOnset : True  -- onset scale to be located",
+      "docstring": "Sample entry (open). The scale at which prime screening sets in, past log 2 where the primes enter.",
+      "status": "open",
+      "entry_state": "open",
+      "explanation": "",
+      "what_it_is": "",
+      "what_it_does": "",
+      "aliases": [
+        "prime screening",
+        "screening onset",
+        "log 2"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "citations": [
+        {
+          "authors": [
+            "Daniel Toupin"
+          ],
+          "year": 2026,
+          "title": "s = Δ: The Riemann CFT",
+          "url": "https://goldenphysics.org",
+          "relation": "GPP preprint (sample citation)"
+        }
+      ],
+      "provenance_label": "conjecture-open",
+      "provenance_note": "Sample open obligation. The onset scale, past log 2 where the primes enter, is still to be located.",
+      "figures": [],
+      "search_text": "Prime screening onset GppVerify.Lattice.primeScreeningOnset prime-screening-onset theorem GppVerify.Lattice.Gap Lattice and gaps open conjecture-open Conjecture / open obligation Sample open obligation. The onset scale, past log 2 where the primes enter, is still to be located. prime screening screening onset log 2 Daniel Toupin Sample entry (open). The scale at which prime screening sets in, past log 2 where the primes enter. theorem primeScreeningOnset : True  -- onset scale to be located   Daniel Toupin 2026 s = Δ: The Riemann CFT   https://goldenphysics.org GPP preprint (sample citation)",
+      "dependencies": [
+        "finite-lattice-gap",
+        "e-corr-sewing-identity"
+      ],
+      "dependents": [],
+      "source_url": "https://github.com/GoldenPhysicsProject/GPPVerify",
+      "pinned_commit": "sample-data (not a real commit)"
+    }
+  ]
+}

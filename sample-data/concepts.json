@@ -1,0 +1,193 @@
+{
+  "pinned_commit": "sample-data (not a real commit)",
+  "sample": false,
+  "concepts": [
+    {
+      "slug": "s-equals-delta",
+      "title": "s = Δ",
+      "aliases": [
+        "the identification",
+        "s equals delta"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "summary": "Riemann's s is the shadow parameter Δ at d = 1. The identity is not conditional; the current derivation and package are incomplete.",
+      "page": "concepts/s-equals-delta.html",
+      "related": [
+        "s-equals-delta-identification",
+        "identification-implies-rh",
+        "shadow-fixed-line"
+      ],
+      "figures": [
+        {
+          "id": "shadow-involution-strip",
+          "kind": "diagram",
+          "title": "The shadow involution and its fixed line",
+          "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+          "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+          "src": "assets/figures/shadow-involution-strip.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        },
+        {
+          "id": "dependency-riemann-hypothesis-of-s-eq-delta",
+          "kind": "dependency-graph",
+          "title": "Direct dependencies of riemannHypothesis_of_s_eq_delta",
+          "caption": "The graph shows the 6 direct dependencies of GppShadowTheory.riemannHypothesis_of_s_eq_delta exactly as recorded in the extracted entry data at pinned commit 29eb87b7, with each arrow pointing from a dependency to the declaration that depends on it. The dependencies are GppBTSigmaSpectralTransform.riemannHypothesis_of_strip, GppShadowTheory.ShadowIso, GppShadowTheory.ShadowTheory, GppShadowTheory.rh_of_identification, GppShadowTheory.shadowZeta, GppZeta.RiemannHypothesis. The declaration itself is recorded as proved in the module GppVerify.RiemannHypothesis.RhOfSEqDelta, and the graph shows direct dependencies only, so it asserts nothing about the transitive dependency closure.",
+          "alt_text": "Dependency graph with 6 dependency boxes on the left and the declaration riemannHypothesis_of_s_eq_delta on the right. An arrow runs from each dependency into the declaration, and each box is labelled with the declaration name, its namespace, its kind, and its status.",
+          "src": "assets/figures/dependency-riemann-hypothesis-of-s-eq-delta.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Direct dependency records in entries/data/entries.json for GppShadowTheory.riemannHypothesis_of_s_eq_delta at the pinned commit.",
+          "label": "exact data graph"
+        }
+      ]
+    },
+    {
+      "slug": "shadow-involution-and-disk",
+      "title": "The shadow involution and the disk",
+      "aliases": [
+        "shadow map",
+        "disk coordinate",
+        "unit circle"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "summary": "Δ ↦ 1 − Δ at d = 1 fixes the line Re Δ = 1/2 as a set, sending 1/2 + it to 1/2 − it; in w = s/(1−s) the critical line is the unit circle.",
+      "page": "concepts/shadow-involution-and-disk.html",
+      "related": [
+        "shadow-involution-def",
+        "disk-coordinate-def",
+        "critical-line-unit-circle",
+        "anti-origin"
+      ],
+      "figures": [
+        {
+          "id": "disk-coordinate",
+          "kind": "diagram",
+          "title": "The disk coordinate and the shadow inversion",
+          "caption": "The disk coordinate w = s/(1−s) sends the critical line Re s = 1/2 to the unit circle |w| = 1, the half-plane Re s < 1/2 to its interior, and the half-plane Re s > 1/2 to its exterior. In this coordinate the shadow map s ↦ 1−s is the inversion w ↦ 1/w, which inverts the radius and negates the angle, so a point inside the circle pairs with a point outside it and a point on the circle pairs with its conjugate. The origin s = 0 is the centre w = 0, the anti-origin reading s = ∞, written −0, is the point w = −1 on the circle, and the pole s = 1 is sent to w = ∞. This is an exact coordinate diagram, and it asserts the coordinate facts only.",
+          "alt_text": "Diagram of the complex w-plane with the unit circle drawn in gold. The interior is labelled Re s less than one half, the exterior is labelled Re s greater than one half, and the circle is labelled as the critical line Re s equals one half. A point w inside the circle is paired by a double-headed arrow with the point 1/w outside it, the origin s equals 0 is marked at the centre, and the anti-origin s equals infinity is marked at w equals minus one.",
+          "src": "assets/figures/disk-coordinate.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for w = s/(1−s) and the shadow map s ↦ 1−s, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        },
+        {
+          "id": "shadow-involution-strip",
+          "kind": "diagram",
+          "title": "The shadow involution and its fixed line",
+          "caption": "The shadow involution at d = 1 sends each point s to its shadow 1−s, which is the half-turn of the plane about the centre 1/2. The line Re s = 1/2 is fixed as a set, with the point 1/2 + it paired with the point 1/2 − it, and the two half-planes on either side of the line are exchanged. Neither half-plane is the negation of the other, because the two sides are each other's explicit opposites and sign lives in the reading. This is an exact coordinate diagram, and it asserts the action of the map only.",
+          "alt_text": "Diagram of the complex s-plane with the vertical strip between Re s equals 0 and Re s equals 1 shaded and the fixed line Re s equals one half drawn in gold. A point s in the left half-plane is paired with the point 1 minus s in the right half-plane by a dashed line through the centre one half, and a curved gold arrow shows the half-turn about that centre.",
+          "src": "assets/figures/shadow-involution-strip.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Coordinate algebra for the shadow map s ↦ 1−s at d = 1, drawn at exact coordinates.",
+          "label": "exact coordinate diagram"
+        },
+        {
+          "id": "four-hemispheres-two-spheres",
+          "kind": "diagram",
+          "title": "Four hemispheres and two spheres",
+          "caption": "The discs pulled out by 0 and by −0, the anti-origin, give four hemispheres and two spheres, with the front and back faces of each sphere read as two hemispheres and the equator as the fold seam between them. The economy of the picture is that there is no independent content on the far side, because what is there is the same content read with opposite parity. This figure is a schematic exposition of that picture, and it claims no Lean module and no proved statement.",
+          "alt_text": "Schematic diagram of two spheres side by side. Each sphere is split by a gold equator labelled as the fold seam into a front face and a back face, giving four hemispheres in total. The first sphere is labelled as the disc pulled out by 0 and the second as the disc pulled out by minus zero, the anti-origin, and a double-headed arrow between them is labelled same content, opposite parity.",
+          "src": "assets/figures/four-hemispheres-two-spheres.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Schematic exposition of the four-hemispheres picture recorded on 2026-12-18; no Lean module is claimed.",
+          "label": "illustrative schematic"
+        }
+      ]
+    },
+    {
+      "slug": "e-corr-and-sewing",
+      "title": "e_corr and the sewing identity",
+      "aliases": [
+        "sewing correction"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "summary": "The sewing correction e_corr is the centre of the identification programme; constant-weight e_corr is refuted.",
+      "page": "concepts/e-corr-and-sewing.html",
+      "related": [
+        "e-corr-def",
+        "e-corr-constant-weight-refuted",
+        "e-corr-sewing-identity"
+      ],
+      "figures": [
+        {
+          "id": "e-corr-constant-weight-ratios",
+          "kind": "table",
+          "title": "Constant-weight e_corr selector ratios",
+          "caption": "The table records the constant-weight e_corr selector ratios at window lengths L = 0.2, 0.4, and 0.6, which are 1.976, 1.283, and 0.877 respectively. A constant weight would require the ratio to take a single value at every window length, and the recorded values do not, which is the numerical falsifier of the constant-weight ansatz. The values are presented as a table rather than a plot so that no trend, interpolation, or limit is implied beyond the three recorded values. This is numerical evidence recorded in the programme record, and it is not a proof.",
+          "alt_text": "Table of recorded constant-weight e_corr selector ratios. At window length 0.2 the ratio is 1.976, at window length 0.4 the ratio is 1.283, and at window length 0.6 the ratio is 0.877.",
+          "src": "assets/figures/e-corr-constant-weight-ratios.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "Recorded constant-weight falsifier values in the programme record (L = 0.2/0.4/0.6 giving ratios 1.976/1.283/0.877); numerical evidence, not a proof.",
+          "label": "numerical evidence table",
+          "table": {
+            "columns": [
+              "Window length L",
+              "Recorded ratio",
+              "Reading"
+            ],
+            "rows": [
+              [
+                "0.2",
+                "1.976",
+                "ratio above 1"
+              ],
+              [
+                "0.4",
+                "1.283",
+                "ratio above 1"
+              ],
+              [
+                "0.6",
+                "0.877",
+                "ratio below 1"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "slug": "blueprint-and-canon",
+      "title": "The blueprint and the canon",
+      "aliases": [
+        "canon",
+        "provenance labels"
+      ],
+      "authors": [
+        "Daniel Toupin"
+      ],
+      "summary": "The blueprint is the curated narrative layer; the encyclopedia states what exists and is proved, and labels the rest.",
+      "page": "concepts/blueprint-and-canon.html",
+      "related": [
+        "zeta-zeros-on-line-statement"
+      ],
+      "figures": [
+        {
+          "id": "counts-by-topic",
+          "kind": "plot",
+          "title": "Modules and proved declarations by topic",
+          "caption": "The chart gives the exact module count and proved-declaration count for each of the 20 topics in GPPVerify at pinned commit 29eb87b7, taken from the generated coverage data. The corpus holds 18,388 declarations in 1,714 module entries, of which 13,931 declarations are proved, 4,405 are definitions, and 52 are stubs. Both panels use linear count scales, so the RiemannHypothesis topic dominates each panel in proportion to its actual size, and every bar carries its exact count as a label.",
+          "alt_text": "Horizontal bar chart with one row per topic and two panels. The left panel gives the module count per topic and the right panel gives the proved-declaration count per topic, each on a linear count scale with the exact count printed beside every bar. The RiemannHypothesis topic is the largest in both panels.",
+          "src": "assets/figures/counts-by-topic.svg",
+          "source": "figures/make_figures.py",
+          "pinned_commit": "29eb87b7d2e2f1931d46c6b279c9b4328ed4726e",
+          "data_basis": "entries/data/coverage.json per-topic counts generated from the extraction at the pinned commit.",
+          "label": "exact data plot"
+        }
+      ]
+    }
+  ]
+}

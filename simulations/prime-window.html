@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The prime-window explorer — GPPWiki simulations</title>
+<meta name="description" content="An interactive finite-window explorer: a cosine annihilator term at lag v is visible in a window of length L exactly when v is less than L, with the prime lags log 2, log 3, and log 5 marked.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="./simulations.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html">Concepts</a><a href="../graph.html">Dependency web</a><a href="./disk-shadow.html" aria-current="page">Simulations</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / Simulations / The prime-window explorer</nav>
+<p class="eyebrow">Simulation</p>
+<h1>The prime-window explorer</h1>
+<p class="lede">This page shows which prime lags a finite window can see. A cosine
+annihilator term cos(vr) at lag v has nonzero overlap with a window of length L exactly
+when v is less than L, and the prime lags log 2, log 3, and log 5 enter the window one at
+a time as L grows past each of them.</p>
+
+<p><span class="scope-label exact">Exact rule</span> The exact rule on this page is the
+autocorrelation support logic of a finite rectangular window, and its source scope is
+exactly that. The autocorrelation of a window of length L is supported on lags of absolute
+value at most L, and its normalised overlap at a lag v ≥ 0 is max(0, 1 − v/L). A term at
+lag v is therefore visible in the window exactly when v &lt; L, it has zero overlap at the
+boundary v = L, and it is invisible for every v beyond L. The cosine cos(vr) and the
+overlap fraction are both evaluated exactly as stated.</p>
+<p><span class="scope-label illustrative">Illustrative</span> The application of this rule
+to the sewing identity and to e_corr is a finite-window illustration. This page does not
+derive the sewing identity, it does not derive the operator weight of e_corr, and it does
+not prove that any annihilator term in the formalisation behaves as the rectangular-window
+model behaves. The model shows why a finite window sees only the primes whose lags fit
+inside it, and that is the whole of what it shows. A simulation is never a proof.</p>
+
+<div class="sim-controls">
+  <div class="sim-control">
+    <label for="l-range">L, the window length</label>
+    <div class="row">
+      <input id="l-range" type="range" min="0.25" max="3" step="0.01" value="1.2">
+      <input id="l-number" type="number" min="0.25" max="3" step="0.01" value="1.2"
+        aria-label="Window length L, numeric value">
+    </div>
+    <span class="range-note">The range of L is 0.25 to 3, in steps of 0.01. The prime lags
+    are log 2 ≈ 0.693, log 3 ≈ 1.099, and log 5 ≈ 1.609, so each crossing happens inside
+    this range.</span>
+  </div>
+  <div class="sim-control">
+    <label id="prime-choice-label">The prime whose cosine term is drawn</label>
+    <div class="sim-presets" role="group" aria-labelledby="prime-choice-label">
+      <button type="button" data-prime="2" aria-pressed="true">Prime 2, lag log 2</button>
+      <button type="button" data-prime="3" aria-pressed="false">Prime 3, lag log 3</button>
+      <button type="button" data-prime="5" aria-pressed="false">Prime 5, lag log 5</button>
+    </div>
+    <span class="range-note">The choice changes only the right panel. The table below always
+    reports all three primes.</span>
+  </div>
+</div>
+<div class="sim-presets" role="group" aria-label="Preset window lengths">
+  <button type="button" data-preset-l="0.5">L = 0.5, no prime lag inside</button>
+  <button type="button" data-preset-l="0.8">L = 0.8, log 2 inside</button>
+  <button type="button" data-preset-l="1.2">L = 1.2, log 2 and log 3 inside</button>
+  <button type="button" data-preset-l="2">L = 2, all three lags inside</button>
+</div>
+<p class="small muted">Every control on this page is a slider, a number input, or a button,
+so the page is fully operable from the keyboard. Nothing on this page animates, so the
+page is still under a reduced-motion setting.</p>
+
+<div class="sim-panels">
+  <section class="sim-panel">
+    <h3>Window overlap against lag</h3>
+    <canvas id="lag-plane" class="wide" role="img"
+      aria-label="The normalised window overlap against lag, with the prime lags marked."></canvas>
+    <p class="panel-note">The horizontal axis is the lag v from 0 to 3, and the vertical
+    axis is the normalised overlap max(0, 1 − v/L). The gold line marks the window edge
+    v = L. A filled point marks a prime lag inside the window, and an open point marks a
+    prime lag at or beyond the edge, where the overlap is zero.</p>
+  </section>
+  <section class="sim-panel">
+    <h3>The selected cosine term</h3>
+    <canvas id="cos-plane" class="wide" role="img"
+      aria-label="The selected cosine term, scaled by its window overlap."></canvas>
+    <p class="panel-note">The horizontal axis is r from 0 to 20. The curve is the exact
+    cosine cos(vr) for the selected prime lag v, scaled by the overlap fraction at that
+    lag, so the term fades to nothing as L shrinks to the lag and is absent beyond it. The
+    scaling is the rectangular-window overlap stated above, and it is an illustration of
+    visibility rather than a coefficient of the sewing identity.</p>
+  </section>
+</div>
+
+<div class="sim-verdict"><p id="window-verdict" aria-live="polite">At window length
+L = 1.2, the prime lags inside the window are those of the primes 2 and 3.</p></div>
+
+<h2>Readout</h2>
+<table class="sim-readout">
+  <tbody>
+    <tr><th scope="row">Window length L</th><td class="num"><output id="read-l">1.2</output></td></tr>
+    <tr><th scope="row">Prime-2 coefficient A₂ = 2 log 2/√2</th>
+        <td class="num"><output id="read-a2">0.9802581435</output></td></tr>
+  </tbody>
+</table>
+<p>The coefficient A₂ = 2 log 2/√2, which is the same number as √2 log 2, is displayed as a
+stated coefficient of the programme. This page evaluates the expression exactly, and it
+does not derive the coefficient or claim a source for it beyond the statement given here.</p>
+
+<table class="sim-readout">
+  <thead><tr><th scope="col">Prime</th><th scope="col">Lag</th>
+  <th scope="col">Overlap max(0, 1 − v/L)</th><th scope="col">Visibility in this window</th></tr></thead>
+  <tbody id="prime-body"></tbody>
+</table>
+
+<h2>Why the window matters</h2>
+<p>A finite window is a finite instrument, and the rule on this page is the arithmetic of
+that finiteness. The primes enter any such window in the order of their lags, and the
+first prime to enter is 2, at lag log 2. The sewing work described in
+<a href="../concepts/e-corr-and-sewing.html">the e_corr and sewing concept article</a>
+concerns the identity that the local pieces of the theory must satisfy across the places,
+and the status of that work is stated on the article pages of the encyclopedia. This page
+illustrates the window logic that such work must respect, and it settles nothing about the
+identity itself.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="./disk-shadow.html">Simulations</a> · <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+<script src="./sim-core.js"></script>
+<script src="./sim-ui.js"></script>
+<script src="./prime-window.js"></script>
+</body>
+</html>

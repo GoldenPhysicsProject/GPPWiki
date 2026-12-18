@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The disk and shadow explorer — GPPWiki simulations</title>
+<meta name="description" content="An interactive explorer for w = s/(1−s): the shadow map s ↦ 1−s, the conjugate quartet, and the critical line as the unit circle.">
+<link rel="stylesheet" href="../assets/css/main.css">
+<link rel="stylesheet" href="./simulations.css">
+<script>try{var t=localStorage.getItem("gppwiki-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}</script>
+</head>
+<body data-base="../">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="../index.html"><span class="mark">GPPWIKI</span><span class="sub">Golden Physics Project</span></a>
+  <nav class="main" aria-label="Main"><a href="../index.html">Home</a><a href="../article.html">Statements</a><a href="../module.html">Modules</a><a href="../concept.html">Concepts</a><a href="../graph.html">Dependency web</a><a href="./disk-shadow.html" aria-current="page">Simulations</a><a href="../blueprint/">Blueprint</a></nav>
+  <div class="searchbox">
+    <input id="site-search" type="search" placeholder="Search statements, aliases, authors, concepts…"
+      aria-label="Search the encyclopedia" aria-expanded="false" aria-controls="search-results"
+      role="combobox" autocomplete="off"><kbd>/</kbd>
+    <div class="search-results" id="search-results" role="listbox" hidden></div>
+  </div>
+  <button class="theme-btn" type="button">Light theme</button>
+</div></header>
+<main id="main"><div class="wrap">
+
+<nav class="crumbs"><a href="../index.html">GPPWiki</a> / Simulations / The disk and shadow explorer</nav>
+<p class="eyebrow">Simulation</p>
+<h1>The disk and shadow explorer</h1>
+<p class="lede">This page computes the disk coordinate w = s/(1−s) exactly as the point
+s = σ + it moves, together with its shadow 1−s and the full conjugate quartet. The critical
+line Re s = 1/2 is the unit circle |w| = 1, and the reader can watch a point cross from the
+interior of the circle to its exterior as σ crosses 1/2.</p>
+
+<p><span class="scope-label exact">Exact</span> Every number on this page is the stated
+formula evaluated in double precision. The map is w = s/(1−s), the shadow map is s ↦ 1−s,
+and the shadow map reads w ↦ 1/w in the disk coordinate. The identity
+|w|² = (σ² + t²)/((1−σ)² + t²) shows that |w| = 1 exactly when σ = 1/2, that |w| &lt; 1
+exactly when σ &lt; 1/2, and that |w| &gt; 1 exactly when σ &gt; 1/2. The point s = 1 is
+the pole of w, and the page reports w as undefined there rather than drawing a large
+number in its place.</p>
+<p><span class="scope-label illustrative">Illustrative</span> The wider reading of this
+picture, in which the discs pulled out by 0 and by −0 give four hemispheres and two
+spheres, is exposition in the concept article
+<a href="../concepts/shadow-involution-and-disk.html">The shadow involution and the disk</a>.
+This simulation does not compute that reading and does not establish it. The simulation
+shows the coordinate change and the involution, and nothing on this page is a proof.</p>
+
+<div class="sim-controls">
+  <div class="sim-control">
+    <label for="sigma-range">σ, the real part of s</label>
+    <div class="row">
+      <input id="sigma-range" type="range" min="-0.5" max="1.5" step="0.01" value="0.5">
+      <input id="sigma-number" type="number" min="-0.5" max="1.5" step="0.01" value="0.5"
+        aria-label="Sigma, numeric value">
+    </div>
+    <span class="range-note">The range of σ is −0.5 to 1.5, in steps of 0.01. The critical line is σ = 0.5.</span>
+  </div>
+  <div class="sim-control">
+    <label for="t-range">t, the imaginary part of s</label>
+    <div class="row">
+      <input id="t-range" type="range" min="-10" max="10" step="0.05" value="2">
+      <input id="t-number" type="number" min="-10" max="10" step="0.05" value="2"
+        aria-label="t, numeric value">
+    </div>
+    <span class="range-note">The range of t is −10 to 10, in steps of 0.05.</span>
+  </div>
+</div>
+<div class="sim-presets" role="group" aria-label="Preset points">
+  <button type="button" data-preset data-sigma="0.5" data-t="2">On the critical line: s = 0.5 + 2i</button>
+  <button type="button" data-preset data-sigma="0.25" data-t="2">Interior: s = 0.25 + 2i</button>
+  <button type="button" data-preset data-sigma="0.75" data-t="2">Exterior: s = 0.75 + 2i</button>
+  <button type="button" data-preset data-sigma="0" data-t="0">The origin: s = 0</button>
+  <button type="button" data-preset data-sigma="1" data-t="0">The pole: s = 1</button>
+</div>
+<p class="small muted">The point s can also be dragged in the left panel. The left panel
+can be focused with the keyboard, and the arrow keys then move s in the same steps as the
+sliders, with the shift key multiplying each step by ten. Nothing on this page animates,
+so the page is still under a reduced-motion setting.</p>
+
+<div class="sim-panels">
+  <section class="sim-panel">
+    <h3>The s-plane</h3>
+    <canvas id="s-plane" tabindex="0" role="img"
+      aria-label="The s-plane, with the critical line Re s = 1/2 drawn as the gold line."></canvas>
+    <p class="panel-note">The horizontal axis is σ from −0.5 to 1.5, and the vertical axis
+    is t from −10 to 10, so the vertical scale is compressed relative to the horizontal
+    scale. The gold line is the critical line Re s = 1/2, and the open circles mark 0 and
+    the pole at 1. The filled point is s, and the open points are the other members of its
+    conjugate quartet.</p>
+  </section>
+  <section class="sim-panel">
+    <h3>The w-plane</h3>
+    <canvas id="w-plane" role="img"
+      aria-label="The w-plane, with the unit circle drawn as the gold circle."></canvas>
+    <p class="panel-note">The gold circle is the unit circle |w| = 1, drawn at its true
+    relative size. A point whose modulus is too large for the panel is marked at the panel
+    edge in its true direction, and the readout table below still gives its exact value.</p>
+  </section>
+</div>
+
+<div class="sim-verdict"><p id="disk-verdict" aria-live="polite">The point s lies on the
+critical line Re s = 1/2, and its image w lies exactly on the unit circle, with |w| = 1.</p></div>
+
+<h2>Readout</h2>
+<table class="sim-readout">
+  <tbody>
+    <tr><th scope="row">s = σ + it</th><td class="num"><output id="read-s">0.5 + 2i</output></td></tr>
+    <tr><th scope="row">Shadow 1 − s</th><td class="num"><output id="read-shadow">0.5 − 2i</output></td></tr>
+    <tr><th scope="row">w = s/(1−s)</th><td class="num"><output id="read-w">—</output></td></tr>
+    <tr><th scope="row">|w|</th><td class="num"><output id="read-abs-w">1</output></td></tr>
+    <tr><th scope="row">Argument of w</th><td class="num"><output id="read-arg-w">—</output></td></tr>
+    <tr><th scope="row">Classification</th><td><output id="read-class">critical</output></td></tr>
+  </tbody>
+</table>
+
+<h2>The conjugate quartet</h2>
+<p>The shadow map and complex conjugation generate four points from s, namely s itself,
+its shadow 1−s, its conjugate, and 1 minus its conjugate. The four points coincide in
+pairs on the critical line and on the real axis, and they are four distinct points
+elsewhere. Their images under w are w, 1/w, the conjugate of w, and 1 over the conjugate
+of w, so the quartet in the disk is the same symmetry read in the other coordinate.</p>
+<table class="sim-readout">
+  <thead><tr><th scope="col">Point</th><th scope="col">Value in s</th>
+  <th scope="col">Image w</th><th scope="col">|w|</th><th scope="col">Classification</th></tr></thead>
+  <tbody id="quartet-body"></tbody>
+</table>
+
+<h2>What this page does not show</h2>
+<p>This page shows a coordinate change and an involution, and it shows them exactly. It
+does not show where the zeros of any function lie, and it does not show that s is Δ. The
+identification of s with Δ is the work described in
+<a href="../concepts/s-equals-delta.html">the s = Δ concept article</a>, and the status of
+each part of that work is stated on the article pages of the encyclopedia. A simulation is
+an instrument for seeing a formula move, and it is never a proof.</p>
+
+</div></main>
+<footer class="site"><div class="wrap">
+  <div class="gold-rule"></div>
+  <div class="cols">
+    <div><strong>GPPWiki</strong> is the encyclopedia of GPPVerify.<br>
+      The encyclopedia contains an article for every statement, module, and concept, together with the dependency web between them.<br>
+      The data are pinned at commit: <span class="mono" data-pinned-commit>loading…</span></div>
+    <div><a href="../article.html">Statements</a> · <a href="../module.html">Modules</a> ·
+      <a href="../concept.html">Concepts</a> · <a href="../graph.html">Dependency web</a> ·
+      <a href="./disk-shadow.html">Simulations</a> · <a href="../blueprint/">Blueprint</a></div>
+  </div>
+  <p class="notice" data-sample-notice hidden>This prototype build is rendering <strong>sample data</strong>, and the entries are illustrative entries that were not extracted from GPPVerify. The real generated data are placed in <span class="mono">data/</span>, as README.md describes.</p>
+</div></footer>
+<script src="../assets/js/app.js"></script>
+<script src="./sim-core.js"></script>
+<script src="./sim-ui.js"></script>
+<script src="./disk-shadow.js"></script>
+</body>
+</html>
