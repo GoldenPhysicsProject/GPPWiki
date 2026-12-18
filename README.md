@@ -24,6 +24,10 @@ An encyclopedia of [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify
 3. **Link.** Build the dependency graph: statement → statement, module → module, concept → statement.
 4. **Publish.** Static site with search, graph explorer, and article pages, rebuilt whenever GPPVerify main moves.
 
+## Design
+
+Professional encyclopedia presentation with a futuristic interface: precise typography, a navigable dependency web, fast full-text and statement search, article pages with statement, explanation, dependencies, and source side by side, and reading paths through the library. No slogans; the content carries it.
+
 ## Status
 
 Repository created 2026-12-18. Prototype first: flagship results and the s = Δ modules, then every module, then every statement.
