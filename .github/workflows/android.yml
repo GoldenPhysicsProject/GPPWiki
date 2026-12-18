@@ -25,6 +25,8 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: "8.9"
+      - name: Bundle real encyclopedia data into the app assets
+        run: python3 android/tools/build-android-data.py
       - name: Assemble debug APK, lint, and unit tests
         working-directory: android
         run: gradle --no-daemon assembleDebug lintDebug testDebugUnitTest
