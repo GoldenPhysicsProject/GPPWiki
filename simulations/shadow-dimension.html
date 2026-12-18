@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The shadow involution at general dimension — GPPWiki simulations</title>
+<meta name="description" content="An interactive explorer for the shadow map Δ ↦ d − Δ at general dimension d, its centre d/2, and the unitary line Re Δ = d/2 on which the shadow partner is the complex conjugate.">
+<style>
+:root{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--gold:#D99A16;--accent:#e8b84b;--link:#e8b84b}
+@media (prefers-color-scheme:light){:root{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}}
+html[data-theme="light"]{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}
+html[data-theme="dark"]{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--accent:#e8b84b;--link:#e8b84b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:920px;margin:0 auto;padding:24px 20px 56px}
+.eyebrow{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px}h2{font-size:21px;margin:28px 0 8px}
+.gold-rule{border:0;border-top:2px solid var(--gold);margin:18px 0}
+.scope{display:inline-block;font:700 12px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);border-radius:4px;padding:2px 8px;margin-right:8px}
+.formula{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);padding:12px 16px;font-size:18px;overflow-x:auto}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.control{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.control label{display:block;font:600 14px system-ui,sans-serif;margin-bottom:6px}
+.control .row{display:flex;gap:10px;align-items:center}.control input[type=range]{flex:1;accent-color:var(--gold)}
+.control input[type=number]{width:84px;padding:5px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:4px}
+.range{font:13px system-ui,sans-serif;color:var(--muted)}
+button{font:600 14px system-ui,sans-serif;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:7px 13px;cursor:pointer;margin:0 8px 8px 0}
+button:hover,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:1px}
+canvas{width:100%;height:auto;display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px;touch-action:none}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+caption{text-align:left;font-weight:700;padding-bottom:6px}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left}th{background:var(--surface)}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.verdict{border-left:3px solid var(--gold);padding:4px 14px;margin:16px 0}
+.small{font-size:14px;color:var(--muted)}a{color:var(--link)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="eyebrow">GPPWiki simulation</p>
+<h1>The shadow involution at general dimension</h1>
+<hr class="gold-rule">
+<p>This page computes the shadow map at a general real dimension <em>d</em> as the point
+Δ = σ + iτ moves in the complex plane. The reader can change the dimension, move the point
+with the controls, or drag the point directly on the diagram. The page shows the shadow
+partner, the centre of the half-turn, and the vertical line on which the shadow partner is
+exactly the complex conjugate of the original point.</p>
+<p><span class="scope">Exact algebra</span> Every number on this page is one of the formulas
+below evaluated in double precision, and the diagram is drawn at those coordinates. This
+simulation computes the coordinate algebra of the shadow map only. It does not prove any
+statement about conformal field theory, about the Riemann zeta function, or about the
+identification s = Δ, and no such claim should be read into the picture.</p>
+
+<div class="formula" aria-label="Formulas computed on this page">
+shadow<sub>d</sub>(Δ) = d − Δ,&nbsp;&nbsp; Δ = σ + iτ,&nbsp;&nbsp;
+shadow<sub>d</sub>(Δ) = (d − σ) − iτ<br>
+centre = d/2,&nbsp;&nbsp; Δ + shadow<sub>d</sub>(Δ) = d,&nbsp;&nbsp;
+|Δ − shadow<sub>d</sub>(Δ)| = 2|Δ − d/2|<br>
+shadow<sub>d</sub>(Δ) = conj(Δ) ⟺ σ = d/2
+</div>
+
+<p>Two different fixed objects must not be confused, and the diagram keeps them separate.
+The holomorphic shadow map Δ ↦ d − Δ is a half-turn about the centre d/2, and its only fixed
+point is that centre. The vertical line Re Δ = d/2 is the fixed line of the anti-linear
+reflection Δ ↦ d − conj(Δ), and it is also exactly the locus on which the shadow partner
+equals the complex conjugate. At d = 1 this line is the critical line Re s = 1/2 under the
+identification s = Δ, and at d = 2 it is the scalar principal-series axis Re Δ = 1 of a
+two-dimensional celestial theory. On that line the point has the principal-series form
+Δ = d/2 + iτ, and its shadow partner is d/2 − iτ.</p>
+
+<div class="controls">
+  <div class="control">
+    <label for="d-range">Dimension d</label>
+    <div class="row"><input id="d-range" type="range" min="0.5" max="4" step="0.05" value="1" aria-describedby="d-range-note">
+    <input id="d-num" type="number" min="0.5" max="4" step="0.05" value="1" aria-label="Dimension d, numeric value"></div>
+    <span class="range" id="d-range-note">Range 0.5 to 4, in steps of 0.05.</span>
+  </div>
+  <div class="control">
+    <label for="sigma-range">Real part σ of Δ</label>
+    <div class="row"><input id="sigma-range" type="range" min="-1" max="3.5" step="0.01" value="0.25" aria-describedby="sigma-range-note">
+    <input id="sigma-num" type="number" min="-1" max="3.5" step="0.01" value="0.25" aria-label="Real part sigma, numeric value"></div>
+    <span class="range" id="sigma-range-note">Range −1 to 3.5, in steps of 0.01.</span>
+  </div>
+  <div class="control">
+    <label for="tau-range">Imaginary part τ of Δ</label>
+    <div class="row"><input id="tau-range" type="range" min="-5" max="5" step="0.05" value="2" aria-describedby="tau-range-note">
+    <input id="tau-num" type="number" min="-5" max="5" step="0.05" value="2" aria-label="Imaginary part tau, numeric value"></div>
+    <span class="range" id="tau-range-note">Range −5 to 5, in steps of 0.05.</span>
+  </div>
+</div>
+
+<p>
+<button type="button" id="preset-d1">Set d = 1, the s = Δ line</button>
+<button type="button" id="preset-d2">Set d = 2, the celestial axis</button>
+<button type="button" id="preset-principal">Move Δ onto the line σ = d/2</button>
+<button type="button" id="theme-btn">Switch colour theme</button>
+</p>
+
+<canvas id="plane" width="880" height="560" role="img"
+  aria-label="Diagram of the complex Δ-plane. The gold vertical line is Re Δ equals d over 2. The filled point is Δ, the open point is its shadow partner d minus Δ, and the dashed segment between them passes through the centre d over 2. The same values are given in the readout table below."></canvas>
+<p class="small">The gold vertical line is the locus Re Δ = d/2. The filled point is Δ, the
+open point is shadow<sub>d</sub>(Δ), the cross is the centre d/2, and the dashed segment joins
+the pair through the centre. Dragging the filled point moves Δ, and every value is also
+available through the controls and the readout table, so no action is pointer-only.</p>
+
+<p class="verdict" id="verdict" aria-live="polite"></p>
+
+<table>
+<caption>Readout, computed from the formulas above</caption>
+<thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">Meaning</th></tr></thead>
+<tbody id="readout"></tbody>
+</table>
+
+<h2>What this page does and does not claim</h2>
+<p>The page claims the coordinate facts stated in the formula box, and those facts are exact
+for every real dimension d and every complex Δ. The labels at d = 1 and d = 2 name the two
+readings used in the encyclopedia, namely the critical line under s = Δ and the celestial
+principal-series axis. The page does not claim that a theory at general d has been
+constructed, that the shadow map of a theory is exhausted by this coordinate formula, or that
+any zero of any function lies on the gold line. A simulation computes the mathematics it
+displays for exploration, and it is never presented as a proof.</p>
+<p class="small">Pinned GPPVerify commit 29eb87b7. The definition shadow (d : ℝ) (Δ : ℂ) : ℂ
+with the docstring “The shadow involution at dimension d: Δ ↦ d − Δ” is the entry
+<span class="mono">gpp-self-dual-shadow</span>, and the statement that the shadow partner is
+the complex conjugate exactly on Re Δ = d/2 is the entry
+<span class="mono">gpp-self-dual-shadow-eq-conj-iff</span>.</p>
+</main>
+<script>
+"use strict";
+/*PURE-BEGIN*/
+function shadowPoint(d, sigma, tau) {
+  return {
+    delta: {re: sigma, im: tau},
+    shadow: {re: d - sigma, im: -tau},
+    antiLinear: {re: d - sigma, im: tau},
+    centre: d / 2,
+    offset: sigma - d / 2,
+    pairDistance: 2 * Math.hypot(sigma - d / 2, tau),
+    onUnitaryLine: Math.abs(sigma - d / 2) <= 1e-12
+  };
+}
+/*PURE-END*/
+const $ = id => document.getElementById(id);
+const state = {d: 1, sigma: 0.25, tau: 2};
+const fmt = (x, n=4) => (Math.abs(x) < 0.5e-12 ? 0 : x).toFixed(n);
+const fmtC = z => fmt(z.re) + (z.im < 0 ? " − " : " + ") + fmt(Math.abs(z.im)) + "i";
+function syncControls() {
+  $("d-range").value = state.d; $("d-num").value = state.d;
+  $("sigma-range").value = state.sigma; $("sigma-num").value = state.sigma;
+  $("tau-range").value = state.tau; $("tau-num").value = state.tau;
+}
+function draw() {
+  const c = $("plane"), ctx = c.getContext("2d");
+  const W = c.width, H = c.height;
+  const css = getComputedStyle(document.documentElement);
+  const text = css.getPropertyValue("--text").trim(), muted = css.getPropertyValue("--muted").trim();
+  const border = css.getPropertyValue("--border").trim(), surface = css.getPropertyValue("--surface").trim();
+  ctx.clearRect(0, 0, W, H); ctx.fillStyle = surface; ctx.fillRect(0, 0, W, H);
+  const xMin = -1.4, xMax = 4.2, yMin = -5.6, yMax = 5.6;
+  const X = x => (x - xMin) / (xMax - xMin) * W;
+  const Y = y => H - (y - yMin) / (yMax - yMin) * H;
+  ctx.strokeStyle = border; ctx.lineWidth = 1; ctx.fillStyle = muted;
+  ctx.font = "13px system-ui, sans-serif";
+  for (let x = -1; x <= 4; x++) { ctx.beginPath(); ctx.moveTo(X(x), 0); ctx.lineTo(X(x), H); ctx.stroke(); ctx.fillText(String(x), X(x) + 4, Y(0) - 6); }
+  for (let y = -5; y <= 5; y++) { ctx.beginPath(); ctx.moveTo(0, Y(y)); ctx.lineTo(W, Y(y)); ctx.stroke(); if (y !== 0) ctx.fillText(String(y), X(0) + 5, Y(y) - 4); }
+  const p = shadowPoint(state.d, state.sigma, state.tau);
+  ctx.strokeStyle = "#D99A16"; ctx.lineWidth = 2.5;
+  ctx.beginPath(); ctx.moveTo(X(p.centre), 0); ctx.lineTo(X(p.centre), H); ctx.stroke();
+  ctx.fillStyle = text; ctx.font = "600 14px system-ui, sans-serif";
+  ctx.fillText("Re Δ = d/2 = " + fmt(p.centre, 3), X(p.centre) + 8, 22);
+  ctx.fillText("Re Δ", W - 52, Y(0) - 8); ctx.fillText("Im Δ", X(0) + 8, 22);
+  ctx.strokeStyle = muted; ctx.lineWidth = 1.5; ctx.setLineDash([6, 5]);
+  ctx.beginPath(); ctx.moveTo(X(p.delta.re), Y(p.delta.im)); ctx.lineTo(X(p.shadow.re), Y(p.shadow.im)); ctx.stroke();
+  ctx.setLineDash([]);
+  const cx = X(p.centre), cy = Y(0);
+  ctx.strokeStyle = text; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.moveTo(cx - 7, cy - 7); ctx.lineTo(cx + 7, cy + 7);
+  ctx.moveTo(cx - 7, cy + 7); ctx.lineTo(cx + 7, cy - 7); ctx.stroke();
+  ctx.fillStyle = text; ctx.fillText("centre d/2", cx + 10, cy + 18);
+  ctx.beginPath(); ctx.arc(X(p.shadow.re), Y(p.shadow.im), 7, 0, 2 * Math.PI);
+  ctx.fillStyle = surface; ctx.fill(); ctx.strokeStyle = text; ctx.stroke();
+  ctx.fillStyle = text; ctx.fillText("shadow(Δ)", X(p.shadow.re) + 11, Y(p.shadow.im) - 8);
+  ctx.beginPath(); ctx.arc(X(p.delta.re), Y(p.delta.im), 8, 0, 2 * Math.PI);
+  ctx.fillStyle = "#D99A16"; ctx.fill(); ctx.strokeStyle = text; ctx.stroke();
+  ctx.fillStyle = text; ctx.fillText("Δ", X(p.delta.re) + 12, Y(p.delta.im) - 8);
+  $("verdict").textContent = p.onUnitaryLine
+    ? "The point Δ lies on the line σ = d/2, so its shadow partner is exactly its complex conjugate, and the pair has the principal-series form d/2 ± iτ."
+    : "The point Δ lies " + fmt(Math.abs(p.offset)) + " to the " + (p.offset > 0 ? "right" : "left") +
+      " of the line σ = d/2, so its shadow partner is not its complex conjugate, and the pair is exchanged across that line by the half-turn about d/2.";
+  const rows = [
+    ["Δ", fmtC(p.delta), "The chosen point σ + iτ."],
+    ["shadow_d(Δ) = d − Δ", fmtC(p.shadow), "The shadow partner, obtained by the half-turn about d/2."],
+    ["d − conj(Δ)", fmtC(p.antiLinear), "The anti-linear reflection, whose fixed line is Re Δ = d/2."],
+    ["Δ + shadow_d(Δ)", fmt(state.d), "The pair sums to the dimension d, exactly."],
+    ["σ − d/2", fmt(p.offset), "The signed distance from Δ to the line Re Δ = d/2."],
+    ["|Δ − shadow_d(Δ)|", fmt(p.pairDistance), "Twice the distance from Δ to the centre d/2."]
+  ];
+  $("readout").innerHTML = rows.map(r =>
+    "<tr><th scope=\"row\">" + r[0] + "</th><td class=\"mono\">" + r[1] + "</td><td>" + r[2] + "</td></tr>").join("");
+  c._toData = (px, py) => {
+    const r = c.getBoundingClientRect();
+    return {x: xMin + (px - r.left) / r.width * (xMax - xMin),
+            y: yMin + (1 - (py - r.top) / r.height) * (yMax - yMin)};
+  };
+}
+function bind(rangeId, numId, key, lo, hi) {
+  const set = v => { v = Math.min(hi, Math.max(lo, Number(v))); if (Number.isFinite(v)) { state[key] = v; syncControls(); draw(); } };
+  $(rangeId).addEventListener("input", e => set(e.target.value));
+  $(numId).addEventListener("change", e => set(e.target.value));
+}
+bind("d-range", "d-num", "d", 0.5, 4);
+bind("sigma-range", "sigma-num", "sigma", -1, 3.5);
+bind("tau-range", "tau-num", "tau", -5, 5);
+$("preset-d1").addEventListener("click", () => { state.d = 1; syncControls(); draw(); });
+$("preset-d2").addEventListener("click", () => { state.d = 2; syncControls(); draw(); });
+$("preset-principal").addEventListener("click", () => { state.sigma = state.d / 2; syncControls(); draw(); });
+$("theme-btn").addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  const dark = cur ? cur === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark"); draw();
+});
+let dragging = false;
+const plane = $("plane");
+plane.addEventListener("pointerdown", e => { dragging = true; plane.setPointerCapture(e.pointerId); move(e); });
+plane.addEventListener("pointermove", e => { if (dragging) move(e); });
+plane.addEventListener("pointerup", () => { dragging = false; });
+function move(e) {
+  const q = plane._toData(e.clientX, e.clientY);
+  state.sigma = Math.round(Math.min(3.5, Math.max(-1, q.x)) * 100) / 100;
+  state.tau = Math.round(Math.min(5, Math.max(-5, q.y)) * 20) / 20;
+  syncControls(); draw();
+}
+syncControls(); draw();
+</script>
+</body>
+</html>

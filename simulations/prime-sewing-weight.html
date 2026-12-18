@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The archimedean density minus a finite prime sum — GPPWiki simulations</title>
+<meta name="description" content="An interactive explorer for ρ̄(r) = Re ψ(1/4 + ir/2) − log π minus a finite prime-power cosine sum, showing each term entering exactly when the window length L passes log n, beginning with log 2.">
+<style>
+:root{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--gold:#D99A16;--accent:#e8b84b;--link:#e8b84b}
+@media (prefers-color-scheme:light){:root{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}}
+html[data-theme="light"]{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}
+html[data-theme="dark"]{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--accent:#e8b84b;--link:#e8b84b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:920px;margin:0 auto;padding:24px 20px 56px}
+.eyebrow{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px}h2{font-size:21px;margin:28px 0 8px}
+.gold-rule{border:0;border-top:2px solid var(--gold);margin:18px 0}
+.scope{display:inline-block;font:700 12px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);border-radius:4px;padding:2px 8px;margin-right:8px}
+.formula{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);padding:12px 16px;font-size:18px;overflow-x:auto}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.control{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.control label{display:block;font:600 14px system-ui,sans-serif;margin-bottom:6px}
+.control .row{display:flex;gap:10px;align-items:center}.control input[type=range]{flex:1;accent-color:var(--gold)}
+.control input[type=number]{width:84px;padding:5px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:4px}
+.control label.check{font-weight:400;margin:6px 0}.control input[type=checkbox]{accent-color:var(--gold);width:17px;height:17px}
+.range{font:13px system-ui,sans-serif;color:var(--muted)}
+button{font:600 14px system-ui,sans-serif;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:7px 13px;cursor:pointer;margin:0 8px 8px 0}
+button:hover,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:1px}
+canvas{width:100%;height:auto;display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+caption{text-align:left;font-weight:700;padding-bottom:6px}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left}th{background:var(--surface)}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.verdict{border-left:3px solid var(--gold);padding:4px 14px;margin:16px 0}
+.small{font-size:14px;color:var(--muted)}a{color:var(--link)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="eyebrow">GPPWiki simulation</p>
+<h1>The archimedean density minus a finite prime sum</h1>
+<hr class="gold-rule">
+<p>This page plots the archimedean density ρ̄(r) together with a finite sum over prime powers,
+and it plots their difference. The window length L decides which prime-power terms are present:
+a term at lag log n is included exactly when log n is less than L. The first term therefore
+enters when L passes log 2, the next when L passes log 3, and the reader can cross each onset
+with the controls and watch the finite sum change by exactly one cosine term at a time.</p>
+<p><span class="scope">Exact finite sum</span> The plotted curves are the three functions
+defined in the formula box, evaluated in double precision. The finite sum and the difference
+are defined on this page for exploration, with the coefficients exactly as displayed and with
+no additional factor. This page does not claim that the difference is the e_corr operator
+weight, that it satisfies the sewing identity, or that any limit of the finite sums has been
+established here, and it is not presented as a proof of anything.</p>
+
+<div class="formula" aria-label="Formulas computed on this page">
+ρ̄(r) = Re ψ(1/4 + ir/2) − log π<br>
+P<sub>L</sub>(r) = Σ<sub>n ≥ 2, log n &lt; L</sub> (Λ(n)/√n) cos(r log n)<br>
+D<sub>L</sub>(r) = ρ̄(r) − P<sub>L</sub>(r)
+</div>
+
+<p>Here ψ is the digamma function ψ(z) = Γ′(z)/Γ(z), and Λ is the von Mangoldt function, so
+Λ(n) is log p when n is a power p<sup>k</sup> of a prime p and Λ(n) is zero otherwise. The
+definition of ρ̄ is the definition recorded in the encyclopedia entry named at the foot of
+this page. The boundary is strict by the definition displayed above, so at L exactly equal to
+log n the term at lag log n is not yet included, and it enters immediately above that value.
+Because only finitely many integers satisfy log n &lt; L, the sum P<sub>L</sub> is a finite
+cosine sum for every L, and each of its terms is an annihilator-shaped cosine cos(vr) at lag
+v = log n with coefficient Λ(n)/√n.</p>
+
+<div class="controls">
+  <div class="control">
+    <label for="L-range">Window length L</label>
+    <div class="row"><input id="L-range" type="range" min="0" max="3.2" step="0.01" value="0.6" aria-describedby="L-note">
+    <input id="L-num" type="number" min="0" max="3.2" step="0.01" value="0.6" aria-label="Window length L, numeric value"></div>
+    <span class="range" id="L-note">Range 0 to 3.2, in steps of 0.01. The first onset is log 2 = 0.693147…</span>
+  </div>
+  <div class="control">
+    <label for="r-range">Readout point r</label>
+    <div class="row"><input id="r-range" type="range" min="0" max="20" step="0.05" value="5" aria-describedby="r-note">
+    <input id="r-num" type="number" min="0" max="20" step="0.05" value="5" aria-label="Readout point r, numeric value"></div>
+    <span class="range" id="r-note">Range 0 to 20, in steps of 0.05. The plot covers r from 0 to 20.</span>
+  </div>
+  <div class="control">
+    <label>Curves shown</label>
+    <label class="check"><input type="checkbox" id="show-rho" checked> ρ̄(r), the archimedean density</label>
+    <label class="check"><input type="checkbox" id="show-p" checked> P<sub>L</sub>(r), the finite prime sum</label>
+    <label class="check"><input type="checkbox" id="show-d" checked> D<sub>L</sub>(r) = ρ̄(r) − P<sub>L</sub>(r), in gold</label>
+  </div>
+</div>
+
+<p>
+<button type="button" data-L="0.60">L = 0.60, before log 2</button>
+<button type="button" data-L="0.75">L = 0.75, after log 2</button>
+<button type="button" data-L="1.20">L = 1.20, after log 3</button>
+<button type="button" data-L="2.40">L = 2.40, eight terms</button>
+<button type="button" id="theme-btn">Switch colour theme</button>
+</p>
+
+<canvas id="plot" width="880" height="520" role="img"
+  aria-label="Plot against r from 0 to 20 of the archimedean density rho-bar, the finite prime-power cosine sum for the chosen window length L, and their difference in gold. A vertical marker stands at the readout point r. The same values are given in the readout table below."></canvas>
+<p class="small">The horizontal axis is r and the vertical axis is the value of the plotted
+function, with the vertical scale fitted to the curves shown and labelled on the axis. The
+gold curve is the difference D<sub>L</sub>(r), the solid dark or light curve is ρ̄(r), and the
+dashed curve is P<sub>L</sub>(r). Every value is also given in the readout table, so the plot
+is not the only route to the numbers.</p>
+
+<p class="verdict" id="verdict" aria-live="polite"></p>
+
+<table>
+<caption>Readout at the chosen r, computed from the formulas above</caption>
+<thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">Meaning</th></tr></thead>
+<tbody id="readout"></tbody>
+</table>
+
+<table>
+<caption>Prime-power terms, in order of entry as L grows</caption>
+<thead><tr><th scope="col">n</th><th scope="col">Lag log n</th><th scope="col">Coefficient Λ(n)/√n</th><th scope="col">Status at this L</th></tr></thead>
+<tbody id="terms"></tbody>
+</table>
+
+<h2>What this page does and does not claim</h2>
+<p>The page claims the values of the three displayed functions and the entry rule log n &lt; L,
+and the onset at log 2 is the first instance of that rule. The archimedean density ρ̄ is the
+density that appears in the e_corr integral identity recorded in the encyclopedia, and the
+finite cosine sum is the shape that the prime side of a sewing or explicit-formula identity
+takes after truncation. The page does not identify the truncated difference with the e_corr
+weight, it does not derive the sewing identity, and it does not assert that the difference
+tends to any particular limit as L grows. The operator weight of e_corr is a matter for the
+sewing operator itself, and a finite plot cannot settle it.</p>
+<p class="small">Pinned GPPVerify commit 29eb87b7. The definition of ρ̄(r) as
+Re ψ(1/4 + ir/2) − log π is recorded in the entry
+<span class="mono">gpp-packet-pairing-rho-bar</span>, the finite prime-power cosine response
+is the entry <span class="mono">gpp-arithmetic-prime-wave-particle-finite-prime-wave-response-eq</span>,
+and the statement that ρ̄ satisfies the e_corr weight identity is the entry
+<span class="mono">gpp-e-corr-operator-weight-e-corr-weight-rho-bar</span>. The digamma values
+are computed by the recurrence ψ(z + 1) = ψ(z) + 1/z followed by the standard asymptotic
+expansion at large real part, which is accurate far beyond the displayed precision on the
+plotted range.</p>
+</main>
+<script>
+"use strict";
+/*PURE-BEGIN*/
+function digammaComplex(re, im) {
+  // Recurrence psi(z+1) = psi(z) + 1/z shifts the argument to Re z >= 10,
+  // where the asymptotic expansion below is accurate to about 1e-15.
+  let accRe = 0, accIm = 0, x = re, y = im;
+  while (x < 10) {
+    const den = x * x + y * y;
+    accRe -= x / den; accIm += y / den;   // subtract 1/z
+    x += 1;
+  }
+  const den = x * x + y * y;
+  const logRe = 0.5 * Math.log(den), logIm = Math.atan2(y, x);
+  // 1/(2z)
+  let tRe = 0.5 * x / den, tIm = -0.5 * y / den;
+  let psiRe = logRe - tRe, psiIm = logIm - tIm;
+  // Bernoulli terms -B_{2k} / (2k z^{2k}): coefficients for 1/z^2, 1/z^4, 1/z^6, 1/z^8, 1/z^10
+  const coeffs = [-1/12, 1/120, -1/252, 1/240, -1/132];
+  // w = 1/z^2
+  const wRe = (x * x - y * y) / (den * den), wIm = -2 * x * y / (den * den);
+  let pRe = wRe, pIm = wIm;
+  for (const c of coeffs) {
+    psiRe += c * pRe; psiIm += c * pIm;
+    const nRe = pRe * wRe - pIm * wIm, nIm = pRe * wIm + pIm * wRe;
+    pRe = nRe; pIm = nIm;
+  }
+  return {re: psiRe + accRe, im: psiIm + accIm};
+}
+function rhoBar(r) {
+  return digammaComplex(0.25, r / 2).re - Math.log(Math.PI);
+}
+function vonMangoldt(n) {
+  // Returns log p if n = p^k for a prime p and k >= 1, and 0 otherwise.
+  if (n < 2) return 0;
+  let m = n;
+  for (let p = 2; p * p <= m; p++) {
+    if (m % p === 0) {
+      while (m % p === 0) m /= p;
+      return m === 1 ? Math.log(p) : 0;
+    }
+  }
+  return Math.log(n); // n is prime
+}
+function primeTerms(L) {
+  const terms = [];
+  for (let n = 2; Math.log(n) < L; n++) {
+    const lam = vonMangoldt(n);
+    if (lam > 0) terms.push({n: n, lag: Math.log(n), coeff: lam / Math.sqrt(n)});
+  }
+  return terms;
+}
+function primeSum(L, r) {
+  let s = 0;
+  for (const t of primeTerms(L)) s += t.coeff * Math.cos(r * t.lag);
+  return s;
+}
+function difference(L, r) { return rhoBar(r) - primeSum(L, r); }
+/*PURE-END*/
+const $ = id => document.getElementById(id);
+const state = {L: 0.6, r: 5};
+const fmt = (x, n=6) => (Math.abs(x) < 0.5e-12 ? 0 : x).toFixed(n);
+function syncControls() {
+  $("L-range").value = state.L; $("L-num").value = state.L;
+  $("r-range").value = state.r; $("r-num").value = state.r;
+}
+function draw() {
+  const c = $("plot"), ctx = c.getContext("2d");
+  const W = c.width, H = c.height, padL = 64, padR = 18, padT = 18, padB = 44;
+  const css = getComputedStyle(document.documentElement);
+  const text = css.getPropertyValue("--text").trim(), muted = css.getPropertyValue("--muted").trim();
+  const border = css.getPropertyValue("--border").trim(), surface = css.getPropertyValue("--surface").trim();
+  const showRho = $("show-rho").checked, showP = $("show-p").checked, showD = $("show-d").checked;
+  const N = 600, rMax = 20;
+  const curves = [];
+  if (showRho) curves.push({f: r => rhoBar(r), color: text, dash: [], width: 2});
+  if (showP) curves.push({f: r => primeSum(state.L, r), color: muted, dash: [7, 5], width: 2});
+  if (showD) curves.push({f: r => difference(state.L, r), color: "#D99A16", dash: [], width: 2.5});
+  let yMin = Infinity, yMax = -Infinity;
+  const sampled = curves.map(cv => {
+    const pts = [];
+    for (let i = 0; i <= N; i++) {
+      const r = rMax * i / N, v = cv.f(r);
+      pts.push([r, v]); if (v < yMin) yMin = v; if (v > yMax) yMax = v;
+    }
+    return pts;
+  });
+  if (!isFinite(yMin)) { yMin = -1; yMax = 1; }
+  const pad = 0.08 * (yMax - yMin || 1); yMin -= pad; yMax += pad;
+  const X = r => padL + r / rMax * (W - padL - padR);
+  const Y = v => padT + (yMax - v) / (yMax - yMin) * (H - padT - padB);
+  ctx.clearRect(0, 0, W, H); ctx.fillStyle = surface; ctx.fillRect(0, 0, W, H);
+  ctx.font = "13px system-ui, sans-serif"; ctx.fillStyle = muted; ctx.strokeStyle = border; ctx.lineWidth = 1;
+  for (let r = 0; r <= 20; r += 5) {
+    ctx.beginPath(); ctx.moveTo(X(r), padT); ctx.lineTo(X(r), H - padB); ctx.stroke();
+    ctx.fillText(String(r), X(r) - 4, H - padB + 20);
+  }
+  const step = Math.pow(10, Math.floor(Math.log10((yMax - yMin) / 5)));
+  for (let v = Math.ceil(yMin / step) * step; v <= yMax; v += step) {
+    ctx.beginPath(); ctx.moveTo(padL, Y(v)); ctx.lineTo(W - padR, Y(v)); ctx.stroke();
+    ctx.fillText(v.toFixed(step < 1 ? 1 : 0), 12, Y(v) + 4);
+  }
+  if (yMin < 0 && yMax > 0) {
+    ctx.strokeStyle = muted; ctx.beginPath(); ctx.moveTo(padL, Y(0)); ctx.lineTo(W - padR, Y(0)); ctx.stroke();
+  }
+  ctx.fillStyle = text; ctx.font = "600 14px system-ui, sans-serif";
+  ctx.fillText("r", W - padR - 12, H - 12);
+  ctx.save(); ctx.translate(16, H / 2); ctx.rotate(-Math.PI / 2);
+  ctx.fillText("function value", -44, 0); ctx.restore();
+  curves.forEach((cv, i) => {
+    ctx.strokeStyle = cv.color; ctx.lineWidth = cv.width; ctx.setLineDash(cv.dash);
+    ctx.beginPath();
+    sampled[i].forEach((pt, j) => { if (j === 0) ctx.moveTo(X(pt[0]), Y(pt[1])); else ctx.lineTo(X(pt[0]), Y(pt[1])); });
+    ctx.stroke(); ctx.setLineDash([]);
+  });
+  ctx.strokeStyle = muted; ctx.lineWidth = 1; ctx.setLineDash([3, 4]);
+  ctx.beginPath(); ctx.moveTo(X(state.r), padT); ctx.lineTo(X(state.r), H - padB); ctx.stroke(); ctx.setLineDash([]);
+  ctx.fillStyle = text; ctx.fillText("r = " + fmt(state.r, 2), X(state.r) + 6, padT + 14);
+
+  const terms = primeTerms(state.L);
+  const rho = rhoBar(state.r), p = primeSum(state.L, state.r), d = rho - p;
+  const nextN = (() => { let n = 2; while (Math.log(n) < state.L || vonMangoldt(n) === 0) n++; return n; })();
+  $("verdict").textContent = terms.length === 0
+    ? "At L = " + fmt(state.L, 2) + " no prime-power term is included, because L has not passed the first onset at log 2 = " +
+      fmt(Math.log(2)) + ", so the finite sum is zero and the difference is ρ̄(r) itself."
+    : "At L = " + fmt(state.L, 2) + " the finite sum contains " + terms.length + (terms.length === 1 ? " term" : " terms") +
+      ", the largest lag included is log " + terms[terms.length - 1].n + " = " + fmt(terms[terms.length - 1].lag) +
+      ", and the next term, at n = " + nextN + ", enters when L passes log " + nextN + " = " + fmt(Math.log(nextN)) + ".";
+  const rows = [
+    ["L", fmt(state.L, 2), "The chosen window length."],
+    ["Terms included", String(terms.length), "The count of prime powers n with log n < L."],
+    ["ρ̄(r)", fmt(rho), "The archimedean density at the readout point."],
+    ["P_L(r)", fmt(p), "The finite prime-power cosine sum at the readout point."],
+    ["D_L(r) = ρ̄(r) − P_L(r)", fmt(d), "The difference, as defined on this page."]
+  ];
+  $("readout").innerHTML = rows.map(r =>
+    "<tr><th scope=\"row\">" + r[0] + "</th><td class=\"mono\">" + r[1] + "</td><td>" + r[2] + "</td></tr>").join("");
+  let termRows = "";
+  for (let n = 2; n <= 32; n++) {
+    const lam = vonMangoldt(n);
+    if (lam === 0) continue;
+    const inside = Math.log(n) < state.L;
+    termRows += "<tr><th scope=\"row\">" + n + "</th><td class=\"mono\">" + fmt(Math.log(n)) +
+      "</td><td class=\"mono\">" + fmt(lam / Math.sqrt(n)) + "</td><td>" +
+      (inside ? "included, because log " + n + " &lt; L" : "not included, because log " + n + " ≥ L") + "</td></tr>";
+  }
+  $("terms").innerHTML = termRows;
+}
+function bind(rangeId, numId, key, lo, hi) {
+  const set = v => { v = Math.min(hi, Math.max(lo, Number(v))); if (Number.isFinite(v)) { state[key] = v; syncControls(); draw(); } };
+  $(rangeId).addEventListener("input", e => set(e.target.value));
+  $(numId).addEventListener("change", e => set(e.target.value));
+}
+bind("L-range", "L-num", "L", 0, 3.2);
+bind("r-range", "r-num", "r", 0, 20);
+document.querySelectorAll("[data-L]").forEach(b =>
+  b.addEventListener("click", () => { state.L = Number(b.getAttribute("data-L")); syncControls(); draw(); }));
+["show-rho", "show-p", "show-d"].forEach(id => $(id).addEventListener("change", draw));
+$("theme-btn").addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  const dark = cur ? cur === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark"); draw();
+});
+syncControls(); draw();
+</script>
+</body>
+</html>

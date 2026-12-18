@@ -192,3 +192,18 @@ and at the boundary itself, the overlap fractions, the coefficient A₂, the
 cosine term, and the c and h values with their shadow invariance. The
 checks verify the arithmetic of the simulations. They are not proofs of the
 mathematics the simulations illustrate, and no page claims otherwise.
+
+
+## Round 2 additions (2026-12-18)
+
+Three simulations were added in round 2. The general-dimension shadow
+simulation explores the map \u0394 \u21a6 d \u2212 \u0394 and distinguishes the holomorphic
+half-turn from the anti-linear reflection whose fixed line is Re \u0394 = d/2. The
+prime sewing weight simulation plots \u03c1\u0304(r) and the finite prime-power cosine
+sum across the log 2 onset, and it states plainly that the plotted difference
+is defined on the page and is not claimed to be the e_corr weight. The finite
+Euler product simulation computes finite products over the first primes for
+Re s > 1 and states that the infinite product identity is classical
+background, with nothing computed at or left of Re s = 1 and nothing claimed
+about zeros. Each simulation is self-contained, computes the actual
+mathematics, and is never presented as a proof.

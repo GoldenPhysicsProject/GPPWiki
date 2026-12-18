@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The finite Euler product — GPPWiki simulations</title>
+<meta name="description" content="An interactive explorer for the finite Euler product over the first primes at s = σ + it with σ greater than 1, showing each partial product in the complex plane.">
+<style>
+:root{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--gold:#D99A16;--accent:#e8b84b;--link:#e8b84b}
+@media (prefers-color-scheme:light){:root{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}}
+html[data-theme="light"]{--bg:#faf8f3;--surface:#ffffff;--text:#1c1a16;--muted:#5c574d;--border:#d8d2c4;--accent:#8a5f04;--link:#8a5f04}
+html[data-theme="dark"]{--bg:#101014;--surface:#1a1a21;--text:#f2efe9;--muted:#b8b3a7;--border:#3a3a44;--accent:#e8b84b;--link:#e8b84b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Georgia,"Times New Roman",serif}
+.wrap{max-width:920px;margin:0 auto;padding:24px 20px 56px}
+.eyebrow{font:600 12px/1.4 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+h1{font-size:32px;line-height:1.2;margin:6px 0 12px}h2{font-size:21px;margin:28px 0 8px}
+.gold-rule{border:0;border-top:2px solid var(--gold);margin:18px 0}
+.scope{display:inline-block;font:700 12px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--gold);border-radius:4px;padding:2px 8px;margin-right:8px}
+.formula{background:var(--surface);border:1px solid var(--border);border-left:3px solid var(--gold);padding:12px 16px;font-size:18px;overflow-x:auto}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.control{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:12px 14px}
+.control label{display:block;font:600 14px system-ui,sans-serif;margin-bottom:6px}
+.control .row{display:flex;gap:10px;align-items:center}.control input[type=range]{flex:1;accent-color:var(--gold)}
+.control input[type=number]{width:84px;padding:5px;background:var(--bg);color:var(--text);border:1px solid var(--border);border-radius:4px}
+.range{font:13px system-ui,sans-serif;color:var(--muted)}
+button{font:600 14px system-ui,sans-serif;background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:6px;padding:7px 13px;cursor:pointer;margin:0 8px 8px 0}
+button:hover,button:focus-visible{border-color:var(--gold);outline:2px solid var(--gold);outline-offset:1px}
+canvas{width:100%;height:auto;display:block;background:var(--surface);border:1px solid var(--border);border-radius:8px}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:15px}
+caption{text-align:left;font-weight:700;padding-bottom:6px}
+th,td{border:1px solid var(--border);padding:7px 10px;text-align:left}th{background:var(--surface)}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:14px}
+.verdict{border-left:3px solid var(--gold);padding:4px 14px;margin:16px 0}
+.small{font-size:14px;color:var(--muted)}a{color:var(--link)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="eyebrow">GPPWiki simulation</p>
+<h1>The finite Euler product</h1>
+<hr class="gold-rule">
+<p>This page multiplies the Euler factors of the first primes one at a time at a chosen point
+s = σ + it with σ greater than 1, and it draws every partial product in the complex plane.
+The reader can move s, can change the number of prime factors included, and can watch the
+partial products settle as more primes are included and as σ moves away from 1.</p>
+<p><span class="scope">Exact finite product</span> Every number on this page is the finite
+product in the formula box, evaluated in double precision. The statement that the infinite
+product over all primes equals ζ(s) for Re s &gt; 1 is the classical Euler product theorem,
+and this page states it as background without proving it. The page computes nothing on or to
+the left of the line Re s = 1, it evaluates no analytically continued value, and it says
+nothing about the location of any zero.</p>
+
+<div class="formula" aria-label="Formulas computed on this page">
+E<sub>k</sub>(s) = Π<sub>j=1..k</sub> (1 − p<sub>j</sub><sup>−s</sup>)<sup>−1</sup>,
+&nbsp;&nbsp; s = σ + it, σ &gt; 1<br>
+p<sup>−s</sup> = p<sup>−σ</sup> · (cos(t log p) − i sin(t log p))
+</div>
+
+<p>Here p<sub>1</sub> = 2, p<sub>2</sub> = 3, p<sub>3</sub> = 5, and so on through the primes
+in increasing order. Each factor (1 − p<sup>−s</sup>)<sup>−1</sup> is itself the sum of the
+geometric series 1 + p<sup>−s</sup> + p<sup>−2s</sup> + …, which converges because
+|p<sup>−s</sup>| = p<sup>−σ</sup> is less than 1 when σ is positive. The finite product over
+the first k primes therefore expands into a sum over the integers all of whose prime factors
+are among those k primes, and that expansion is the finite form of the identity between the
+product over primes and the sum over integers. At s = 2 the partial products approach the
+classical value ζ(2) = π²/6, and the readout gives the remaining difference at the chosen
+number of factors so that the approach can be measured rather than merely seen.</p>
+
+<div class="controls">
+  <div class="control">
+    <label for="sigma-range">Real part σ of s</label>
+    <div class="row"><input id="sigma-range" type="range" min="1.05" max="3" step="0.01" value="2" aria-describedby="sigma-note">
+    <input id="sigma-num" type="number" min="1.05" max="3" step="0.01" value="2" aria-label="Real part sigma, numeric value"></div>
+    <span class="range" id="sigma-note">Range 1.05 to 3, in steps of 0.01. The lower end keeps σ strictly greater than 1.</span>
+  </div>
+  <div class="control">
+    <label for="t-range">Imaginary part t of s</label>
+    <div class="row"><input id="t-range" type="range" min="-12" max="12" step="0.05" value="0" aria-describedby="t-note">
+    <input id="t-num" type="number" min="-12" max="12" step="0.05" value="0" aria-label="Imaginary part t, numeric value"></div>
+    <span class="range" id="t-note">Range −12 to 12, in steps of 0.05.</span>
+  </div>
+  <div class="control">
+    <label for="k-range">Number of prime factors k</label>
+    <div class="row"><input id="k-range" type="range" min="1" max="25" step="1" value="10" aria-describedby="k-note">
+    <input id="k-num" type="number" min="1" max="25" step="1" value="10" aria-label="Number of prime factors k, numeric value"></div>
+    <span class="range" id="k-note">Range 1 to 25. The twenty-fifth prime is 97.</span>
+  </div>
+</div>
+
+<p>
+<button type="button" data-preset="2,0">s = 2, toward π²/6</button>
+<button type="button" data-preset="1.5,0">s = 1.5 on the real axis</button>
+<button type="button" data-preset="2,5">s = 2 + 5i</button>
+<button type="button" data-preset="1.1,5">s = 1.1 + 5i, near the boundary</button>
+<button type="button" id="theme-btn">Switch colour theme</button>
+</p>
+
+<canvas id="plane" width="880" height="560" role="img"
+  aria-label="Diagram of the complex plane showing the partial Euler products for the first k primes as a sequence of points joined in order, with the final partial product marked in gold and labelled. The same values are given in the readout table below."></canvas>
+<p class="small">Each point is one partial product E<sub>j</sub>(s), the points are joined in
+the order in which the primes enter, and the gold point is the final partial product
+E<sub>k</sub>(s). The axes are fitted to the points shown and are labelled with their values.
+Every value is also given in the readout table, so the diagram is not the only route to the
+numbers.</p>
+
+<p class="verdict" id="verdict" aria-live="polite"></p>
+
+<table>
+<caption>Readout, computed from the formulas above</caption>
+<thead><tr><th scope="col">Quantity</th><th scope="col">Value</th><th scope="col">Meaning</th></tr></thead>
+<tbody id="readout"></tbody>
+</table>
+
+<table>
+<caption>The last five Euler factors included</caption>
+<thead><tr><th scope="col">Prime p</th><th scope="col">Factor (1 − p<sup>−s</sup>)<sup>−1</sup></th><th scope="col">Partial product after this prime</th></tr></thead>
+<tbody id="factors"></tbody>
+</table>
+
+<h2>What this page does and does not claim</h2>
+<p>The page claims the values of the finite products it displays, and those values are exact
+evaluations of the displayed formula. The convergence of the infinite product to ζ(s) for
+Re s &gt; 1 is classical background, stated here so that the finite products have their
+context, and the value ζ(2) = π²/6 is likewise a classical value used only as a measuring
+point. The page makes no claim at any point with Re s ≤ 1, because the product as written
+does not converge there and the values of ζ in that region come from analytic continuation,
+which this page does not compute. Nothing on this page bears directly on where the zeros of
+ζ lie, and the simulation is an exploration of a finite product, never a proof.</p>
+<p class="small">Pinned GPPVerify commit 29eb87b7. A finite Euler product nonvanishing
+statement in the corpus is the entry
+<span class="mono">gpp-arch-euler-finite-euler-product-ne-zero-of-re-pos</span>, and a Gibbs
+partition function identified with ζ(β) for β &gt; 1 is the entry
+<span class="mono">fock-gibbs-partition-fn-eq-riemann-zeta</span>. Those entries are named as
+attachment points for this page, and this page asserts neither of their statements.</p>
+</main>
+<script>
+"use strict";
+/*PURE-BEGIN*/
+function firstPrimes(k) {
+  const primes = [];
+  for (let n = 2; primes.length < k; n++) {
+    let prime = true;
+    for (let p = 2; p * p <= n; p++) if (n % p === 0) { prime = false; break; }
+    if (prime) primes.push(n);
+  }
+  return primes;
+}
+function eulerFactor(p, sigma, t) {
+  // (1 - p^-s)^-1 with p^-s = p^-sigma * (cos(t log p) - i sin(t log p))
+  const a = Math.pow(p, -sigma), ang = t * Math.log(p);
+  const re = 1 - a * Math.cos(ang), im = a * Math.sin(ang);
+  const den = re * re + im * im;
+  return {re: re / den, im: -im / den};
+}
+function partialProducts(sigma, t, k) {
+  const out = [];
+  let re = 1, im = 0;
+  for (const p of firstPrimes(k)) {
+    const f = eulerFactor(p, sigma, t);
+    const nRe = re * f.re - im * f.im, nIm = re * f.im + im * f.re;
+    re = nRe; im = nIm;
+    out.push({p: p, factor: f, product: {re: re, im: im}});
+  }
+  return out;
+}
+/*PURE-END*/
+const $ = id => document.getElementById(id);
+const state = {sigma: 2, t: 0, k: 10};
+const fmt = (x, n=6) => (Math.abs(x) < 0.5e-12 ? 0 : x).toFixed(n);
+const fmtC = z => fmt(z.re) + (z.im < 0 ? " − " : " + ") + fmt(Math.abs(z.im)) + "i";
+function syncControls() {
+  $("sigma-range").value = state.sigma; $("sigma-num").value = state.sigma;
+  $("t-range").value = state.t; $("t-num").value = state.t;
+  $("k-range").value = state.k; $("k-num").value = state.k;
+}
+function draw() {
+  const c = $("plane"), ctx = c.getContext("2d");
+  const W = c.width, H = c.height, padL = 70, padR = 24, padT = 24, padB = 48;
+  const css = getComputedStyle(document.documentElement);
+  const text = css.getPropertyValue("--text").trim(), muted = css.getPropertyValue("--muted").trim();
+  const border = css.getPropertyValue("--border").trim(), surface = css.getPropertyValue("--surface").trim();
+  const parts = partialProducts(state.sigma, state.t, state.k);
+  const pts = [{re: 1, im: 0}].concat(parts.map(q => q.product));
+  let xMin = Math.min(...pts.map(q => q.re)), xMax = Math.max(...pts.map(q => q.re));
+  let yMin = Math.min(...pts.map(q => q.im)), yMax = Math.max(...pts.map(q => q.im));
+  const xPad = 0.15 * (xMax - xMin || 1) + 0.02, yPad = 0.15 * (yMax - yMin || 1) + 0.02;
+  xMin -= xPad; xMax += xPad; yMin -= yPad; yMax += yPad;
+  const X = x => padL + (x - xMin) / (xMax - xMin) * (W - padL - padR);
+  const Y = y => padT + (yMax - y) / (yMax - yMin) * (H - padT - padB);
+  ctx.clearRect(0, 0, W, H); ctx.fillStyle = surface; ctx.fillRect(0, 0, W, H);
+  ctx.font = "13px system-ui, sans-serif"; ctx.fillStyle = muted; ctx.strokeStyle = border; ctx.lineWidth = 1;
+  const grid = (lo, hi, vertical) => {
+    const step = Math.pow(10, Math.floor(Math.log10((hi - lo) / 5)));
+    for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) {
+      ctx.beginPath();
+      if (vertical) { ctx.moveTo(X(v), padT); ctx.lineTo(X(v), H - padB); }
+      else { ctx.moveTo(padL, Y(v)); ctx.lineTo(W - padR, Y(v)); }
+      ctx.stroke();
+      ctx.fillText(v.toFixed(step < 0.1 ? 2 : step < 1 ? 1 : 0),
+        vertical ? X(v) - 10 : 14, vertical ? H - padB + 20 : Y(v) + 4);
+    }
+  };
+  grid(xMin, xMax, true); grid(yMin, yMax, false);
+  ctx.fillStyle = text; ctx.font = "600 14px system-ui, sans-serif";
+  ctx.fillText("Re E_k(s)", W - padR - 78, H - 12);
+  ctx.save(); ctx.translate(18, H / 2); ctx.rotate(-Math.PI / 2);
+  ctx.fillText("Im E_k(s)", -40, 0); ctx.restore();
+  ctx.strokeStyle = muted; ctx.lineWidth = 1.5; ctx.beginPath();
+  pts.forEach((q, i) => { if (i === 0) ctx.moveTo(X(q.re), Y(q.im)); else ctx.lineTo(X(q.re), Y(q.im)); });
+  ctx.stroke();
+  pts.forEach((q, i) => {
+    ctx.beginPath(); ctx.arc(X(q.re), Y(q.im), i === pts.length - 1 ? 8 : 4.5, 0, 2 * Math.PI);
+    ctx.fillStyle = i === pts.length - 1 ? "#D99A16" : surface; ctx.fill();
+    ctx.strokeStyle = text; ctx.lineWidth = 1.5; ctx.stroke();
+  });
+  const last = parts[parts.length - 1];
+  ctx.fillStyle = text;
+  ctx.fillText("E_" + state.k + "(s), last prime " + last.p, X(last.product.re) + 12, Y(last.product.im) - 10);
+  ctx.fillText("1", X(1) + 8, Y(0) - 8);
+
+  const prev = parts.length > 1 ? parts[parts.length - 2].product : {re: 1, im: 0};
+  const stepSize = Math.hypot(last.product.re - prev.re, last.product.im - prev.im);
+  $("verdict").textContent =
+    "With " + state.k + (state.k === 1 ? " prime factor" : " prime factors") +
+    " included, the last prime is " + last.p + " and the final partial product is " + fmtC(last.product) +
+    ". The last factor moved the product by " + fmt(stepSize) +
+    ", and that step shrinks as σ grows and as larger primes enter, because each factor differs from 1 by about p^−σ.";
+  const rows = [
+    ["s", fmtC({re: state.sigma, im: state.t}), "The chosen point, with σ strictly greater than 1."],
+    ["E_k(s)", fmtC(last.product), "The finite Euler product over the first k primes."],
+    ["|E_k(s)|", fmt(Math.hypot(last.product.re, last.product.im)), "The modulus of the finite product."],
+    ["arg E_k(s), radians", fmt(Math.atan2(last.product.im, last.product.re)), "The principal argument of the finite product."],
+    ["Last step |E_k(s) − E_{k−1}(s)|", fmt(stepSize), "The movement caused by the last prime factor included."]
+  ];
+  if (state.sigma === 2 && state.t === 0) {
+    rows.push(["π²/6 − E_k(2)", fmt(Math.PI * Math.PI / 6 - last.product.re),
+      "The remaining difference from the classical value ζ(2) = π²/6 at this number of factors."]);
+  }
+  $("readout").innerHTML = rows.map(r =>
+    "<tr><th scope=\"row\">" + r[0] + "</th><td class=\"mono\">" + r[1] + "</td><td>" + r[2] + "</td></tr>").join("");
+  $("factors").innerHTML = parts.slice(-5).map(q =>
+    "<tr><th scope=\"row\">" + q.p + "</th><td class=\"mono\">" + fmtC(q.factor) +
+    "</td><td class=\"mono\">" + fmtC(q.product) + "</td></tr>").join("");
+}
+function bind(rangeId, numId, key, lo, hi, integer) {
+  const set = v => {
+    v = Math.min(hi, Math.max(lo, Number(v)));
+    if (integer) v = Math.round(v);
+    if (Number.isFinite(v)) { state[key] = v; syncControls(); draw(); }
+  };
+  $(rangeId).addEventListener("input", e => set(e.target.value));
+  $(numId).addEventListener("change", e => set(e.target.value));
+}
+bind("sigma-range", "sigma-num", "sigma", 1.05, 3, false);
+bind("t-range", "t-num", "t", -12, 12, false);
+bind("k-range", "k-num", "k", 1, 25, true);
+document.querySelectorAll("[data-preset]").forEach(b =>
+  b.addEventListener("click", () => {
+    const parts = b.getAttribute("data-preset").split(",");
+    state.sigma = Number(parts[0]); state.t = Number(parts[1]); syncControls(); draw();
+  }));
+$("theme-btn").addEventListener("click", () => {
+  const cur = document.documentElement.getAttribute("data-theme");
+  const dark = cur ? cur === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  document.documentElement.setAttribute("data-theme", dark ? "light" : "dark"); draw();
+});
+syncControls(); draw();
+</script>
+</body>
+</html>
