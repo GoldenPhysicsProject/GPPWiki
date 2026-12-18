@@ -1,8 +1,6 @@
 # GPPWiki
 
-A conceptual wiki and dependency web for [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify), the Lean 4 formalization library of the Golden Physics Project.
-
-GPPVerify proves things. GPPWiki explains them.
+An encyclopedia of [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify), the Lean 4 formalization library of the Golden Physics Project: conceptual articles and a dependency web covering its statements, modules, and concepts.
 
 ## What this will contain
 
