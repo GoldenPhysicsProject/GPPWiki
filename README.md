@@ -9,6 +9,8 @@ An encyclopedia of [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify
 - **Concept articles.** The ideas that span modules — the fold, shadow holography, s = Δ, the anti-origin, prime sewing, reflection positivity — written as conceptual prose, with every claim linked to the statements that back it.
 - **A dependency web.** An interactive graph of modules and statements: imports, proof dependencies, and conceptual links, filterable by topic, so the shape of the whole library is visible at a glance.
 - **Reading paths.** Guided routes through the library for different readers: the s = Δ route, the celestial holography route, the Standard Model route, the Yang–Mills route.
+- **Search.** Everything is searchable and findable: names, namespaces, aliases, statement text, docstrings, conceptual prose, modules, topics, authors, and provenance labels, with a stable address for every entry.
+- **Citations and provenance.** Every entry explains what the result is and what it does, cites the underlying work — GPP papers and other authors' work alike — and carries a provenance label: GPP-native novel result, GPP formalization of a known result, external result imported or cited, classical result transcribed, definition or construction, falsifier or no-go, conjecture or named open proposition, stub, or numerical evidence.
 
 ## Canon rules
 
