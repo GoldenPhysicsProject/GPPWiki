@@ -27,15 +27,35 @@ ROOT = ANDROID.parent
 DEST = ANDROID / "app" / "src" / "main" / "assets" / "data"
 
 
-def main() -> int:
+def load_entries() -> list:
+    """Entries from the monolith when present, else assembled from the
+    topic-split files the repository carries under data/ (the layout CI
+    builds from, since the monolith is regenerable and not committed)."""
     entries_path = ROOT / "entries" / "data" / "entries.json"
+    if entries_path.exists():
+        return json.loads(entries_path.read_text())
+    entries = []
+    for data_dir in (ROOT / "data", ROOT / "site" / "data"):
+        for path in sorted(data_dir.glob("entries-*.json")):
+            payload = json.loads(path.read_text())
+            entries.extend(payload["entries"] if isinstance(payload, dict)
+                           else payload)
+        if entries:
+            return entries
+    return entries
+
+
+def main() -> int:
     modules_path = ROOT / "entries" / "data" / "module-entries.json"
     coverage_path = ROOT / "entries" / "data" / "coverage.json"
-    for path in (entries_path, modules_path, coverage_path):
+    for path in (modules_path, coverage_path):
         if not path.exists():
             print(f"missing {path}; generate entries first", file=sys.stderr)
             return 1
-    entries = json.loads(entries_path.read_text())
+    entries = load_entries()
+    if not entries:
+        print("no entries found; generate entries first", file=sys.stderr)
+        return 1
     modules = json.loads(modules_path.read_text())
     coverage = json.loads(coverage_path.read_text())
     pinned = coverage["pinned_commit"]
@@ -47,14 +67,18 @@ def main() -> int:
         record = {k: v for k, v in entry.items() if k not in (
             "search_text", "blueprint_refs", "id", "url", "namespace",
             "module_slug", "file", "line")}
-        record["dependencies"] = [d["slug"] for d in entry["dependencies"]
-                                  if d["resolved"]]
-        record["dependents"] = [d["slug"] for d in entry["dependents"]]
-        record["search_text"] = entry["search_text"][:400]
+        record["dependencies"] = [
+            d["slug"] if isinstance(d, dict) else d
+            for d in entry.get("dependencies", [])
+            if not isinstance(d, dict) or d.get("resolved")]
+        record["dependents"] = [
+            d["slug"] if isinstance(d, dict) else d
+            for d in entry.get("dependents", [])]
+        record["search_text"] = (entry.get("search_text") or "")[:400]
         record["pinned_commit"] = pinned
         # The app renders explanation plus what-it-is/what-it-does slots.
-        record["what_it_is"] = entry["explanation"] or ""
-        record["what_it_does"] = entry["why_it_matters"] or ""
+        record["what_it_is"] = entry.get("explanation") or ""
+        record["what_it_does"] = entry.get("why_it_matters") or ""
         slim.append(record)
         edges.extend({"from": entry["slug"], "to": slug}
                      for slug in record["dependencies"])
@@ -65,7 +89,7 @@ def main() -> int:
         "module": m["module"], "topic": m["topic"],
         "entry_count": m["declaration_count"], "proved": m["proved_count"],
         "stub": m["stub_count"], "open": m["open_count"],
-        "slugs": m["declaration_slugs"], "figures": m["figures"],
+        "slugs": m["declaration_slugs"], "figures": m.get("figures", []),
     } for m in modules]
     (DEST / "modules.json").write_text(json.dumps(
         module_records, ensure_ascii=False, separators=(",", ":")))
