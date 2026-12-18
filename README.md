@@ -22,7 +22,8 @@ An encyclopedia of [GPPVerify](https://github.com/GoldenPhysicsProject/GPPVerify
 1. **Extract.** Parse GPPVerify source and Lean environment data: declarations, docstrings, statements, module imports, and proof dependencies. The existing Lean blueprint is a curated narrative source for concept articles; GPPWiki adds complete per-statement coverage and the generated dependency web.
 2. **Explain.** Generate conceptual prose per statement and module from the extracted facts, checked against the statement itself.
 3. **Link.** Build the dependency graph: statement → statement, module → module, concept → statement.
-4. **Publish.** Static site with search, graph explorer, and article pages, rebuilt whenever GPPVerify main moves.
+4. **Publish.** Static site with search, graph explorer, and article pages, rebuilt whenever GPPVerify main moves. The encyclopedia becomes [lean.goldenphysics.org](https://lean.goldenphysics.org), with the existing blueprint retained under `/blueprint/` as the curated narrative layer.
+5. **Android.** An Android app reading the same generated article and graph data, with offline search and reading.
 
 ## Design
 
