@@ -14,15 +14,12 @@ It separates time-reversal evenness of gravity from any fixed-volume conclusion.
 
 - Label: `falsifier-nogo`
 - Note: No-go for deriving a volume constraint from time-reversal symmetry and entropy invariance alone.
-- Authors: unknown (audit pending)
 
 ## Citations
 
 - ADM constraint / Schmidt entropy (primary citations unknown from source)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppTimeReversalVolume.traceK_time_odd` (proved): `theorem traceK_time_odd (K : Fin n → Fin n → ℝ) : traceK (fun i j => -K i j) = -traceK K`
 - `GppTimeReversalVolume.squareK_time_even` (proved): `theorem squareK_time_even (K : Fin n → Fin n → ℝ) : squareK (fun i j => -K i j) = squareK K`

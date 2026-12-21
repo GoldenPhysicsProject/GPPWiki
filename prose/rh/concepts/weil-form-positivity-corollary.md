@@ -21,8 +21,8 @@ The finite criterion is proved as an equivalence: `GppWeilCriterion.rh_iff_weil_
 
 - André Weil (1952), *Sur les 'formules explicites' de la théorie des nombres premiers*. Its relation to this article is original criterion.
 - E. Bombieri (2000), *Remarks on Weil's Quadratic Functional in the Theory of Prime Numbers, I* — https://www.bdim.eu/item?id=RLIN_2000_9_11_3_183_0. Its relation to this article is refinement named in module record. Module record names Bombieri's refinement of Weil's criterion.
-- Enderalp Yakaboylu (year unknown), *Nontrivial Riemann Zeros as Spectrum* — arXiv:2408.15135. Its relation to this article is finite paired-form content cited in module. Module cites Theorem 5.1 + Proposition 5.3, arXiv:2408.15135v14 (blueprint also cites v15); year unknown in record — audit flag.
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is corollary reading. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Enderalp Yakaboylu, *Nontrivial Riemann Zeros as Spectrum* — arXiv:2408.15135. Its relation to this article is finite paired-form content cited in module. Module cites Theorem 5.1 + Proposition 5.3, arXiv:2408.15135v14 (blueprint also cites v15); year unknown in record — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is corollary reading. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 [Shadow involution](shadow-involution-fixed-line.md) → [s = Δ](s-equals-delta.md) → modules `WeilPositivityCriterion`, `HaarPositivityWeil`.

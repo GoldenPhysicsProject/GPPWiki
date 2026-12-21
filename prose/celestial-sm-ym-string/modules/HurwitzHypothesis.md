@@ -25,7 +25,7 @@ The subject of this module is the Hurwitz classification as the explicit Prop Hu
 The hard direction is imported as a hypothesis and is never an axiom. The Oc conclusion clause lacks the normed-space inhabitation that the other levels have, as the header records. The search terms for this module are Hurwitz theorem, normed division algebra, Green-Schwarz dimensions.
 
 ## Citations
-- A. Hurwitz (1898), *unknown (title not given in source)*. It is cited in module headers as Hurwitz 1898.
-- A. A. Albert (1947), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
-- K. Urbanik and F. B. Wright (1960), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- A. Hurwitz (1898), the cited work. It is cited in module headers as Hurwitz 1898.
+- A. A. Albert (1947), the cited work. It is cited in HurwitzHypothesis.lean header.
+- K. Urbanik and F. B. Wright (1960), the cited work. It is cited in HurwitzHypothesis.lean header.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.

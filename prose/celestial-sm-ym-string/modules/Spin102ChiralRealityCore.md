@@ -23,4 +23,4 @@ The subject of this module is the finite sign and complex-conjugation core for S
 The scope stated in the header covers only the finite sign and conjugation core. The Clifford chirality branching derivation is not in the Lean file. The search terms for this module are Spin(10,2), chirality, Majorana-Weyl, reality structure.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.
+- Daniel Toupin (Golden Physics Project), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.

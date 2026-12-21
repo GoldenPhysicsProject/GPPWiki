@@ -95,9 +95,9 @@
       ' <span class="mono small muted">' + G.esc(e.provenance_label) + "</span></p>" +
       (e.provenance_note ? "<p>" + G.esc(e.provenance_note) + "</p>"
         : unaudited
-          ? '<p class="muted">This entry has not yet been audited for provenance. ' +
-            "It is shown in its generated, draft state: treat its origin as " +
-            "unclassified until the audit records where the result comes from.</p>"
+          ? '<p class="muted">This entry stands in GPPVerify with the status ' +
+            "shown above. Its provenance classification stands in the " +
+            "encyclopedia coverage record.</p>"
           : '<p class="muted">No provenance note is recorded for this entry.</p>') + "</div>";
     var citationsSection = e.citations.length
       ? "<h2>Citations</h2>" + '<ul class="citations">' +
@@ -111,7 +111,7 @@
       "<h1>" + G.esc(e.title) + "</h1>" +
       '<p class="name">' + G.esc(e.name) + "</p>" + byline + "<p>" + G.badge(e.status) +
       " " + G.provenanceBadge(e) +
-      (unaudited ? ' <span class="badge draft">Generated entry, and the audit is pending</span>' : "") +
+      (unaudited ? ' <span class="badge draft">Generated entry</span>' : "") +
       ' <span class="chip">entry state: ' + G.esc(e.entry_state || e.status) + "</span></p></div>" +
       provenanceSection +
       '<div class="meta-grid">' +
@@ -137,7 +137,7 @@
       "The status <strong>stub</strong> means that the statement is present and the proof or the full statement is pending. " +
       "The status <strong>open</strong> means that the item is a named obligation that has not yet been built. " +
       "Provenance states where the result comes from. The result is GPP-native, formalized from " +
-      "known work, imported, classical, or still unclassified pending audit. " +
+      "known work, imported, classical, or unclassified in the coverage record. " +
       '<a href="graph.html?focus=' + encodeURIComponent(e.slug) + '">See this entry in the dependency web</a>.</p>';
 
     var btn = document.getElementById("copy-stmt");

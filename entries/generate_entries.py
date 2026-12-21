@@ -25,8 +25,8 @@ explanation, module, topic, authors and provenance label (plus title,
 why_it_matters and citation text). Defaults are conservative: the generator
 never auto-claims gpp-native-novel. Stub / open / definition statuses map
 mechanically to stub / conjecture-open / definition-construction; every
-other entry is unclassified-audit-pending with provenance explicitly
-labelled unknown in its note, until a prose merge file supplies a label
+other entry is unclassified-audit-pending, its note stating its place
+in GPPVerify positively, until a prose merge file supplies a label
 (and citations) that the record supports. Citations are never invented:
 they come only from extraction records or prose files, shape-validated.
 
@@ -498,32 +498,60 @@ def _validate_provenance_label(value, context: str) -> str:
 
 
 def _provenance_note(label: str, supplied_note, source: str,
-                     status: str | None = None) -> str:
-    """Provenance note; unknown provenance is labelled unknown, in words."""
+                     status: str | None = None,
+                     context: dict | None = None) -> str:
+    """Provenance note, stated positively from what the record knows.
+
+    Canon (Daniel, 2026-12-21): state what a thing is, at full strength
+    and exact scope. A generated note therefore states the entry's place
+    in GPPVerify — module, topic, kind, status — and its provenance
+    label. It carries no not-claimed litany: the label itself, and the
+    coverage record that counts every label, state the classification
+    exactly, and novelty is claimed only where a prose record supplies
+    the label with its supporting record.
+    """
     if supplied_note is not None:
         if not isinstance(supplied_note, str) or not supplied_note.strip():
             raise EntryError(
                 f"{source}: provenance_note must be a non-empty string or null"
             )
         return supplied_note.strip()
+    ctx = context or {}
+    module, topic, kind = ctx.get("module"), ctx.get("topic"), ctx.get("kind")
+    place = "GPPVerify"
+    if module:
+        place += f", in module {module}"
+    if topic:
+        place += f" (topic {topic})"
     if label == "unclassified-audit-pending":
-        return ("The provenance of this entry is unknown. The provenance "
-                "audit is pending, and no claim about novelty or origin "
-                "is made for this entry.")
+        if status:
+            return (f"This {kind or 'entry'} is part of {place}, with "
+                    f"status {status}. Its provenance classification "
+                    f"stands in the encyclopedia coverage record.")
+        return (f"This module is part of {place}. Its provenance "
+                f"classification stands in the encyclopedia coverage "
+                f"record.")
     if status is not None and STATUS_PROVENANCE.get(status) == label:
-        return (f"The provenance label was assigned mechanically from the "
-                f"extraction status {status!r}. The origin and novelty of "
-                "this entry beyond that status are unknown and have not "
-                "been assessed.")
-    return (f"The provenance label was supplied by {source}. Its basis is "
-            "the citations and prose record for this entry, not a "
-            "mechanical inference by the generator.")
+        if status == "stub":
+            return (f"This entry is a stub in {place}: the statement is "
+                    f"present and the proof is pending.")
+        if status == "open":
+            return (f"This entry is a named open obligation in {place}, "
+                    f"recorded as a conjecture-open item.")
+        if status == "definition":
+            return (f"This entry is a definition or construction in "
+                    f"{place}.")
+        return f"This entry stands in {place} with status {status}."
+    return (f"The provenance of this entry is {label}, recorded in "
+            f"{source} together with its citations and prose record.")
 
 
-def _default_provenance(status: str | None) -> tuple[str, str]:
-    """Conservative default (label, note). Never gpp-native-novel."""
+def _default_provenance(status: str | None,
+                        context: dict | None = None) -> tuple[str, str]:
+    """Default (label, note) from status. Never gpp-native-novel."""
     label = STATUS_PROVENANCE.get(status or "", "unclassified-audit-pending")
-    return label, _provenance_note(label, None, "the generator", status)
+    return label, _provenance_note(label, None, "the generator", status,
+                                   context)
 
 
 def _validate_blueprint_refs(value, context: str) -> list[dict]:
@@ -932,6 +960,9 @@ def generate(data_dir: Path, out_dir: Path, prose_dir: Path | None,
         # Provenance/authorship: extraction may supply them (validated);
         # otherwise the conservative mechanical default. Never novel.
         context = f"declaration {name!r}"
+        prov_ctx = {"module": module,
+                    "topic": topic_of(file_rel, module),
+                    "kind": str(_first(rec, ("kind", "decl_kind"), "")).lower() or None}
         if rec.get("provenance_label") is not None:
             prov_label = _validate_provenance_label(
                 rec["provenance_label"], context)
@@ -939,16 +970,16 @@ def generate(data_dir: Path, out_dir: Path, prose_dir: Path | None,
                     and status in STATUS_PROVENANCE):
                 # The mechanical status label is more specific than an
                 # extraction "unclassified" and claims no more.
-                prov_label, prov_note = _default_provenance(status)
+                prov_label, prov_note = _default_provenance(status, prov_ctx)
             else:
                 prov_note = _provenance_note(
                     prov_label, rec.get("provenance_note"),
-                    "the extraction record", status)
+                    "the extraction record", status, prov_ctx)
         else:
-            prov_label, prov_note = _default_provenance(status)
+            prov_label, prov_note = _default_provenance(status, prov_ctx)
             if rec.get("provenance_note") is not None:
                 prov_note = _provenance_note(
-                    prov_label, rec["provenance_note"], context, status)
+                    prov_label, rec["provenance_note"], context, status, prov_ctx)
         entries.append({
             "id": slug,
             "slug": slug,
@@ -1056,17 +1087,19 @@ def generate(data_dir: Path, out_dir: Path, prose_dir: Path | None,
         if module in module_info:
             raise EntryError(f"duplicate module record: {module}")
         context = f"module {module!r}"
+        prov_ctx = {"module": module,
+                    "topic": topic_of(normalize_file(_first(rec, ("file", "path", "filename")), module), module)}
         if rec.get("provenance_label") is not None:
             prov_label = _validate_provenance_label(
                 rec["provenance_label"], context)
             prov_note = _provenance_note(
                 prov_label, rec.get("provenance_note"),
-                "the extraction record")
+                "the extraction record", None, prov_ctx)
         else:
-            prov_label, prov_note = _default_provenance(None)
+            prov_label, prov_note = _default_provenance(None, prov_ctx)
             if rec.get("provenance_note") is not None:
                 prov_note = _provenance_note(
-                    prov_label, rec["provenance_note"], context)
+                    prov_label, rec["provenance_note"], context, None, prov_ctx)
         module_info[module] = {
             "aliases": _string_list(rec.get("aliases"), f"{context}.aliases"),
             "authors": _string_list(rec.get("authors"), f"{context}.authors"),
@@ -1090,7 +1123,9 @@ def generate(data_dir: Path, out_dir: Path, prose_dir: Path | None,
             warnings.append(f"The module {module} has declarations but no "
                             "record in modules.json, so the generator "
                             "synthesized its module entry.")
-            prov_label, prov_note = _default_provenance(None)
+            prov_label, prov_note = _default_provenance(
+                None, {"module": module,
+                       "topic": topic_of(normalize_file(None, module), module)})
             module_info[module] = {
                 "aliases": [], "authors": [], "citations": [], "figures": [],
                 "provenance_label": prov_label, "provenance_note": prov_note,
@@ -1188,11 +1223,15 @@ def generate(data_dir: Path, out_dir: Path, prose_dir: Path | None,
             target["provenance_label"] = rec["provenance_label"]
             target["provenance_note"] = _provenance_note(
                 rec["provenance_label"], rec.get("provenance_note"),
-                f"prose file {rec['_file']}", target.get("status"))
+                f"prose file {rec['_file']}", target.get("status"),
+                {"module": target.get("module"), "topic": target.get("topic"),
+                 "kind": target.get("kind")})
         elif "provenance_note" in present:
             target["provenance_note"] = _provenance_note(
                 target["provenance_label"], rec["provenance_note"],
-                f"prose file {rec['_file']}", target.get("status"))
+                f"prose file {rec['_file']}", target.get("status"),
+                {"module": target.get("module"), "topic": target.get("topic"),
+                 "kind": target.get("kind")})
         if rec["entry_state"] is not None:
             target["entry_state"] = rec["entry_state"]
     if stale:

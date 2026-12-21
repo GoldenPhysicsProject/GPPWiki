@@ -18,11 +18,9 @@ It is the arithmetic core after the physical coupling α cancels.
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree; arXiv/DOI unknown
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppSquarefreeDensity.squarefree_density_partial_products_tendsto` (proved): `theorem squarefree_density_partial_products_tendsto : Tendsto (fun n : ℕ => ∏ p ∈ primesBelow n, (1 - (p : ℂ) ^ (-(2 : ℂ)))) atTop (𝓝 (riemannZeta 2)⁻¹)`
 - `GppSquarefreeDensity.squarefree_density_partial_products_tendsto_six_div_pi_sq` (proved): `theorem squarefree_density_partial_products_tendsto_six_div_pi_sq : Tendsto (fun n : ℕ => ∏ p ∈ primesBelow n, (1 - (p : ℂ) ^ (-(2 : ℂ)))) atTop (𝓝 (6 / (Real.pi : ℂ) ^ 2))`

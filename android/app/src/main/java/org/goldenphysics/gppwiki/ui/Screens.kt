@@ -426,9 +426,9 @@ fun ArticleScreen(
             ) {
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    text = "This is a generated entry, and its provenance audit is pending. " +
-                        "This article is a draft until the audit records " +
-                        "where the result comes from.",
+                    text = "This entry stands in GPPVerify with the status shown above. " +
+                        "Its provenance classification stands in the " +
+                        "encyclopedia coverage record.",
                     style = MaterialTheme.typography.bodyMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )

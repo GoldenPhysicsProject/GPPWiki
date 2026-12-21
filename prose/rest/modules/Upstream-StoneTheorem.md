@@ -14,15 +14,12 @@ Self-adjoint generators are the rigorous form of one-parameter unitary dynamics.
 
 - Label: `classical-transcribed`
 - Note: Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Stone, M. H. (year/title unknown from source), Stone's theorem
+- Stone, M. H., Stone's theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `StronglyContinuousUnitaryGroup.map_zero` (proved): `theorem map_zero (x : E) : U 0 x = x`
 - `StronglyContinuousUnitaryGroup.map_add` (proved): `theorem map_add (s t : ℝ) (x : E) : U (s + t) x = U s (U t x)`

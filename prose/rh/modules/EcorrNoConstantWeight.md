@@ -33,7 +33,7 @@ This module proves that no constant celestial weight works on the whole pole-kil
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is e_corr programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is e_corr programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 

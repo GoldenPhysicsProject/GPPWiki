@@ -22,5 +22,5 @@ The subject of this module is the celestial OPE coefficient B(Δ₁−1, Δ₂�
 The residue hypotheses require that Δ₂−1, respectively Δ₁−1, is not a nonpositive integer. The module contains coefficient analysis only, and no operator OPE is constructed. The search terms for this module are celestial OPE, beta function, soft residue.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
-- The Mathlib community (unknown), *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- The Mathlib community, *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).

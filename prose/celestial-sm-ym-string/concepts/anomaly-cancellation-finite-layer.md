@@ -42,4 +42,4 @@ constructs the chiral anomaly from a path integral or an index theorem.
 The provenance of this article is classical transcribed (coefficient sums); GPP-native novel result claimed only for the finite conjugacy-lock exhaustion at its stated scope (audit flag: novelty vs literature not independently checked).
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.
+- Daniel Toupin (Golden Physics Project), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.

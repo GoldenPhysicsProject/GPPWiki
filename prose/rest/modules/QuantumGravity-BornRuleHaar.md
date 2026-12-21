@@ -18,12 +18,10 @@ It separates a proved normalization fact from the unproved uniqueness claim.
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar; arXiv/DOI unknown
-- Gleason uniqueness (primary citation unknown from source)
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar
+- Gleason uniqueness
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppBorn.haar_probability` (proved): `lemma haar_probability {G : Type*} [TopologicalSpace G] [MeasurableSpace G] (μ : Measure G) [IsProbabilityMeasure μ] : μ Set.univ = 1`
 - `GppBorn.born_normalization` (proved): `lemma born_normalization (α β : ℂ) (h : ‖α‖^2 + ‖β‖^2 = 1) : 0 ≤ ‖α‖^2 ∧ 0 ≤ ‖β‖^2 ∧ ‖α‖^2 + ‖β‖^2 = 1`

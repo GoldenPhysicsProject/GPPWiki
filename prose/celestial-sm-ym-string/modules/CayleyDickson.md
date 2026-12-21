@@ -28,5 +28,5 @@ The subject of this module is the explicit Cayley–Dickson doubling CD A iterat
 The module contains the construction and the identities only. The classification is a separate named hypothesis. The search terms for this module are Cayley-Dickson, octonions, composition algebra, alternative algebra.
 
 ## Citations
-- J. C. Baez and J. Huerta (unknown (not given in source)), *unknown (title not given in source)*. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- J. C. Baez and J. Huerta, the cited work. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.

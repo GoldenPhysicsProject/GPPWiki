@@ -18,11 +18,9 @@ The projection–inversion roundtrip is exact, so the profile is internally cons
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppHalo.pseudo_isothermal_eq` (proved): `theorem pseudo_isothermal_eq {rc : ℝ} (hrc : 0 < rc) (r : ℝ) : rc^2 / (r^2 + rc^2) = 1 / (1 + (r/rc)^2)`
 - `GppHalo.hasDerivAt_sq_sub` (proved): `theorem hasDerivAt_sq_sub (c t : ℝ) : HasDerivAt (fun x : ℝ => x^2 - c) (2*t) t`

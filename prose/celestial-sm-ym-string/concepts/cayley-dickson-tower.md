@@ -38,7 +38,7 @@ arithmetic, as the three-generations article records.
 The provenance of this article is definition/construction; GPP formalization of known result (composition identities); conjecture/named open proposition (HurwitzClassification hypothesis).
 
 ## Citations
-- J. C. Baez and J. Huerta (unknown (not given in source)), *unknown (title not given in source)*. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.
-- A. Hurwitz (1898), *unknown (title not given in source)*. It is cited in module headers as Hurwitz 1898.
-- A. A. Albert (1947), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
-- K. Urbanik and F. B. Wright (1960), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
+- J. C. Baez and J. Huerta, the cited work. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.
+- A. Hurwitz (1898), the cited work. It is cited in module headers as Hurwitz 1898.
+- A. A. Albert (1947), the cited work. It is cited in HurwitzHypothesis.lean header.
+- K. Urbanik and F. B. Wright (1960), the cited work. It is cited in HurwitzHypothesis.lean header.

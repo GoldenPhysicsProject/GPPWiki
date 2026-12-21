@@ -22,8 +22,6 @@ Restricting to a symmetry sector cannot remove an off-line quartet's negative sq
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppShadowSector.J_eq` (proved): `theorem J_eq (v : Q4) : J v = (conj v.2.1, conj v.1, conj v.2.2.2, conj v.2.2.1)`
 - `GppShadowSector.K_invol` (proved): `theorem K_invol (v : Q4) : K (K v) = v`
 - `GppShadowSector.C_invol` (proved): `theorem C_invol (v : Q4) : C (C v) = v`

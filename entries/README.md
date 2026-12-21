@@ -24,7 +24,7 @@ novelty. Two rules guard that layer: **never invent a citation** (citations
 come only from extraction records or prose files, shape-validated, with a
 real identifying title/arXiv/DOI/URL), and **novelty is claimed only
 where the record supports it** (the generator never auto-claims
-`gpp-native-novel`; un-audited entries say provenance unknown, in words).
+`gpp-native-novel`; un-audited entries state their place in GPPVerify positively, with the classification standing in the coverage record).
 
 ## Running
 
@@ -111,7 +111,7 @@ is never guessed.
 | `authors` | authors of the entry/result as recorded, `[]` until supplied; never guessed |
 | `citations` | `[{authors, year, title, arxiv, doi, url, relation, note}]`, `[]` until supplied |
 | `provenance_label` | one of the provenance enum below |
-| `provenance_note` | basis for the label; unknown provenance is labelled unknown here |
+| `provenance_note` | basis for the label, stated positively from module, topic, and status |
 | `search_text` | name, namespace, title, slug, aliases, statement, docstring, explanation, why_it_matters, module, topic, authors, provenance label and note, kind, status, and citation authors/year/title/arXiv/DOI/relation, whitespace-collapsed (case preserved; the site case-folds) |
 | `title` | plain-language title from the last name component |
 | `kind`, `status` | as extracted (`status` normalised to the four values) |
@@ -347,16 +347,16 @@ Defaults are conservative and mechanical. The generator maps extraction
 status `stub` → `stub`, `open` → `conjecture-open`, `definition` →
 `definition-construction` (note says the label is mechanical and origin
 beyond the status is unknown), and **everything else — every proved
-declaration and every module — to `unclassified-audit-pending`** with
-`provenance_note` beginning "Provenance unknown". It never auto-claims
+declaration and every module — to `unclassified-audit-pending`**, its
+note stating the entry's module, topic, and status positively. It never auto-claims
 `gpp-native-novel`, and proved-ness alone says nothing about origin: a
 proved entry may be novel, classical, or imported, and only an audit
 against the record (papers, blueprint, prior literature) can say which.
 Prose/extraction records may set a stronger label; whoever sets
 `gpp-native-novel` must be able to point at the supporting record, stated
 in `provenance_note` and backed by `citations` where a paper or source
-exists. When in doubt, leave it unclassified — an honest unknown is a
-work item; a wrong novelty claim is a canon violation.
+exists. When in doubt, leave it unclassified — the classification stands in
+the coverage record; a wrong novelty claim is a canon violation.
 
 `citations[]` entries are `{authors[], year, title, arxiv, doi, url,
 relation, note}` with `relation` one of `primary-source` (the work the result

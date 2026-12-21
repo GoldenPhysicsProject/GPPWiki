@@ -18,11 +18,9 @@ It retires a former stub with the exact algebraic statement.
 
 ## Citations
 
-- Weyl tensor (primary citation unknown from source)
+- Weyl tensor
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeylTensor.contract_self` (proved): `theorem contract_self (hg : gᵀ = g) (hinv : gi * g = 1) : ∑ α, ∑ β, gi α β * g α β = (Fintype.card ι : ℝ)`
 - `GppWeylTensor.kron_left` (proved): `theorem kron_left (hgi : giᵀ = gi) (hinv : gi * g = 1) (β ν : ι) : ∑ α, gi α β * g α ν = if β = ν then 1 else 0`

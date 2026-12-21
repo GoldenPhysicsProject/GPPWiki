@@ -22,4 +22,4 @@ The subject of this module is the finite exhaustion over independent conjugacy f
 The multiplet content and charge magnitudes are fixed. The header states that this is not a classification of anomaly-free theories or hypercharge assignments. The search terms for this module are anomaly cancellation, conjugacy lock, orientation.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.
+- Daniel Toupin (Golden Physics Project), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.

@@ -18,11 +18,9 @@ It distinguishes proved threshold arithmetic from the unformalized boundary deri
 
 ## Citations
 
-- Toupin, D. (year unknown), Dark Energy from T-Boundary Enforcement and Conformal Self-Lensing (dark_energy_full2.tex); arXiv/DOI unknown
+- Toupin, D., Dark Energy from T-Boundary Enforcement and Conformal Self-Lensing (dark_energy_full2.tex)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppDarkEnergy.shadow_t_duality_involution` (proved): `theorem shadow_t_duality_involution (t : ℝ) (ht : t ≠ 0) : (1 : ℝ) / (1 / t) = t`
 - `GppDarkEnergy.shadow_self_dual_point` (proved): `theorem shadow_self_dual_point : (1 : ℝ) / 1 = 1`

@@ -18,12 +18,10 @@ It separates finite checkable arithmetic from the open rank formula.
 
 ## Citations
 
-- Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown
-- Birch–Swinnerton-Dyer conjecture (primary citation unknown from source)
+- Toupin, D., On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header)
+- Birch–Swinnerton-Dyer conjecture
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppBSD.pointCount_three` (proved): `theorem pointCount_three : pointCount 3 = 4`
 - `GppBSD.tracePairing_three` (proved): `theorem tracePairing_three : tracePairing 3 = 0`

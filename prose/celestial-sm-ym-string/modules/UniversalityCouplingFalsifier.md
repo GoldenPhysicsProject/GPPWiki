@@ -22,5 +22,5 @@ The subject of this module is a coupling-variation falsifier: in a finite data m
 The module contains a finite model of hypotheses (a)–(c) as encoded. It refutes the formulation without coupling input and does not refute every possible universality statement. The search terms for this module are universality, celestial CFT, coupling dependence, Parke-Taylor.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
-- S. J. Parke and T. R. Taylor (unknown (not given in source)), *unknown (title not given in source)*. The four-gluon amplitude form is as recorded in UniversalityCouplingFalsifier.lean header.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- S. J. Parke and T. R. Taylor, the cited work. The four-gluon amplitude form is as recorded in UniversalityCouplingFalsifier.lean header.

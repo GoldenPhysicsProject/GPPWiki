@@ -29,4 +29,4 @@ The subject of this module is the finite dimension and rational-charge arithmeti
 The scope stated in the header covers only finite dimension and rational-charge identities. The carrier selection is assumed, and the module contains no gauge dynamics and no masses. The search terms for this module are Pati-Salam, Spin(10), spectrum, charges, anomaly.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.
+- Daniel Toupin (Golden Physics Project), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.

@@ -22,8 +22,6 @@ Finite on-line mass cannot hide an off-axis quartet's negative directions.
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppNoGo.FiniteNoMasking.E_pos` (proved): `lemma E_pos (γ : ℝ) {x : ℝ} (hx : 0 < x) : 0 < E γ x`
 - `GppNoGo.FiniteNoMasking.pair_kernel` (proved): `lemma pair_kernel (γ : ℝ) {x y : ℝ} (hx : 0 < x) (hy : 0 < y) : (fPair γ x + fPair γ y) / (x + y) = 2 * (x * y + γ ^ 2) / (E γ x * E γ y)`
 - `GppNoGo.FiniteNoMasking.Ktot_split` (proved): `lemma Ktot_split (h w : ℝ) (γ : Fin m → ℝ) (x y : ℝ) : Ktot h w γ x y = K h w x y + ∑ l, (fPair (γ l) x + fPair (γ l) y) / (x + y)`

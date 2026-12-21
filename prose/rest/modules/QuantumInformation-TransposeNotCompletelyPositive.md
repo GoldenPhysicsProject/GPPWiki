@@ -18,12 +18,10 @@ Positive but not completely positive is the exact sense in which time-reversal-a
 
 ## Citations
 
-- Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2; arXiv/DOI unknown
-- Choi's theorem (primary citation unknown from source)
+- Toupin, D., The Half-Flip Proposition, Proposition 2.2
+- Choi's theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppHalfFlipMatrix.choiMatrix_transposeMap_eq_SWAP` (proved): `theorem choiMatrix_transposeMap_eq_SWAP : GppChoiMatrix.ChoiMatrix transposeMap = SWAP`
 - `GppHalfFlipMatrix.transposeMap_not_completelyPositive` (proved): `theorem transposeMap_not_completelyPositive : ¬ GppChoiMatrix.CompletelyPositive transposeMap`

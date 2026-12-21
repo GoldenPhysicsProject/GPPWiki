@@ -14,15 +14,12 @@ It expands determinants of products into minor pairings, a Gram-matrix workhorse
 
 - Label: `classical-transcribed`
 - Note: Classical determinant identity, formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Cauchy–Binet formula (primary citation unknown from source)
+- Cauchy–Binet formula
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `Matrix.det_mul_eq_sum_fun` (proved): `theorem det_mul_eq_sum_fun (A : Matrix (Fin n) (Fin m) R) (B : Matrix (Fin m) (Fin n) R) : (A * B).det = ∑ f : Fin n → Fin m, (∏ i, B (f i) i) * (A.submatrix id f).det`
 - `Matrix.colSel_injective` (proved): `theorem colSel_injective (S : {S : Finset (Fin m) // S.card = n}) : Function.Injective (colSel S)`

@@ -18,11 +18,9 @@ It keeps physical compact sectors and auxiliary phases from being conflated in s
 
 ## Citations
 
-- Toupin, D. (year unknown), norm-one idele insight (module header); arXiv/DOI unknown
+- Toupin, D., norm-one idele insight (module header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppCompactModeSewing.phase_constant` (proved): `theorem phase_constant {X K : Type*} [TopologicalSpace X] [PreconnectedSpace X] [TopologicalSpace K] [TotallyDisconnectedSpace K] (phase : X → K) (hc : Continuous phase) (x y : X) : phase x = phase y`
 - `GppCompactModeSewing.cross_block_zero` (proved): `theorem cross_block_zero {A : Type*} [Ring A] (P T : A) (hP : P * P = P) (hc : P * T = T * P) : P * T * (1 - P) = 0`

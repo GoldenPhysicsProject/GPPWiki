@@ -22,4 +22,4 @@ The subject of this module is the Cardy count falsifier at zero spin: cardyEntro
 The module contains the arithmetic of the stated Cardy form at c = 0. The extremal J > 0 case and hidden-CFT existence are explicitly outside the module. This is not a Cardy formula derivation. The search terms for this module are Kerr/CFT, Cardy entropy, zero spin, black hole entropy.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.

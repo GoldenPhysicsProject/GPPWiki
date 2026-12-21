@@ -14,15 +14,12 @@ Positive-definite functions and finite measures are in exact correspondence via 
 
 - Label: `classical-transcribed`
 - Note: Classical theorem, formalized for upstreaming.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Bochner, S. (year/title unknown from source), Bochner's theorem
+- Bochner, S., Bochner's theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `Complex.IsPositiveDefinite.integrable_kernel_right` (proved): `theorem integrable_kernel_right (hφ : IsPositiveDefinite φ) (hφc : Continuous φ) {g : ℝ → ℂ} (hgi : Integrable g) (x : ℝ) : Integrable (fun y => conj (g x) * g y * φ (x - y))`
 - `Complex.IsPositiveDefinite.integral_integral_nonneg` (proved): `theorem integral_integral_nonneg (hφ : IsPositiveDefinite φ) (hφc : Continuous φ) {g : ℝ → ℂ} (hg : Continuous g) (hgi : Integrable g) : 0 ≤ ∫ x, ∫ y, conj (g x) * g y * φ (x - y)`

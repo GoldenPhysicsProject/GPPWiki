@@ -14,15 +14,12 @@ It removes trusted numerical boxes from a conditional rank bound.
 
 - Label: `gpp-formalization-known`
 - Note: Mestre's method is classical; bounds are conditional as named. Numerical values are proved bounds, not numerical evidence alone.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Mestre, J.-F. (year/title unknown from source), explicit-formula rank bound method
+- Mestre, J.-F., explicit-formula rank bound method
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppMestreRankKernel.traceOfFrobenius_11a1_two` (proved): `theorem traceOfFrobenius_11a1_two : traceOfFrobenius W11a1 2 = -2`
 - `GppMestreRankKernel.traceOfFrobenius_37a1_two` (proved): `theorem traceOfFrobenius_37a1_two : traceOfFrobenius W37a1 2 = -2`

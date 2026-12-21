@@ -4,7 +4,7 @@
 
 ## What it is
 
-Proves the real-axis factorization H₊(k)H₋(k)=sech(k/2)² for normalized half-Gamma factors and its integer-power semigroup. Half-plane holomorphy and outer-function theory are explicitly not claimed.
+Proves the real-axis factorization H₊(k)H₋(k)=sech(k/2)² for normalized half-Gamma factors and its integer-power semigroup. The half-plane holomorphy and outer-function theory of the classical Wiener–Hopf factorisation remain the open analytic layer beyond this real-axis identity.
 
 ## Why it matters
 
@@ -13,16 +13,13 @@ It gives an exact factor pair whose product is the sech-squared spectral weight.
 ## Provenance
 
 - Label: `gpp-formalization-known`
-- Note: Real-axis identity proved from a half-shift reflection identity; full Wiener–Hopf theory is classical and not formalized here.
-- Authors: unknown (audit pending)
+- Note: Real-axis identity proved from a half-shift reflection identity; the full Wiener–Hopf theory is classical, and its half-plane layer remains open here.
 
 ## Citations
 
-- Wiener–Hopf factorization (primary citation unknown from source)
+- Wiener–Hopf factorization
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppGammaWienerHopf.Hminus_eq_conj_Hplus` (proved): `theorem Hminus_eq_conj_Hplus (k : ℝ) : Hminus k = conj (Hplus k)`
 - `GppGammaWienerHopf.norm_Hminus_eq_norm_Hplus` (proved): `theorem norm_Hminus_eq_norm_Hplus (k : ℝ) : ‖Hminus k‖ = ‖Hplus k‖`

@@ -18,12 +18,10 @@ It tests the equator idea in a finite representation where every relation is che
 
 ## Citations
 
-- Toupin, D. (2026), Holographic Chain paper (March 2026, cited in module header); arXiv/DOI unknown
+- Toupin, D. (2026), Holographic Chain paper (March 2026, cited in module header)
 - Codex (2026), GPP-bridge PR #11 comment 6392046099 (statement source)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppEquatorSU2.comm_HE` (proved): `theorem comm_HE (c : ℕ → K) (k : ℕ) : H N (E c) k - E (H N c) k = 2 * E c k`
 - `GppEquatorSU2.comm_HF` (proved): `theorem comm_HF (c : ℕ → K) (k : ℕ) : H N (F N c) k - F N (H N c) k = -2 * F N c k`

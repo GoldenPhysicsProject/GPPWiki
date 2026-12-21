@@ -20,7 +20,7 @@ The β = (s−1)/s form is proved in `RiemannCayleyUnitarityBoundary` (`cayley_e
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is disk/hemisphere geometric framing. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is disk/hemisphere geometric framing. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 [Shadow involution](shadow-involution-fixed-line.md) → modules `RiemannCayleyUnitarityBoundary`, `CayleyShadowAdjointBridge` → [s = Δ](s-equals-delta.md).

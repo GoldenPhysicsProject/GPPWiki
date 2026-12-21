@@ -18,11 +18,9 @@ It converts a one-sided lower bound into exclusion of zeros to the right, under 
 
 ## Citations
 
-- Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms
+- Landau, E., Landau's theorem for Laplace transforms
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppLandauLaplace.iteratedDeriv_eq_of_hasFPowerSeriesAt` (proved): `lemma iteratedDeriv_eq_of_hasFPowerSeriesAt {F G : ℂ → ℂ} {x : ℂ} {a : ℕ → ℂ} (hG : HasFPowerSeriesAt G (FormalMultilinearSeries.ofScalars ℂ a) x) (hFG : F =ᶠ[nhds x] G) (k : ℕ) : iteratedDeriv k F x = (k ! : ℂ) * a k`
 - `GppLandauLaplace.summable_of_nonneg_coeffs` (proved): `theorem summable_of_nonneg_coeffs {F G : ℂ → ℂ} {x : ℝ} {R : ℝ} {c : ℕ → ℝ} (hG : HasFPowerSeriesAt G (FormalMultilinearSeries.ofScalars ℂ (fun k => ((-1 : ℂ) ^ k * c k))) (x : ℂ)) (hFG : F =ᶠ[nhds (x : ℂ)] G) (hF : DifferentiableOn ℂ F (Metric.ball (x : ℂ) R)) {ρ : ℝ} (hρ0 : 0 ≤ ρ) (hρ : ρ < R) : Summable fun k => c k * ρ ^ k`

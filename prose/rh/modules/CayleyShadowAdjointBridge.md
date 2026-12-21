@@ -29,7 +29,7 @@ This module gives the β coordinate, in which the shadow is inversion and the ad
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is disk/unitarity framing. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is disk/unitarity framing. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 

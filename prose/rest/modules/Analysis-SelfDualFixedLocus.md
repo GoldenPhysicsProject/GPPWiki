@@ -18,11 +18,9 @@ One lemma reconciles the d=1 critical line and the d=2 book convention as the sa
 
 ## Citations
 
-- Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown
+- Toupin, D. (2026-12-11), trunk direction cited in module header
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppSelfDual.shadow_shadow` (proved): `theorem shadow_shadow (d : ℝ) (Δ : ℂ) : shadow d (shadow d Δ) = Δ`
 - `GppSelfDual.add_shadow` (proved): `theorem add_shadow (d : ℝ) (Δ : ℂ) : Δ + shadow d Δ = (d : ℂ)`

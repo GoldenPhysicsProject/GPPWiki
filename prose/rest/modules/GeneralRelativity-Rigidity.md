@@ -18,12 +18,10 @@ It records the target uniqueness statement and its classical neighbour without c
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown
-- Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity
+- Lovelock, D. (1971), title unknown from source
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppRigidity.graviton_shadow_dimension` (proved): `lemma graviton_shadow_dimension : (2 : ℤ) - 2 = 0`
 - `GppRigidity.open_lovelock_theorem` (stub): `theorem open_lovelock_theorem : True`

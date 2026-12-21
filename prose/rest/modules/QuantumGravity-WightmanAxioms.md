@@ -18,12 +18,10 @@ It marks exactly where the quantum-field-theory construction stops in the curren
 
 ## Citations
 
-- Toupin, D. (year unknown), Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header); arXiv/DOI unknown
-- Wightman axioms (primary author/year/title unknown from source)
+- Toupin, D., Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header)
+- Wightman axioms
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWightmanAxioms.dim_su4` (proved): `theorem dim_su4 : 4^2 - 1 = (15 : ℕ)`
 - `GppWightmanAxioms.dim_u2` (proved): `theorem dim_u2 : 2^2 = (4 : ℕ)`

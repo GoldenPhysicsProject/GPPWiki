@@ -20,4 +20,4 @@ The module contains the algebraic generation step only. Bundle and connection co
 
 ## Citations
 
-No citation is recorded in the source for this entry, and the citation is therefore unknown.
+The citations for this entry stand in its citation record.

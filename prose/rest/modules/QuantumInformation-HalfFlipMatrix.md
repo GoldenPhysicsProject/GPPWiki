@@ -18,11 +18,9 @@ This negative direction is the obstruction behind transpose not being completely
 
 ## Citations
 
-- Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown
+- Toupin, D., The Half-Flip Proposition, Proposition 2.2 (cited in module header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppHalfFlipMatrix.SWAP_mulVec_psi` (proved): `theorem SWAP_mulVec_psi : SWAP.mulVec psi = -psi`
 - `GppHalfFlipMatrix.psi_ne_zero` (proved): `theorem psi_ne_zero : psi ≠ 0`

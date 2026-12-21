@@ -14,15 +14,12 @@ Shifted-lattice summation is the finite-place/Archimedean exchange in miniature.
 
 - Label: `classical-transcribed`
 - Note: Classical Poisson summation, affine-lattice form formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Poisson summation formula (primary citation unknown from source)
+- Poisson summation formula
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `SchwartzMap.affineComp_apply` (proved): `theorem affineComp_apply (φ : 𝓢(ℝ, ℂ)) (N : ℝ) (hN : N ≠ 0) (ρ x : ℝ) : affineComp φ N hN ρ x = φ (ρ + N * x)`
 - `SchwartzMap.fourier_affineComp` (proved): `theorem fourier_affineComp (φ : 𝓢(ℝ, ℂ)) (N : ℝ) (hN : N ≠ 0) (ρ k : ℝ) : 𝓕 (affineComp φ N hN ρ) k = ((|N|⁻¹ : ℝ) : ℂ) * (𝐞 (ρ * k / N) : ℂ) * 𝓕 φ (k / N)`

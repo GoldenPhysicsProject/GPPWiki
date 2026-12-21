@@ -19,4 +19,4 @@ The subject of this module is the Koide phase-sum layer: Σ cos(2πg/3 − δ) =
 The quadratic phase sum and the Q formula are taken as given from the source. The empirical value Q = 2/3 is input, and no lepton masses are derived. The search terms for this module are Koide relation, phase sum, generations.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.
+- Daniel Toupin (Golden Physics Project), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.

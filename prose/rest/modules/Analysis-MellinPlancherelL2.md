@@ -14,15 +14,12 @@ Completeness of the principal series in boundary dimension one is the analytic c
 
 - Label: `gpp-formalization-known`
 - Note: Classical Plancherel theory in principal-line form; completeness/onto statement formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Pasterski, S. and Shao, S. (year unknown from blueprint excerpt), arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint; title unknown from source
+- Pasterski, S. and Shao, S., arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppMellinPlancherelL2.image_exp_neg` (proved): `theorem image_exp_neg : (fun u : ℝ => Real.exp (-u)) '' (univ : Set ℝ) = Ioi 0`
 - `GppMellinPlancherelL2.lintegral_halfLine` (proved): `theorem lintegral_halfLine (G : ℝ → ℝ≥0∞) : ∫⁻ x in Ioi (0 : ℝ), G x = ∫⁻ u : ℝ, ENNReal.ofReal (Real.exp (-u)) * G (Real.exp (-u))`

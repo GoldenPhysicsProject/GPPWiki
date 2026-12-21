@@ -14,15 +14,12 @@ Entire functions with prescribed zeros are the Hadamard-product building block.
 
 - Label: `classical-transcribed`
 - Note: Classical Weierstrass product, formalized from Mathlib's factor estimate.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Weierstrass, K. (year/title unknown from source), Weierstrass products
+- Weierstrass, K., Weierstrass products
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `Complex.weierstrassProduct_zero` (proved): `theorem weierstrassProduct_zero (p : ℕ) (a : ℕ → ℂ) : weierstrassProduct p a 0 = 1`
 - `Complex.eventually_lt_norm` (proved): `theorem eventually_lt_norm (ha : ∀ n, a n ≠ 0) (hs : Summable fun n => ‖a n‖⁻¹ ^ (p + 1)) {R : ℝ} (hR : 0 < R) : ∀ᶠ n in atTop, R < ‖a n‖`

@@ -14,15 +14,12 @@ It lets L² unitarity and pointwise integral formulas be used interchangeably on
 
 - Label: `gpp-formalization-known`
 - Note: Classical identification missing from Mathlib per header; formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Mathlib, Lp.fourierTransformₗᵢ API (version unknown from source)
+- Mathlib, Lp.fourierTransformₗᵢ API
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppPlancherelPointwise.integral_inner_fourier_L1` (proved): `theorem integral_inner_fourier_L1 {f : ℝ → ℂ} (hf : Integrable f) (s : 𝓢(ℝ, ℂ)) : ∫ ξ, inner ℂ (𝓕 f ξ) (s ξ) = ∫ x, inner ℂ (f x) (𝓕⁻ s x)`
 - `GppPlancherelPointwise.integral_inner_fourier_L2` (proved): `theorem integral_inner_fourier_L2 (F : Lp ℂ 2 (volume : Measure ℝ)) (s : 𝓢(ℝ, ℂ)) : ∫ ξ, inner ℂ ((𝓕 F : Lp ℂ 2 (volume : Measure ℝ)) ξ) (s ξ) = ∫ x, inner ℂ (F x) (𝓕⁻ s x)`

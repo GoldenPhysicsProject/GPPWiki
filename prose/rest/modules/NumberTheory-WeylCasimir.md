@@ -18,11 +18,9 @@ The value 5 stands as algebra independent of disputed physical readings.
 
 ## Citations
 
-- Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value; arXiv/DOI unknown
+- Toupin, D., zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeylCasimir.rhoA3_dot_self` (proved): `theorem rhoA3_dot_self : dotProduct rhoA3 rhoA3 = 5`
 - `GppWeylCasimir.weyl_vector_sq_numerator` (proved): `theorem weyl_vector_sq_numerator : 3^2 + 1^2 + 1^2 + 3^2 = (20 : ℤ)`

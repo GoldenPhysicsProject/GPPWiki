@@ -18,11 +18,9 @@ It isolates what entanglement equilibrium needs from geometry before any physica
 
 ## Citations
 
-- Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header); arXiv/DOI unknown
+- Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppVolumeConstraint.normalized_state_scalar_invisible` (proved): `theorem normalized_state_scalar_invisible (dp K : Fin n → ℝ) (c : ℝ) (hzero : ∑ i, dp i = 0) : stateResponse dp (fun i => K i + c) = stateResponse dp K`
 - `GppVolumeConstraint.normalized_operator_scalar_visible` (proved): `theorem normalized_operator_scalar_visible (p dK : Fin n → ℝ) (c : ℝ) (hone : ∑ i, p i = 1) : (∑ i, p i * (dK i + c)) = (∑ i, p i * dK i) + c`

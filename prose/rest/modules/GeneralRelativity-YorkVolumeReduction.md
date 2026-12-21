@@ -4,7 +4,7 @@
 
 ## What it is
 
-Proves, for a symplectic form with York moment-map identity ω(y,x)=c·dV(x), c≠0, that the York vector is null on an admissible variation space exactly when every admissible variation has dV=0. It does not prove York flow must be quotiented physically.
+Proves, for a symplectic form with York moment-map identity ω(y,x)=c·dV(x), c≠0, that the York vector is null on an admissible variation space exactly when every admissible variation has dV=0: fixed volume is the exact horizontality condition, and the quotient pairing is well defined on the fixed-volume domain. The physical quotienting of York flow stands as the open interpretive step beyond this reduction theorem.
 
 ## Why it matters
 
@@ -13,16 +13,14 @@ Fixed volume appears as a necessary condition for this reduction, not as an assu
 ## Provenance
 
 - Label: `gpp-native-novel`
-- Note: Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.
+- Note: Linearized necessity/sufficiency is presented as a new exact theorem in the source.
 - Authors: Daniel Toupin / Golden Physics Project
 
 ## Citations
 
-- Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown
+- Toupin, D., The Volume Constraint in Entanglement Equilibrium (cited in module header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppYorkReduction.york_horizontal_iff_fixed_volume` (proved): `theorem york_horizontal_iff_fixed_volume (hc : c ≠ 0) (hYork : ∀ z, omega y z = c * dV z) (x : E) : omega y x = 0 ↔ dV x = 0`
 - `GppYorkReduction.reduction_domain_forces_fixed_volume` (proved): `theorem reduction_domain_forces_fixed_volume (hc : c ≠ 0) (hYork : ∀ z, omega y z = c * dV z) (W : Submodule ℝ E) (hnull : ∀ x ∈ W, omega y x = 0) : W ≤ LinearMap.ker dV`

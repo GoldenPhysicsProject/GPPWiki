@@ -31,7 +31,7 @@ No two linear packet functionals select ρ̄; lags ≥ log 2 are invisible to th
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is selector no-gos / prime sewing. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is selector no-gos / prime sewing. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 

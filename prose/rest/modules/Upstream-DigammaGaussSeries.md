@@ -14,16 +14,13 @@ Digamma control on vertical lines feeds Archimedean-factor estimates.
 
 - Label: `classical-transcribed`
 - Note: Classical Gauss series; vertical bound formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Gauss, C. F. (year/title unknown from source), digamma series
+- Gauss, C. F., digamma series
 - Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `Real.log_Gamma_add_one` (proved): `lemma log_Gamma_add_one {x : ℝ} (hx : 0 < x) : (log ∘ Gamma) (x + 1) = (log ∘ Gamma) x + log x`
 - `Real.differentiableAt_log_Gamma` (proved): `lemma differentiableAt_log_Gamma {x : ℝ} (hx : 0 < x) : DifferentiableAt ℝ (log ∘ Gamma) x`

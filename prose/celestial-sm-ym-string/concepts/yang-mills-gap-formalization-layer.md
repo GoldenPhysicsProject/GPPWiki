@@ -39,4 +39,4 @@ data. Those are covered in the companion concept and module articles.
 The provenance of this article is stub (open_yang_mills_mass_gap, open_yang_mills_existence); classical transcribed rational arithmetic.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (not given in source)), *Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)*. It is a GPP manuscript cited in MassGap.lean header.
+- Daniel Toupin (Golden Physics Project), *Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)*. It is a GPP manuscript cited in MassGap.lean header.

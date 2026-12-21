@@ -14,15 +14,12 @@ A positive spectral density is the kind of input a unitary principal-series inte
 
 - Label: `gpp-formalization-known`
 - Note: Positivity of the explicit formula is proved; priority/novelty of the chamber formula is not audited here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
 - GPP spectral-weight programme (module header; primary citation unknown)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppSpectralRhoPositivity.chamberPoly_pos` (proved): `theorem chamberPoly_pos (k : ℕ) (x : ℝ) : 0 < chamberPoly k x`
 - `GppSpectralRhoPositivity.rhoGamma_im_eq_zero` (proved): `theorem rhoGamma_im_eq_zero (k : ℕ) (x : ℝ) : (rhoGamma k x).im = 0`

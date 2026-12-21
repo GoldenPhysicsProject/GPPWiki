@@ -35,5 +35,5 @@ not derived from the spectrum carrier.
 The provenance of this article is definition/construction (finite Fock toy); classical transcribed (SU(5) angle algebra).
 
 ## Citations
-- H. Georgi and S. L. Glashow (unknown (not given in source)), *unknown (title not given in source)*. The SU(5) embedding derivation is as recorded in WeinbergSU5.lean header.
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.
+- H. Georgi and S. L. Glashow, the cited work. The SU(5) embedding derivation is as recorded in WeinbergSU5.lean header.
+- Daniel Toupin (Golden Physics Project), *Which Way Is Forward? (v18/v19 as cited in module headers)*. It is a GPP manuscript cited in PatiSalamHypercharge.lean and Spin102ChiralRealityCore.lean.

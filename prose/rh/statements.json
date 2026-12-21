@@ -29,7 +29,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Programme paper for the s = Δ identification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Programme paper for the s = Δ identification. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     },
     {
      "authors": [
@@ -104,7 +104,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "s = Δ programme context. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "s = Δ programme context. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "gpp-native-novel",
@@ -142,7 +142,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Programme paper. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Programme paper. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     },
     {
      "authors": [
@@ -193,7 +193,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Programme paper; positivity as corollary, not route. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Programme paper; positivity as corollary, not route. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     },
     {
      "authors": [
@@ -487,7 +487,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Disk/anti-origin geometric framing is Daniel's (2026-12-18); this theorem is the elementary β-coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Disk/anti-origin geometric framing is Daniel's (2026-12-18); this theorem is the elementary β-coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -526,7 +526,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Unitarity reading of the agreement is GPP framing; the iff is elementary coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Unitarity reading of the agreement is GPP framing; the iff is elementary coordinate algebra. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -906,7 +906,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "e_corr sewing identity in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "e_corr sewing identity in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -944,7 +944,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "e_corr context; numeric ratios 1.976/1.283/0.877 in module record are the regression evidence behind it. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "e_corr context; numeric ratios 1.976/1.283/0.877 in module record are the regression evidence behind it. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -979,7 +979,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Operator-weight form of e_corr. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Operator-weight form of e_corr. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "gpp-native-novel",
@@ -1015,7 +1015,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Bridge between constant- and operator-weight formulations. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Bridge between constant- and operator-weight formulations. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -1049,7 +1049,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "e_corr identified object. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "e_corr identified object. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "gpp-native-novel",
@@ -1085,7 +1085,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "e_corr selector problem. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "e_corr selector problem. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1118,7 +1118,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Evenness as first sewing structure. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Evenness as first sewing structure. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -1157,7 +1157,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Selector no-gos at exact scope. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Selector no-gos at exact scope. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1191,7 +1191,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Prime sewing / screening onset in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Prime sewing / screening onset in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "gpp-native-novel",
@@ -1226,7 +1226,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Annihilator class / screening onset. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Annihilator class / screening onset. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1261,7 +1261,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1297,7 +1297,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1330,7 +1330,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Selector no-gos. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1366,7 +1366,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Two-packet discriminator in the selector programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Two-packet discriminator in the selector programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "numerical-evidence",
@@ -1399,7 +1399,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Sewing form Q_spec specification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Sewing form Q_spec specification. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -1436,7 +1436,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Sewing form specification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Sewing form specification. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "definition-construction",
@@ -1473,7 +1473,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Three adjoined items in the sewing identification. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Three adjoined items in the sewing identification. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     },
     {
      "authors": [
@@ -1521,7 +1521,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Sewing-form specification / adjoined levels. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Sewing-form specification / adjoined levels. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     },
     {
      "authors": [
@@ -1570,7 +1570,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Independence receipts for the three adjoined items. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Independence receipts for the three adjoined items. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1604,7 +1604,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Independence receipts. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Independence receipts. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "falsifier-nogo",
@@ -1749,7 +1749,7 @@
      "arxiv": null,
      "doi": null,
      "url": null,
-     "relation": "Celestial/lattice reading: prime delay from the lattice itself is GPP framing. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag."
+     "relation": "Celestial/lattice reading: prime delay from the lattice itself is GPP framing. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag."
     }
    ],
    "provenance_label": "gpp-formalization-known",

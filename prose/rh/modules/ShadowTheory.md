@@ -32,7 +32,7 @@ This module contains the axiom package of the d = 1 shadow theory and the arithm
 ## Citations
 
 - Golden Physics Project (2026), *MuseResearch/shadow-theory-axiom-package-2026-11-15.md (GPP-bridge)*. Its relation to this article is source package. Turbo build order, Daniel's direction, Flint-audited per module record.
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is programme context. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is programme context. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 - Sabrina Pasterski, Shu-Heng Shao (2017), *A Conformal Basis for Flat Space Amplitudes* — arXiv:1705.01027 — doi:10.1103/PhysRevD.96.065022 — https://arxiv.org/abs/1705.01027. Its relation to this article is celestial shadow context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).
 
 ## Reading path

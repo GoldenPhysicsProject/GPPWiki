@@ -18,12 +18,10 @@ It supplies the exact quartic constant used in blackbody and Gibbs-weight argume
 
 ## Citations
 
-- Toupin, D. (year unknown), blackbody_law_qg_v1.tex (cited in module header); arXiv/DOI unknown
-- Planck/Stefan–Boltzmann law (primary citation unknown from source)
+- Toupin, D., blackbody_law_qg_v1.tex (cited in module header)
+- Planck/Stefan–Boltzmann law
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppPlanck.integral_pow_three_mul_exp` (proved): `theorem integral_pow_three_mul_exp (n : ℕ) : ∫ x in Ioi (0:ℝ), x ^ 3 * Real.exp (-((n:ℝ) + 1) * x) = 6 / ((n:ℝ) + 1) ^ 4`
 - `GppPlanck.integrable_term` (proved): `theorem integrable_term (n : ℕ) : IntegrableOn (fun x : ℝ => x ^ 3 * Real.exp (-((n:ℝ) + 1) * x)) (Ioi (0:ℝ))`

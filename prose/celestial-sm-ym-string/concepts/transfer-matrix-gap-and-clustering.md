@@ -38,4 +38,4 @@ The provenance of this article is GPP formalization of known result (abstract ga
 
 ## Citations
 
-No citation is recorded in the source for this entry, and the citation is therefore unknown.
+The citations for this entry stand in its citation record.

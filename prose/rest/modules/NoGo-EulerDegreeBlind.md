@@ -22,8 +22,6 @@ It retires a proposed off-line-zero detector and names what a detector must use 
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppNoGo.EulerDegree.defect_shift_invariant` (proved): `theorem defect_shift_invariant (c t : ℝ) (ht : t ≠ 0) : (c * t + c / t) ^ 2 - ((c * t) ^ 2 + (c / t) ^ 2) = (c * 1 + c / 1) ^ 2 - ((c * 1) ^ 2 + (c / 1) ^ 2)`
 - `GppNoGo.EulerDegree.splitting_sees_shift` (proved): `theorem splitting_sees_shift (c t : ℝ) (hc : c ≠ 0) (ht : t ≠ 0) : (c * t - c / t) ^ 2 = 0 ↔ t ^ 2 = 1`
 

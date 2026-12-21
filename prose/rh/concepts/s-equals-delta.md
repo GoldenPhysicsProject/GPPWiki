@@ -22,7 +22,7 @@ The closing composition is proved. `GppShadowTheory.rh_of_identification` shows 
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is programme paper. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is programme paper. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 - Levent Alpöge (2026), *title unknown — audit flag*. Its relation to this article is RH statement proved externally, Nov 2026; GPP is the theory of why. External proof of the RH statement, November 2026 per GPP record; title/arXiv/DOI unknown — audit flag.
 - Sabrina Pasterski, Shu-Heng Shao (2017), *A Conformal Basis for Flat Space Amplitudes* — arXiv:1705.01027 — doi:10.1103/PhysRevD.96.065022 — https://arxiv.org/abs/1705.01027. Its relation to this article is celestial principal-series/shadow context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).
 - John Tate (1950), *Fourier Analysis in Number Fields and Hecke's Zeta Functions*. Its relation to this article is Tate functionals at finite places: adjoined level 1.

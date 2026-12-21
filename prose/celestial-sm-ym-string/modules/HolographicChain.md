@@ -27,4 +27,4 @@ The subject of this module is the finite algebra of the holographic chain: Gr(2,
 The scope is mixed. The matrix and counting identities are proved, and several of them are numeral identities, for example 4 − 1 = 3, and are recorded as such. The declaration open_bost_connes_celestial_restriction is a True stub. The search terms for this module are Grassmannian, Hodge star, Plücker, division algebras.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (not given in source)), *The Holographic Chain: From Normed Division Algebras to Gr(2,4) and the Riemann Hypothesis (holographic_chain_v93.tex)*. It is a GPP manuscript cited in HolographicChain.lean header.
+- Daniel Toupin (Golden Physics Project), *The Holographic Chain: From Normed Division Algebras to Gr(2,4) and the Riemann Hypothesis (holographic_chain_v93.tex)*. It is a GPP manuscript cited in HolographicChain.lean header.

@@ -18,11 +18,9 @@ Divergence-freedom is what makes G=8πT compatible with ∇·T=0.
 
 ## Citations
 
-- Bianchi identities (primary citation unknown from source)
+- Bianchi identities
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppContractedBianchi.dRic_symm` (proved): `lemma dRic_symm (hgi : ∀ a c, gi a c = gi c a) (hpair : ∀ l a b c d, DR l a b c d = DR l c d a b) (l b d : ι) : dRic gi DR l b d = dRic gi DR l d b`
 - `GppContractedBianchi.reorder` (proved): `lemma reorder (F : ι → ι → ι → ι → ℝ) : ∑ b, ∑ d, ∑ a, ∑ c, F b d a c = ∑ a, ∑ c, ∑ d, ∑ b, F b d a c`

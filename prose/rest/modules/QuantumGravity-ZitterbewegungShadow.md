@@ -18,11 +18,9 @@ It shows which part of the Zitterbewegung claim is exact algebra and which part 
 
 ## Citations
 
-- Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, Proposition 'Zitterbewegung frequency from shadow symmetry'; arXiv/DOI unknown
+- Toupin, D., zitterbewegung_T_boundary_FINAL.tex, Proposition 'Zitterbewegung frequency from shadow symmetry'
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppZitter.shadow_energy_eq` (proved): `theorem shadow_energy_eq {E μ : ℝ} (hE : 0 < E) (hμ : 0 < μ) : μ * Real.exp (-(Real.log (E / μ))) = μ ^ 2 / E`
 - `GppZitter.shadow_splitting` (proved): `theorem shadow_splitting {E μ : ℝ} (hE : 0 < E) (hμ : 0 < μ) : E - μ * Real.exp (-(Real.log (E / μ))) = E - μ ^ 2 / E`

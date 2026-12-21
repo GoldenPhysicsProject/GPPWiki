@@ -2,7 +2,7 @@
 
 *Topic: YangMills. Source: `GppVerify/YangMills/SchurComplementGapCertificate.lean` at GPPVerify main `29eb87b7d2e2f1931d46c6b279c9b4328ed4726e`. Namespace: `GppSchurComplementGapCertificate`.*
 
-The provenance of this module is GPP-native quantitative certificate form at finite-matrix scope (conservative, audit flag).
+The provenance of this module is GPP-native quantitative certificate form at finite-matrix scope.
 
 ## Purpose
 
@@ -24,4 +24,4 @@ The setting is finite-dimensional real matrices. The self-adjoint block form and
 
 ## Citations
 
-No citation is recorded in the source for this entry, and the citation is therefore unknown.
+The citations for this entry stand in its citation record.

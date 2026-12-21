@@ -47,9 +47,9 @@ empirical ratio Q = 2/3, taken as given, forces ε = √2.
 The provenance of this article is definition/construction and classical transcribed counting; conjecture/named open proposition (Link 6 identification; Hurwitz classification as hypothesis).
 
 ## Citations
-- A. Hurwitz (1898), *unknown (title not given in source)*. It is cited in module headers as Hurwitz 1898.
-- A. A. Albert (1947), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
-- K. Urbanik and F. B. Wright (1960), *unknown (title not given in source)*. It is cited in HurwitzHypothesis.lean header.
-- L. Boyle and N. Turok (2021), *unknown (title not given in source)*. It is cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021.
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.
-- J. C. Baez and J. Huerta (unknown (not given in source)), *unknown (title not given in source)*. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.
+- A. Hurwitz (1898), the cited work. It is cited in module headers as Hurwitz 1898.
+- A. A. Albert (1947), the cited work. It is cited in HurwitzHypothesis.lean header.
+- K. Urbanik and F. B. Wright (1960), the cited work. It is cited in HurwitzHypothesis.lean header.
+- L. Boyle and N. Turok (2021), the cited work. It is cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021.
+- Daniel Toupin (Golden Physics Project), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.
+- J. C. Baez and J. Huerta, the cited work. The doubling convention and critical brane dimensions are as recorded in CayleyDickson.lean / DivisionAlgebras.lean headers.

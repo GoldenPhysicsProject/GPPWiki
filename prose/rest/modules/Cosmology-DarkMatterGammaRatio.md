@@ -18,11 +18,9 @@ The factor 5 is reduced to an exact Gamma identity with no free parameter in tha
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppDMGamma.gamma_three_half_eq` (proved): `theorem gamma_three_half_eq : Real.Gamma (3 / 2 : ℝ) = (1 / 2) * Real.Gamma (1 / 2)`
 - `GppDMGamma.gamma_ratio_one_half_three_half` (proved): `theorem gamma_ratio_one_half_three_half : Real.Gamma (1 / 2 : ℝ) ^ 2 / Real.Gamma (3 / 2 : ℝ) ^ 2 = 4`

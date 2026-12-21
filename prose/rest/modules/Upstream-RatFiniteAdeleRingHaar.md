@@ -14,15 +14,12 @@ A normalized Haar measure is prerequisite for adelic L² and Tate-style argument
 
 - Label: `gpp-formalization-known`
 - Note: Standard adelic Haar normalization, formalized in Mathlib style.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Mathlib, FiniteAdeleRing API (version unknown from source)
+- Mathlib, FiniteAdeleRing API
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `Rat.FiniteAdeleRing.mem_adicCompletionIntegers_iff` (proved): `theorem mem_adicCompletionIntegers_iff (x : v.adicCompletion ℚ) : x ∈ v.adicCompletionIntegers ℚ ↔ ‖adicCompletion.padicEquiv v x‖ ≤ 1`
 - `Rat.FiniteAdeleRing.exists_pow_mul_mem_adicCompletionIntegers` (proved): `theorem exists_pow_mul_mem_adicCompletionIntegers (x : v.adicCompletion ℚ) : ∃ k : ℕ, ((primesEquiv v : ℕ) : v.adicCompletion ℚ) ^ k * x ∈ v.adicCompletionIntegers ℚ`

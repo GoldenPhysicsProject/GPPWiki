@@ -26,4 +26,4 @@ The subject of this module is Haar averaging as projection onto invariant functi
 Normalization μ univ = 1 is a stated hypothesis where idempotence is claimed. The finite layer assumes a finite gauge group action. The search terms for this module are Haar measure, gauge averaging, projection, gauge invariance.
 
 ## Citations
-- The Mathlib community (unknown), *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).
+- The Mathlib community, *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).

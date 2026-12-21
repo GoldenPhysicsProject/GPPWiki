@@ -24,6 +24,6 @@ The subject of this module is Cayley–Dickson stage counting (exactly three pro
 The generation identification is conditional. Link 6 is recorded as an open problem, and anomaly counting is a hypothesis. Comment references to an open_anomaly stub do not correspond to a declaration in the file at the pinned commit, and this discrepancy is recorded as an audit flag. The search terms for this module are three generations, Cayley-Dickson, Link 6, Hurwitz.
 
 ## Citations
-- A. Hurwitz (1898), *unknown (title not given in source)*. It is cited in module headers as Hurwitz 1898.
-- L. Boyle and N. Turok (2021), *unknown (title not given in source)*. It is cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021.
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.
+- A. Hurwitz (1898), the cited work. It is cited in module headers as Hurwitz 1898.
+- L. Boyle and N. Turok (2021), the cited work. It is cited in ThreeGenerations.lean / blueprint as Boyle-Turok 2021.
+- Daniel Toupin (Golden Physics Project), *On the Nature of Nature (v5.2 / v5.2.1.3 as cited in module headers)*. It is a GPP manuscript cited in ThreeGenerations.lean and KoideRelation.lean.

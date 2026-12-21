@@ -14,15 +14,12 @@ Local semiboundedness and global semiboundedness are the same statement, with no
 
 - Label: `gpp-formalization-known`
 - Note: Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b
+- Suzuki, localized ground energy, Corollary 1.2; formalization_queue item 1b12010b
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeilSemibound.lam_antitone_of_isGLB_of_nested` (proved): `theorem lam_antitone_of_isGLB_of_nested {S : ℝ → Set X} (hS : Monotone S) {R : X → ℝ} {lam : ℝ → ℝ} (hlam : ∀ a, IsGLB (R '' S a) (lam a)) : Antitone lam`
 - `GppWeilSemibound.globalBound_iff_bddBelow_range_lam` (proved): `theorem globalBound_iff_bddBelow_range_lam {S : ℝ → Set X} {R : X → ℝ} {lam : ℝ → ℝ} (hlam : ∀ a, IsGLB (R '' S a) (lam a)) : (∃ C : ℝ, ∀ a, ∀ v ∈ S a, -C ≤ R v) ↔ BddBelow (Set.range lam)`

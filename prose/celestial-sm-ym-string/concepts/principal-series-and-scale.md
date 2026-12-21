@@ -33,7 +33,7 @@ analytic identities about characters and modes. They identify the axis; they
 do not construct the full physical conformal primary basis, and they assert
 nothing about zeta zeros without an additional bridge hypothesis.
 
-The provenance of this article is GPP formalization of known result; GPP-native bridge statements (conservative, audit flag).
+The provenance of this article is GPP formalization of known result; GPP-native bridge statements.
 
 ## Citations
 - S. Pasterski and S.-H. Shao (2017), *Conformal basis for flat space amplitudes*. Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027.

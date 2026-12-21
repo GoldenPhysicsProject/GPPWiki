@@ -18,12 +18,10 @@ Negative-index counting is how off-line pairs would register in a Weil form.
 
 ## Citations
 
-- ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line; arXiv/DOI unknown from source
-- Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh (year unknown), arXiv:2501.14545 (conditional result distinguished in SOURCES.md; title unknown from source)
+- ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line from source
+- Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh, arXiv:2501.14545 (conditional result distinguished in SOURCES.md)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppThreadS.inertia_sum` (proved): `theorem inertia_sum : nPos hQ + nNeg hQ + nZero hQ = Fintype.card n`
 

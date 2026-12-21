@@ -14,15 +14,12 @@ It states the boundary positivity mechanism without inventing the geometry that 
 
 - Label: `gpp-formalization-known`
 - Note: Abstract linear-algebra form of CCM/Hodge-index interpretation; geometric surface not constructed.
-- Authors: unknown (audit pending)
 
 ## Citations
 
 - CCM/Hodge-index interpretation (primary citation unknown from source; CCM expansion unknown)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeilParity.negative_vector_has_nonzero_degree` (proved): `theorem negative_vector_has_nonzero_degree {V : Type*} [AddCommGroup V] [Module ℝ V] (degree : V →ₗ[ℝ] ℝ) (A : V → ℝ) (hprimitive : ∀ x, degree x = 0 → 0 ≤ A x) {x : V} (hx : A x < 0) : degree x ≠ 0`
 - `GppWeilParity.degree_cross_combination_eq_zero` (proved): `theorem degree_cross_combination_eq_zero {V : Type*} [AddCommGroup V] [Module ℝ V] (degree : V →ₗ[ℝ] ℝ) (x y : V) : degree ((degree y) • x - (degree x) • y) = 0`

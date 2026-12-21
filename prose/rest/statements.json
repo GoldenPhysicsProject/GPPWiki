@@ -67,7 +67,7 @@
    ],
    "citations": [
     "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
-    "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
+    "Toupin, D., On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
    ],
    "provenance_label": "falsifier-nogo",
    "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
@@ -140,7 +140,7 @@
    ],
    "citations": [
     "Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E",
-    "Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
+    "Toupin, D., On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)"
    ],
    "provenance_label": "falsifier-nogo",
    "provenance_note": "Finite-dimensional counterexample; correction recorded in header.",
@@ -164,8 +164,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header); arXiv/DOI unknown",
-    "Wightman axioms (primary author/year/title unknown from source)"
+    "Toupin, D., Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header)",
+    "Wightman axioms"
    ],
    "provenance_label": "stub",
    "provenance_note": "Framework claim is GPP-native; the axioms themselves are classical. Novelty of the derivation is not established in Lean because the derivation is not formalized.",
@@ -189,8 +189,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar; arXiv/DOI unknown",
-    "Gleason uniqueness (primary citation unknown from source)"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar",
+    "Gleason uniqueness"
    ],
    "provenance_label": "stub",
    "provenance_note": "Pushforward fact is standard measure theory; the Born-rule-from-Haar identification is the GPP framework claim and is not proved here.",
@@ -214,8 +214,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
-    "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity",
+    "Lovelock, D. (1971), title unknown from source"
    ],
    "provenance_label": "stub",
    "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file.",
@@ -239,7 +239,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "stub",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -263,8 +263,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
-    "Birch–Swinnerton-Dyer conjecture (primary citation unknown from source)"
+    "Toupin, D., On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header)",
+    "Birch–Swinnerton-Dyer conjecture"
    ],
    "provenance_label": "stub",
    "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved.",
@@ -288,10 +288,10 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem finiteness (n : ℕ) :\n    0 < M n ∧ M n ≤ (ENNReal.ofReal (1 / 8)) ^ (n + 1)",
@@ -312,8 +312,8 @@
     "hn : 1 ≤ n"
    ],
    "citations": [
-    "Toupin, D. (year unknown), Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header); arXiv/DOI unknown",
-    "Wightman axioms (primary author/year/title unknown from source)"
+    "Toupin, D., Derivation of the Wightman Axioms from Haar Measure on Gr(2,4) (wightman_paper.tex, cited in module header)",
+    "Wightman axioms"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Framework claim is GPP-native; the axioms themselves are classical. Novelty of the derivation is not established in Lean because the derivation is not formalized. This declaration itself is proved; only the module flagship claim is stub.",
@@ -339,7 +339,7 @@
     "hle : Ωmirror ≤ Ωdm"
    ],
    "citations": [
-    "Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, Proposition 'Zitterbewegung frequency from shadow symmetry'; arXiv/DOI unknown"
+    "Toupin, D., zitterbewegung_T_boundary_FINAL.tex, Proposition 'Zitterbewegung frequency from shadow symmetry'"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "The shadow-energy framing is Daniel's; the proved content is real exp/log algebra and arithmetic, stated at that scope.",
@@ -363,7 +363,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Wiener–Hopf factorization (primary citation unknown from source)"
+    "Wiener–Hopf factorization"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Real-axis identity proved from a half-shift reflection identity; full Wiener–Hopf theory is classical and not formalized here.",
@@ -387,8 +387,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), blackbody_law_qg_v1.tex (cited in module header); arXiv/DOI unknown",
-    "Planck/Stefan–Boltzmann law (primary citation unknown from source)"
+    "Toupin, D., blackbody_law_qg_v1.tex (cited in module header)",
+    "Planck/Stefan–Boltzmann law"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Stefan–Boltzmann constant, formalized in full; no novelty claimed for the value.",
@@ -436,8 +436,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar; arXiv/DOI unknown",
-    "Gleason uniqueness (primary citation unknown from source)"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, lem:born-rule-haar",
+    "Gleason uniqueness"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Pushforward fact is standard measure theory; the Born-rule-from-Haar identification is the GPP framework claim and is not proved here.",
@@ -461,7 +461,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), Holographic Chain paper (March 2026, cited in module header); arXiv/DOI unknown",
+    "Toupin, D. (2026), Holographic Chain paper (March 2026, cited in module header)",
     "Codex (2026), GPP-bridge PR #11 comment 6392046099 (statement source)"
    ],
    "provenance_label": "gpp-formalization-known",
@@ -486,10 +486,10 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem P_measurable : Measurable P",
@@ -510,10 +510,10 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.",
+   "provenance_note": "Spectral weight and ladder bound are presented as GPP results in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem K_pos : ∀ n {lam : ℝ}, 0 < lam → 0 < K n lam\n  | 0, lam, hlam => Pe_pos hlam\n  | (n+1), lam, hlam => by\n      have hPe : 0 < Pe lam",
@@ -540,10 +540,10 @@
     "instance [ℝ]"
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Volume Constraint in Entanglement Equilibrium (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem york_form_representative_invariant\n    (B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ)\n    (hskew : ∀ x z, B x z = -(B z x))\n    (hMoment : ∀ z, B y z = c * dV z)\n    (x z : E) (hx : dV x = 0) (hz : dV z = 0)\n    (hy : dV y = 0) (a b : ℝ) :\n    B (x + a • y) (z + b • y) = B x z",
@@ -596,7 +596,7 @@
     "instance [ℝ]"
    ],
    "citations": [
-    "Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header); arXiv/DOI unknown"
+    "Toupin, D. (2026-10-16), Volume constraint and entanglement equilibrium: formalized exact core (module header)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Volume-constraint framing is Daniel's; proved content is conditional on the named geometric inputs.",
@@ -647,7 +647,7 @@
     "hd : 3 ≤ Fintype.card ι"
    ],
    "citations": [
-    "Weyl tensor (primary citation unknown from source)"
+    "Weyl tensor"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical definition and trace identity; no curvature symmetries needed.",
@@ -671,8 +671,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity; arXiv/DOI unknown",
-    "Lovelock, D. (1971), title unknown from source; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2, thm:rigidity",
+    "Lovelock, D. (1971), title unknown from source"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "GPP rigidity claim is Daniel's; Lovelock's theorem is classical. Neither is formalized in this file. This declaration itself is proved; only the module flagship claim is stub.",
@@ -702,7 +702,7 @@
     "instance [DecidableEq ι]"
    ],
    "citations": [
-    "Bianchi identities (primary citation unknown from source)"
+    "Bianchi identities"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical identity; second Bianchi identity is assumed, as the header states.",
@@ -727,10 +727,10 @@
     "hnull : GppYorkVolume.canonicalMomentumPair (GppYorkVolume.yorkMomentum c weight invMetric"
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Volume Constraint in Entanglement Equilibrium (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem adm_york_null_forces_fixed_volume\n    (c : ℝ) (hc : c ≠ 0) (weight : Fin N → ℝ)\n    (invMetric dh : Fin N → Fin M → Fin M → ℝ)\n    (hnull : GppYorkVolume.canonicalMomentumPair\n      (GppYorkVolume.yorkMomentum c weight invMetric) dh = 0) :\n    GppYorkVolume.volumeTangent weight invMetric dh = 0",
@@ -753,10 +753,10 @@
     "hvol : dV x ≠ 0"
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Volume Constraint in Entanglement Equilibrium (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem nontrivial_volume_excludes_global_york_null\n    (hc : c ≠ 0) (hYork : ∀ z, omega y z = c * dV z)\n    (x : E) (hvol : dV x ≠ 0) :\n    omega y x ≠ 0",
@@ -781,10 +781,10 @@
     "instance [ℝ]"
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Volume Constraint in Entanglement Equilibrium (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Volume Constraint in Entanglement Equilibrium (cited in module header)"
    ],
    "provenance_label": "gpp-native-novel",
-   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source; priority audit pending.",
+   "provenance_note": "Linearized necessity/sufficiency is presented as a new exact theorem in the source.",
    "entry_state": "prose-complete",
    "audit_flags": [],
    "statement": "theorem york_generator_preserves_volume\n    (B : E →ₗ[ℝ] E →ₗ[ℝ] ℝ)\n    (hskew : ∀ x z, B x z = -(B z x))\n    (hc : c ≠ 0)\n    (hMoment : ∀ z, B y z = c * dV z) :\n    dV y = 0",
@@ -829,7 +829,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
@@ -853,7 +853,7 @@
     "hlam : lam ≠ 0"
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown"
+    "Toupin, D., The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
@@ -878,7 +878,7 @@
     "hr : 0 ≤ r"
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
@@ -902,7 +902,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
@@ -927,7 +927,7 @@
     "hb : 0 ≤ b"
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
@@ -952,7 +952,7 @@
     "hr : 0 ≤ r"
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Dark Matter: Geometric Origin from Shadow Symmetry', thm:surface-density-haar, thm:abel-inversion"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Abel projection/inversion are classical; the profile's physical role is Daniel's chapter claim.",
@@ -976,7 +976,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Grassmannian Spinor Bundle: Time Reversal, Chirality, and Dark Matter'"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Gamma ratio is classical; its placement in the abundance formula is Daniel's framework.",
@@ -1000,7 +1000,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex); arXiv/DOI unknown"
+    "Toupin, D., The Unified Dipole: Haar Self-Duality and the Number-Count Dipole Anomaly (unified_dipole_v115.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Framework is Daniel's; proved content is complex-division and real arithmetic.",
@@ -1025,7 +1025,7 @@
     "hP : ∀ a : ℝ, xi (1/2 + a"
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -1073,7 +1073,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value; arXiv/DOI unknown"
+    "Toupin, D., zitterbewegung_T_boundary_FINAL.tex, thm:weyl-casimir-value"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Root-system computation is classical; physical attachments are explicitly not derived.",
@@ -1097,7 +1097,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree; arXiv/DOI unknown"
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'The Squarefree Coupling: α/π²', thm:squarefree"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical squarefree density; formalization ties it to Mathlib Euler-product machinery.",
@@ -1122,7 +1122,7 @@
     "hGRH : (r : ℝ"
    ],
    "citations": [
-    "Mestre, J.-F. (year/title unknown from source), explicit-formula rank bound method"
+    "Mestre, J.-F., explicit-formula rank bound method"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Mestre's method is classical; bounds are conditional as named. Numerical values are proved bounds, not numerical evidence alone.",
@@ -1146,7 +1146,7 @@
     "hw : 1 < w.re"
    ],
    "citations": [
-    "Ramanujan, S. (year unknown), identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)"
+    "Ramanujan, S., identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical identity (Titchmarsh (1.3.3) per header), formalized from Mathlib Euler products.",
@@ -1170,8 +1170,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header); arXiv/DOI unknown",
-    "Birch–Swinnerton-Dyer conjecture (primary citation unknown from source)"
+    "Toupin, D., On the Nature of Nature, BSD chapter, worked example E: y²=x³−x (Cremona label 32a2 per header)",
+    "Birch–Swinnerton-Dyer conjecture"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Finite point counts are decidable computations; BSD itself is classical open mathematics, not proved.",
@@ -1195,7 +1195,7 @@
     "hN : 1 ≤ N"
    ],
    "citations": [
-    "Mertens' first theorem (primary citation unknown from source)"
+    "Mertens' first theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, new formalization; Mathlib lacked Mertens' theorems per header.",
@@ -1219,7 +1219,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -1243,7 +1243,7 @@
     "hP : ∀ a : ℝ, xi (1/2 + a"
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -1267,7 +1267,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -1291,7 +1291,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown"
+    "Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Identity family is Daniel's; consequences are conditional on h, which is never asserted in the module.",
@@ -1319,7 +1319,7 @@
     "hgh : ∀ z : ℂ, ‖z‖ < R → g z = h a z"
    ],
    "citations": [
-    "Pringsheim, A. / Vivanti, G. (years/titles unknown from source), Pringsheim's theorem"
+    "Pringsheim, A. / Vivanti, G., Pringsheim's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized here.",
@@ -1349,7 +1349,7 @@
     "heq : Set.EqOn F (laplace g"
    ],
    "citations": [
-    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+    "Landau, E., Landau's theorem for Laplace transforms"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Landau theorem, formalized here.",
@@ -1380,7 +1380,7 @@
     "instance [ℂ]"
    ],
    "citations": [
-    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+    "Toupin, D. (2026-12-11), trunk direction cited in module header"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
@@ -1406,7 +1406,7 @@
     "instance [volume]"
    ],
    "citations": [
-    "Pasterski, S. and Shao, S. (year unknown from blueprint excerpt), arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint; title unknown from source"
+    "Pasterski, S. and Shao, S., arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Classical Plancherel theory in principal-line form; completeness/onto statement formalized here.",
@@ -1430,7 +1430,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Mathlib, Lp.fourierTransformₗᵢ API (version unknown from source)"
+    "Mathlib, Lp.fourierTransformₗᵢ API"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Classical identification missing from Mathlib per header; formalized here.",
@@ -1454,7 +1454,7 @@
     "hw : 1 ≤ w"
    ],
    "citations": [
-    "Toupin, D. (year unknown), norm-one idele insight (module header); arXiv/DOI unknown"
+    "Toupin, D., norm-one idele insight (module header)"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Motivated by Daniel's norm-one idele insight per header; proved content is topology/linear algebra at stated scope.",
@@ -1486,7 +1486,7 @@
     "instance [nhds (x : ℂ)]"
    ],
    "citations": [
-    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+    "Landau, E., Landau's theorem for Laplace transforms"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Landau theorem, formalized here.",
@@ -1510,7 +1510,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+    "Toupin, D. (2026-12-11), trunk direction cited in module header"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
@@ -1534,7 +1534,7 @@
     "h : shadow 2 Δ = conj Δ"
    ],
    "citations": [
-    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+    "Toupin, D. (2026-12-11), trunk direction cited in module header"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
@@ -1563,7 +1563,7 @@
     "instance [nhds (x : ℂ)]"
    ],
    "citations": [
-    "Landau, E. (year/title unknown from source), Landau's theorem for Laplace transforms"
+    "Landau, E., Landau's theorem for Laplace transforms"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Landau theorem, formalized here.",
@@ -1587,7 +1587,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026-12-11), trunk direction cited in module header; arXiv/DOI unknown"
+    "Toupin, D. (2026-12-11), trunk direction cited in module header"
    ],
    "provenance_label": "gpp-native-novel",
    "provenance_note": "Fixed-locus framing is the programme's trunk statement (Daniel, 2026-12-11 per header); proved content is elementary complex algebra plus the stated pairing lemmas.",
@@ -1611,7 +1611,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Pasterski, S. and Shao, S. (year unknown from blueprint excerpt), arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint; title unknown from source"
+    "Pasterski, S. and Shao, S., arXiv:1705.01027, equations (4.7)–(4.9) as cited in blueprint"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Classical Plancherel theory in principal-line form; completeness/onto statement formalized here.",
@@ -1635,7 +1635,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Half-Flip Proposition, Proposition 2.2 (cited in module header)"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
@@ -1660,7 +1660,7 @@
     "h2 : y ^ 2 ≤ 1"
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'",
     "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
    ],
    "provenance_label": "classical-transcribed",
@@ -1685,8 +1685,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2; arXiv/DOI unknown",
-    "Choi's theorem (primary citation unknown from source)"
+    "Toupin, D., The Half-Flip Proposition, Proposition 2.2",
+    "Choi's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical fact about transpose; formalized unconditionally for M₂(ℂ).",
@@ -1711,7 +1711,7 @@
     "instance [ℂ]"
    ],
    "citations": [
-    "Choi, M.-D. (year/title unknown from source), Choi's theorem"
+    "Choi, M.-D., Choi's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Choi theory infrastructure; converse direction is not the proved content here.",
@@ -1735,7 +1735,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Half-Flip Proposition, Proposition 2.2 (cited in module header)"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
@@ -1759,7 +1759,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'",
     "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
    ],
    "provenance_label": "classical-transcribed",
@@ -1784,7 +1784,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (year unknown), The Half-Flip Proposition, Proposition 2.2 (cited in module header); arXiv/DOI unknown"
+    "Toupin, D., The Half-Flip Proposition, Proposition 2.2 (cited in module header)"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Finite computation; half-flip framing is Daniel's proposition.",
@@ -1808,7 +1808,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown",
+    "Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'",
     "CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)"
    ],
    "provenance_label": "classical-transcribed",
@@ -1981,7 +1981,7 @@
     "instance [ℂ]"
    ],
    "citations": [
-    "Stone, M. H. (year/title unknown from source), Stone's theorem"
+    "Stone, M. H., Stone's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
@@ -2007,7 +2007,7 @@
     "ha : 0 < a"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2031,7 +2031,7 @@
     "hs : ∀ m : ℕ, s ≠ -(m : ℂ"
    ],
    "citations": [
-    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Gauss, C. F., digamma series",
     "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
    ],
    "provenance_label": "classical-transcribed",
@@ -2058,7 +2058,7 @@
     "hR : 0 < R"
    ],
    "citations": [
-    "Weierstrass, K. (year/title unknown from source), Weierstrass products"
+    "Weierstrass, K., Weierstrass products"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical Weierstrass product, formalized from Mathlib's factor estimate.",
@@ -2082,7 +2082,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Mathlib, FiniteAdeleRing API (version unknown from source)"
+    "Mathlib, FiniteAdeleRing API"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Standard adelic Haar normalization, formalized in Mathlib style.",
@@ -2108,7 +2108,7 @@
     "ha : 0 < a"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2134,7 +2134,7 @@
     "hpos : ∀ ξ, 0 ≤ 𝓕 f ξ"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2159,7 +2159,7 @@
     "h0 : ContinuousAt f 0"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2186,7 +2186,7 @@
     "hgi : Integrable g"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2212,7 +2212,7 @@
     "hb : 0 < b"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2237,7 +2237,7 @@
     "hφc : Continuous φ"
    ],
    "citations": [
-    "Bochner, S. (year/title unknown from source), Bochner's theorem"
+    "Bochner, S., Bochner's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming.",
@@ -2261,7 +2261,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Stone, M. H. (year/title unknown from source), Stone's theorem"
+    "Stone, M. H., Stone's theorem"
    ],
    "provenance_label": "classical-transcribed",
    "provenance_note": "Classical theorem, formalized for upstreaming; Mathlib-gap status per directory purpose.",
@@ -2286,7 +2286,7 @@
     "hb : 1 / 4 ≤ b ^ 2"
    ],
    "citations": [
-    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Gauss, C. F., digamma series",
     "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
    ],
    "provenance_label": "classical-transcribed",
@@ -2311,7 +2311,7 @@
     "hs : ∀ m : ℕ, s ≠ -(m : ℂ"
    ],
    "citations": [
-    "Gauss, C. F. (year/title unknown from source), digamma series",
+    "Gauss, C. F., digamma series",
     "Mathlib, Mathlib/Analysis/SpecialFunctions/Gamma/Digamma.lean TODO (cited in header)"
    ],
    "provenance_label": "classical-transcribed",
@@ -2336,7 +2336,7 @@
     "hlam : ∀ a, IsGLB (R '' S a"
    ],
    "citations": [
-    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+    "Suzuki, localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
@@ -2360,8 +2360,8 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line; arXiv/DOI unknown from source",
-    "Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh (year unknown), arXiv:2501.14545 (conditional result distinguished in SOURCES.md; title unknown from source)"
+    "ThreadS/SOURCES.md (in-tree): Anthropic (2026-08-11), More than two thirds of the zeros of the Riemann zeta function are simple and on the critical line from source",
+    "Baluyot–Goldston–Suriajaya–Turnage-Butterbaugh, arXiv:2501.14545 (conditional result distinguished in SOURCES.md)"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Classical inertia counting in Mathlib eigenvalue API; bridge to Weil positivity is a later file.",
@@ -2387,7 +2387,7 @@
     "hcompat : ∀ x, ell x = trace (T x"
    ],
    "citations": [
-    "CCM/Weil boundary programme (primary citation unknown from source)"
+    "CCM/Weil boundary programme"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Finite/algebraic implications only, as header states.",
@@ -2438,7 +2438,7 @@
     "No named hypothesis binder; variables and assumptions are exactly as quoted in the statement."
    ],
    "citations": [
-    "Suzuki (year/title unknown from source), Suzuki–Herglotz thread; formalization_queue item dcebf59f"
+    "Suzuki, Suzuki–Herglotz thread; formalization_queue item dcebf59f"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Pure symmetry/algebra portion; functional-analytic Suzuki inputs remain hypotheses elsewhere.",
@@ -2464,7 +2464,7 @@
     "hL : IsGLB (R '' ⋃ a, S a"
    ],
    "citations": [
-    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+    "Suzuki, localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
@@ -2488,7 +2488,7 @@
     "hlam : ∀ a, IsGLB (R '' S a"
    ],
    "citations": [
-    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+    "Suzuki, localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",
@@ -2513,7 +2513,7 @@
     "hlam : ∀ a, IsGLB (R '' S a"
    ],
    "citations": [
-    "Suzuki (year/title unknown from source), localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
+    "Suzuki, localized ground energy, Corollary 1.2; formalization_queue item 1b12010b"
    ],
    "provenance_label": "gpp-formalization-known",
    "provenance_note": "Order/filter formalization of Suzuki's Corollary 1.2 setup; analytic definition of λ_a is abstracted away.",

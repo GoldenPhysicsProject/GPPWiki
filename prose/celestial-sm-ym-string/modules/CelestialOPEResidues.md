@@ -21,4 +21,4 @@ The subject of this module is the soft residues at every Δ₁ = 1 − k: gamma 
 The header states that no predicate for celestial bootstrap uniqueness is defined here. The search terms for this module are soft residues, gamma poles, celestial OPE.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.

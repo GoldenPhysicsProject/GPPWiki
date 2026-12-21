@@ -22,8 +22,6 @@ It closes the hope that unitary Fourier reflection is itself a positive form.
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppNoGo.HermiteFourierIndefinite.integrable_fourier_smul` (proved): `lemma integrable_fourier_smul {f : ℝ → ℂ} (hf : Integrable f) (w : ℝ) : Integrable (fun v : ℝ => 𝐞 (-(v * w)) • f v)`
 - `GppNoGo.HermiteFourierIndefinite.fourier_lin` (proved): `lemma fourier_lin {f₁ f₂ : ℝ → ℂ} (h₁ : Integrable f₁) (h₂ : Integrable f₂) (c : ℂ) (w : ℝ) : 𝓕 (fun x => c * f₁ x + f₂ x) w = c * 𝓕 f₁ w + 𝓕 f₂ w`
 - `GppNoGo.HermiteFourierIndefinite.fourier_g` (proved): `lemma fourier_g : 𝓕 g = g`

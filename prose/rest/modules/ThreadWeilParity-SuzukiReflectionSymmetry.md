@@ -14,15 +14,12 @@ Parity of the Weyl pair is forced by reflection symmetry alone, before analysis 
 
 - Label: `gpp-formalization-known`
 - Note: Pure symmetry/algebra portion; functional-analytic Suzuki inputs remain hypotheses elsewhere.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Suzuki (year/title unknown from source), Suzuki–Herglotz thread; formalization_queue item dcebf59f
+- Suzuki, Suzuki–Herglotz thread; formalization_queue item dcebf59f
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeilParity.suzukiA_neg_eq_neg_suzukiB` (proved): `theorem suzukiA_neg_eq_neg_suzukiB (I : ℂ → ℂ) (z : ℂ) : suzukiA I (-z) = -suzukiB I z`
 - `GppWeilParity.suzukiB_neg_eq_neg_suzukiA` (proved): `theorem suzukiB_neg_eq_neg_suzukiA (I : ℂ → ℂ) (z : ℂ) : suzukiB I (-z) = -suzukiA I z`

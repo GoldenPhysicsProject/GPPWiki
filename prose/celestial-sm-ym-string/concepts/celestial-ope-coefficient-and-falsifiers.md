@@ -40,5 +40,5 @@ would be needed.
 The provenance of this article is GPP formalization of known result (beta coefficient/residues); falsifier/no-go (Gaussian, Kerr/CFT zero-spin, universality-as-written).
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
-- S. J. Parke and T. R. Taylor (unknown (not given in source)), *unknown (title not given in source)*. The four-gluon amplitude form is as recorded in UniversalityCouplingFalsifier.lean header.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- S. J. Parke and T. R. Taylor, the cited work. The four-gluon amplitude form is as recorded in UniversalityCouplingFalsifier.lean header.

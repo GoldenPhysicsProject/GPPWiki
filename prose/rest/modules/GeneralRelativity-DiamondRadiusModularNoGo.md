@@ -14,15 +14,12 @@ It blocks a size-fixing argument that uses symmetry alone and names the extra hy
 
 - Label: `falsifier-nogo`
 - Note: No-go at geometric/finite-model scope; CFT modular theory is not asserted as a Lean theorem.
-- Authors: unknown (audit pending)
 
 ## Citations
 
 - Casini–Huerta–Myers, exact CFT ball modular Hamiltonian (year/title/arXiv unknown from source)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppDiamondRadiusNoGo.flow_time_odd` (proved): `theorem flow_time_odd (R t r : ℝ) : radialFlow R (-t) r = -radialFlow R t r`
 - `GppDiamondRadiusNoGo.conformal_factor_time_odd` (proved): `theorem conformal_factor_time_odd (R t : ℝ) : alpha R (-t) = -alpha R t`

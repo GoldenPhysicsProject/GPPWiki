@@ -14,15 +14,12 @@ Divergence of ΣΛ(n)/n is the input that turns local intensity bounds into glob
 
 - Label: `classical-transcribed`
 - Note: Classical theorem, new formalization; Mathlib lacked Mertens' theorems per header.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Mertens' first theorem (primary citation unknown from source)
+- Mertens' first theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppMertens.log_factorial_eq` (proved): `theorem log_factorial_eq (N : ℕ) : Real.log (Nat.factorial N : ℕ) = ∑ d ∈ Ioc 0 N, Λ d * ((N / d : ℕ) : ℝ)`
 - `GppMertens.log_factorial_le` (proved): `theorem log_factorial_le (N : ℕ) : Real.log (Nat.factorial N : ℕ) ≤ N * Real.log N`

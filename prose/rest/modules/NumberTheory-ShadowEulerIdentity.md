@@ -18,11 +18,9 @@ It shows exactly which evaluations follow from the product formula and which ite
 
 ## Citations
 
-- Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex); arXiv/DOI unknown
+- Toupin, D. (2026), The Shadow Euler Identity: A Family of Evaluations of the Completed Zeta Function at Glueball Celestial Weights via Products over the Riemann Zeros (shadow_euler_identity_expanded1.tex)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppShadowEuler.glueball_product_numerator` (proved): `lemma glueball_product_numerator (k N : ℤ) : 4 * k * N * (k + N - k * N) = (k + N)^2 - (k + N - 2*k*N)^2`
 - `GppShadowEuler.lem_perfect_square` (proved): `theorem lem_perfect_square (k N : ℤ) : (k + N - 2 * k * N)^2 = (k + N)^2 - 4 * k * N * (k + N - k * N)`

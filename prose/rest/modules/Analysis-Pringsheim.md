@@ -14,15 +14,12 @@ Nonnegative coefficients force a singularity on the positive real axis, a one-si
 
 - Label: `classical-transcribed`
 - Note: Classical theorem, formalized here.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Pringsheim, A. / Vivanti, G. (years/titles unknown from source), Pringsheim's theorem
+- Pringsheim, A. / Vivanti, G., Pringsheim's theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppPringsheim.hasSum_reexpand` (proved): `theorem hasSum_reexpand (ha : ∀ n, 0 ≤ a n) {t : ℝ} (ht : 0 ≤ t) (w : ℂ) (hsum : Summable (fun n => a n * (t + ‖w‖) ^ n)) : HasSum (fun k => (c a t k : ℂ) * w ^ k) (h a (t + w))`
 - `GppPringsheim.summable_inner` (proved): `theorem summable_inner (ha : ∀ n, 0 ≤ a n) {t s : ℝ} (ht : 0 ≤ t) (hs : 0 < s) (hsum : Summable (fun n => a n * (t + s) ^ n)) (k : ℕ) : Summable (fun n => (n.choose k : ℝ) * a n * t ^ (n - k))`

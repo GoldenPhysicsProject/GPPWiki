@@ -35,7 +35,7 @@ a non-normal counterexample shows. The scope is finite-dimensional real
 matrices; nothing in the module is a continuum or uniformity statement, and
 feeding it bounds from an actual gauge theory is outside its content.
 
-The provenance of this article is GPP formalization of known result (Haar averaging); GPP-native quantitative certificate form at finite-matrix scope (conservative, audit flag).
+The provenance of this article is GPP formalization of known result (Haar averaging); GPP-native quantitative certificate form at finite-matrix scope.
 
 ## Citations
-- The Mathlib community (unknown), *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).
+- The Mathlib community, *Mathlib (Lean 4 mathematics library)*. It is an external imported and cited library, and version references in module headers vary (4.19.0-4.33.1).

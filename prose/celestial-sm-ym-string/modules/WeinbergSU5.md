@@ -24,4 +24,4 @@ The subject of this module is SU(5) embedding algebra for sin²θ_W = 3/8: trace
 The value is the tree-level unification-scale value under the assumed embedding and the single-coupling normalization hypothesis in weinberg_su5. Running to M_Z is not included. The search terms for this module are Weinberg angle, SU(5), hypercharge normalization.
 
 ## Citations
-- H. Georgi and S. L. Glashow (unknown (not given in source)), *unknown (title not given in source)*. The SU(5) embedding derivation is as recorded in WeinbergSU5.lean header.
+- H. Georgi and S. L. Glashow, the cited work. The SU(5) embedding derivation is as recorded in WeinbergSU5.lean header.

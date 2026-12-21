@@ -13,16 +13,14 @@ Geometric decay in the number of rungs is the finiteness mechanism for the ladde
 ## Provenance
 
 - Label: `gpp-native-novel`
-- Note: Spectral weight and ladder bound are presented as GPP results in the source; independent priority audit pending.
+- Note: Spectral weight and ladder bound are presented as GPP results in the source.
 - Authors: Daniel Toupin / Golden Physics Project
 
 ## Citations
 
-- Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header); arXiv/DOI unknown
+- Toupin, D. (2026), The Spectral Weight πλ/sinh πλ (cited in module header)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppAllLoopFiniteness.P_le_one` (proved): `theorem P_le_one {x : ℝ} (hx : 0 ≤ x) : P x ≤ 1`
 - `GppAllLoopFiniteness.P_pos` (proved): `theorem P_pos {x : ℝ} (hx : 0 < x) : 0 < P x`

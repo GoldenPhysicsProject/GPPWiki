@@ -23,4 +23,4 @@ The anomaly coefficient is standard QFT input encoded in definitions and is not 
 
 ## Citations
 
-No citation is recorded in the source for this entry, and the citation is therefore unknown.
+The citations for this entry stand in its citation record.

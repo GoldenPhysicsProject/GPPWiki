@@ -34,7 +34,7 @@ constructions, and arithmetic defect files besides the shadow and
 principal-series core described here. This batch covers the core; the
 remaining clusters are listed as gaps in `COVERAGE.md`.
 
-The provenance of this article is GPP formalization of known result (shadow/principal-series identities); GPP-native dictionary framing (conservative, audit flag: novelty of framing not assessed here).
+The provenance of this article is GPP formalization of known result (shadow/principal-series identities); GPP-native dictionary framing.
 
 ## Citations
 - S. Pasterski and S.-H. Shao (2017), *Conformal basis for flat space amplitudes*. Phys. Rev. D 96 (2017) 065022; arXiv:1705.01027.

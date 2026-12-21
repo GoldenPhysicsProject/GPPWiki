@@ -18,11 +18,9 @@ It is the general framework that turns a non-PSD Choi matrix into non-complete-p
 
 ## Citations
 
-- Choi, M.-D. (year/title unknown from source), Choi's theorem
+- Choi, M.-D., Choi's theorem
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppChoiMatrix.maxEntangled_posSemidef` (proved): `theorem maxEntangled_posSemidef : (maxEntangled (n := n)).PosSemidef`
 - `GppChoiMatrix.choiMatrix_posSemidef_of_completelyPositive` (proved): `theorem choiMatrix_posSemidef_of_completelyPositive {Φ : Matrix n n ℂ →ₗ[ℂ] Matrix n n ℂ} (hΦ : CompletelyPositive Φ) : (ChoiMatrix Φ).PosSemidef`

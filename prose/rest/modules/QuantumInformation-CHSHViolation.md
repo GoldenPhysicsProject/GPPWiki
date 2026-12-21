@@ -18,12 +18,10 @@ An exact violation value, not a decimal approximation, at a named configuration.
 
 ## Citations
 
-- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'; arXiv/DOI unknown
+- Toupin, D. (2026, version cited in source), On the Nature of Nature v5.2.1.3, 'Bell Inequalities from Haar Measure' and 'Monogamy of Entanglement'
 - CHSH / Tsirelson / Coffman–Kundu–Wootters (primary citations unknown from source)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppCHSHViolation.chshValue_eq` (proved): `theorem chshValue_eq : chshValue = -1 - Real.sqrt 2`
 - `GppCHSHViolation.chshValue_exceeds_classical_bound` (proved): `theorem chshValue_exceeds_classical_bound : 2 < |chshValue|`

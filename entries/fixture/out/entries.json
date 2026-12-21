@@ -24,10 +24,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "definition-construction",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a definition or construction in GPPVerify, in module GppVerify.Fock.Vacuum (topic Fock).",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Fock.vacuumState GppVerify.Fock Vacuum state gpp-verify-fock-vacuum-state def vacuumState : FockSpace := 1 GppVerify.Fock.Vacuum Fock definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "search_text": "GppVerify.Fock.vacuumState GppVerify.Fock Vacuum state gpp-verify-fock-vacuum-state def vacuumState : FockSpace := 1 GppVerify.Fock.Vacuum Fock definition-construction This entry is a definition or construction in GPPVerify, in module GppVerify.Fock.Vacuum (topic Fock). def definition",
     "dependencies": [],
     "dependents": [
       {
@@ -62,10 +62,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "unclassified-audit-pending",
-    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "provenance_note": "This theorem is part of GPPVerify, in module GppVerify.Fock.Vacuum (topic Fock), with status proved. Its provenance classification stands in the encyclopedia coverage record.",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Fock.vacuum_Δ_eigenvalue GppVerify.Fock Vacuum delta eigenvalue gpp-verify-fock-vacuum-delta-eigenvalue theorem vacuum_Δ_eigenvalue : ΔOperator vacuumState = (1 / 2 : ℂ) • vacuumState The vacuum is an eigenvector of the Δ operator with eigenvalue 1/2. GppVerify.Fock.Vacuum Fock unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "search_text": "GppVerify.Fock.vacuum_Δ_eigenvalue GppVerify.Fock Vacuum delta eigenvalue gpp-verify-fock-vacuum-delta-eigenvalue theorem vacuum_Δ_eigenvalue : ΔOperator vacuumState = (1 / 2 : ℂ) • vacuumState The vacuum is an eigenvector of the Δ operator with eigenvalue 1/2. GppVerify.Fock.Vacuum Fock unclassified-audit-pending This theorem is part of GPPVerify, in module GppVerify.Fock.Vacuum (topic Fock), with status proved. Its provenance classification stands in the encyclopedia coverage record. theorem proved",
     "dependencies": [
       {
         "name": "GppVerify.Fock.vacuumState",
@@ -106,10 +106,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "definition-construction",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a definition or construction in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes).",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Primes.eulerProduct GppVerify.Primes Euler product gpp-verify-primes-euler-product def eulerProduct (s : ℂ) : ℂ := ∏' p : Nat.Primes, (1 - (p : ℂ) ^ (-s))⁻¹ The Euler product over primes, as a formal tprod. GppVerify.Primes.EulerProduct Primes definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "search_text": "GppVerify.Primes.eulerProduct GppVerify.Primes Euler product gpp-verify-primes-euler-product def eulerProduct (s : ℂ) : ℂ := ∏' p : Nat.Primes, (1 - (p : ℂ) ^ (-s))⁻¹ The Euler product over primes, as a formal tprod. GppVerify.Primes.EulerProduct Primes definition-construction This entry is a definition or construction in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes). def definition",
     "dependencies": [],
     "dependents": [
       {
@@ -204,10 +204,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "stub",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'stub'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a stub in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes): the statement is present and the proof is pending.",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Primes.eCorr_sewing_identity GppVerify.Primes E corr sewing identity gpp-verify-primes-e-corr-sewing-identity theorem eCorr_sewing_identity (s : ℂ) : eCorr s = eCorr (shadowInvolution 1 s) Sewing identity for the correction factor. Proof not yet supplied. GppVerify.Primes.EulerProduct Primes stub The provenance label was assigned mechanically from the extraction status 'stub'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. theorem stub",
+    "search_text": "GppVerify.Primes.eCorr_sewing_identity GppVerify.Primes E corr sewing identity gpp-verify-primes-e-corr-sewing-identity theorem eCorr_sewing_identity (s : ℂ) : eCorr s = eCorr (shadowInvolution 1 s) Sewing identity for the correction factor. Proof not yet supplied. GppVerify.Primes.EulerProduct Primes stub This entry is a stub in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes): the statement is present and the proof is pending. theorem stub",
     "dependencies": [
       {
         "name": "GppVerify.Primes.eulerProduct",
@@ -248,10 +248,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "conjecture-open",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'open'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a named open obligation in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes), recorded as a conjecture-open item.",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Primes.SDeltaIdentification GppVerify.Primes S delta identification gpp-verify-primes-s-delta-identification def SDeltaIdentification : Prop := ∀ Δ : ℂ, shadowInvolution 1 Δ = Δ → Δ.re = 1 / 2 Open proposition: the identification statement in the form currently packaged. The identity s = Δ itself is not conditional; this records what remains to be derived in the package. GppVerify.Primes.EulerProduct Primes conjecture-open The provenance label was assigned mechanically from the extraction status 'open'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def open",
+    "search_text": "GppVerify.Primes.SDeltaIdentification GppVerify.Primes S delta identification gpp-verify-primes-s-delta-identification def SDeltaIdentification : Prop := ∀ Δ : ℂ, shadowInvolution 1 Δ = Δ → Δ.re = 1 / 2 Open proposition: the identification statement in the form currently packaged. The identity s = Δ itself is not conditional; this records what remains to be derived in the package. GppVerify.Primes.EulerProduct Primes conjecture-open This entry is a named open obligation in GPPVerify, in module GppVerify.Primes.EulerProduct (topic Primes), recorded as a conjecture-open item. def open",
     "dependencies": [
       {
         "name": "GppVerify.Shadow.fixedLine_iff",
@@ -287,10 +287,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "unclassified-audit-pending",
-    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "provenance_note": "This theorem is part of GPPVerify, in module GppVerify.Root (topic root), with status proved. Its provenance classification stands in the encyclopedia coverage record.",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.rootParity' GppVerify Root parity prime gpp-verify-root-parity-prime theorem rootParity' (d : ℝ) (Δ : ℂ) : shadowInvolution d (shadowInvolution d Δ) = Δ GppVerify.Root root unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "search_text": "GppVerify.rootParity' GppVerify Root parity prime gpp-verify-root-parity-prime theorem rootParity' (d : ℝ) (Δ : ℂ) : shadowInvolution d (shadowInvolution d Δ) = Δ GppVerify.Root root unclassified-audit-pending This theorem is part of GPPVerify, in module GppVerify.Root (topic root), with status proved. Its provenance classification stands in the encyclopedia coverage record. theorem proved",
     "dependencies": [
       {
         "name": "GppVerify.Shadow.shadowInvolution_involutive",
@@ -404,10 +404,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "definition-construction",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow).",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Shadow.shadowInvolution GppVerify.Shadow Shadow involution gpp-verify-shadow-shadow-involution shadow map def shadowInvolution (d : ℝ) (Δ : ℂ) : ℂ := d - Δ The shadow involution Δ ↦ d − Δ at dimension parameter d. Fixture draft prose. The shadow involution sends a point Δ to d − Δ, its half-turn about the centre d/2, which fixes the line Re Δ = d/2 as a set. Fixture draft prose. Every fixed-line and shadow-pair statement in this fixture is built from this one map. GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. def definition",
+    "search_text": "GppVerify.Shadow.shadowInvolution GppVerify.Shadow Shadow involution gpp-verify-shadow-shadow-involution shadow map def shadowInvolution (d : ℝ) (Δ : ℂ) : ℂ := d - Δ The shadow involution Δ ↦ d − Δ at dimension parameter d. Fixture draft prose. The shadow involution sends a point Δ to d − Δ, its half-turn about the centre d/2, which fixes the line Re Δ = d/2 as a set. Fixture draft prose. Every fixed-line and shadow-pair statement in this fixture is built from this one map. GppVerify.Shadow.Involution Shadow definition-construction This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow). def definition",
     "dependencies": [],
     "dependents": [
       {
@@ -454,10 +454,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "unclassified-audit-pending",
-    "provenance_note": "The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry.",
+    "provenance_note": "This theorem is part of GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow), with status proved. Its provenance classification stands in the encyclopedia coverage record.",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Shadow.shadowInvolution_involutive GppVerify.Shadow Shadow involution involutive gpp-verify-shadow-shadow-involution-involutive theorem shadowInvolution_involutive (d : ℝ) : Function.Involutive (shadowInvolution d) Applying the shadow involution twice returns the original point. GppVerify.Shadow.Involution Shadow unclassified-audit-pending The provenance of this entry is unknown. The provenance audit is pending, and no claim about novelty or origin is made for this entry. theorem proved",
+    "search_text": "GppVerify.Shadow.shadowInvolution_involutive GppVerify.Shadow Shadow involution involutive gpp-verify-shadow-shadow-involution-involutive theorem shadowInvolution_involutive (d : ℝ) : Function.Involutive (shadowInvolution d) Applying the shadow involution twice returns the original point. GppVerify.Shadow.Involution Shadow unclassified-audit-pending This theorem is part of GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow), with status proved. Its provenance classification stands in the encyclopedia coverage record. theorem proved",
     "dependencies": [
       {
         "name": "GppVerify.Shadow.shadowInvolution",
@@ -502,10 +502,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "definition-construction",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow).",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Shadow.ShadowPair GppVerify.Shadow Shadow pair gpp-verify-shadow-shadow-pair structure ShadowPair (d : ℝ) where point : ℂ shadow : ℂ shadow_eq : shadow = shadowInvolution d point GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. structure definition",
+    "search_text": "GppVerify.Shadow.ShadowPair GppVerify.Shadow Shadow pair gpp-verify-shadow-shadow-pair structure ShadowPair (d : ℝ) where point : ℂ shadow : ℂ shadow_eq : shadow = shadowInvolution d point GppVerify.Shadow.Involution Shadow definition-construction This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow). structure definition",
     "dependencies": [
       {
         "name": "GppVerify.Shadow.shadowInvolution",
@@ -546,10 +546,10 @@
     "figures": [],
     "blueprint_refs": [],
     "provenance_label": "definition-construction",
-    "provenance_note": "The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed.",
+    "provenance_note": "This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow).",
     "audited_by": null,
     "audit_date": null,
-    "search_text": "GppVerify.Shadow.instShadowPairInhabited GppVerify.Shadow Inst shadow pair inhabited gpp-verify-shadow-inst-shadow-pair-inhabited instance instShadowPairInhabited (d : ℝ) : Inhabited (ShadowPair d) GppVerify.Shadow.Involution Shadow definition-construction The provenance label was assigned mechanically from the extraction status 'definition'. The origin and novelty of this entry beyond that status are unknown and have not been assessed. instance definition",
+    "search_text": "GppVerify.Shadow.instShadowPairInhabited GppVerify.Shadow Inst shadow pair inhabited gpp-verify-shadow-inst-shadow-pair-inhabited instance instShadowPairInhabited (d : ℝ) : Inhabited (ShadowPair d) GppVerify.Shadow.Involution Shadow definition-construction This entry is a definition or construction in GPPVerify, in module GppVerify.Shadow.Involution (topic Shadow). instance definition",
     "dependencies": [
       {
         "name": "GppVerify.Shadow.ShadowPair",

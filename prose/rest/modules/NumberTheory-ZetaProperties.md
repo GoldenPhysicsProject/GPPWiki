@@ -22,8 +22,6 @@ It grounds the programme's zeta language in library theorems.
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppZeta.riemannXi_def_eq` (proved): `lemma riemannXi_def_eq (s : ℂ) : GppFE.riemannXi s = (1/2) * s * (s - 1) * completedRiemannZeta s`
 - `GppZeta.critical_line_unique_fixed_locus` (proved): `lemma critical_line_unique_fixed_locus : ∀ s : ℂ, starRingEnd ℂ s = 1 - s ↔ s.re = 1/2`
 - `GppZeta.shadow_fixed_locus_is_critical_line` (proved): `lemma shadow_fixed_locus_is_critical_line : ∀ s : ℂ, (2 : ℂ) - s = s ↔ s.re = 1 ∧ s.im = 0`

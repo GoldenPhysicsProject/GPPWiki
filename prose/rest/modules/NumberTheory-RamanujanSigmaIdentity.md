@@ -14,15 +14,12 @@ It is a mean-square divisor identity linking shifted zeta values.
 
 - Label: `classical-transcribed`
 - Note: Classical identity (Titchmarsh (1.3.3) per header), formalized from Mathlib Euler products.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- Ramanujan, S. (year unknown), identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)
+- Ramanujan, S., identity as in Titchmarsh, equation (1.3.3) (title/year unknown from source)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppRamanujan.cpowAF_apply` (proved): `theorem cpowAF_apply (a : ℂ) {n : ℕ} (hn : n ≠ 0) : cpowAF a n = (n : ℂ) ^ a`
 - `GppRamanujan.isMultiplicative_cpowAF` (proved): `theorem isMultiplicative_cpowAF (a : ℂ) : (cpowAF a).IsMultiplicative`

@@ -22,7 +22,7 @@ The involution is proved at several levels. In the 1D celestial theory, the prov
 ## Citations
 
 - Sabrina Pasterski, Shu-Heng Shao (2017), *A Conformal Basis for Flat Space Amplitudes* — arXiv:1705.01027 — doi:10.1103/PhysRevD.96.065022 — https://arxiv.org/abs/1705.01027. Its relation to this article is celestial shadow/principal-series context. Cited in GPPVerify blueprint (principal series Δ=d/2+iν, §4.2, eqs. (4.7)–(4.9)).
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is d = 1 reading in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is d = 1 reading in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 [s = Δ](s-equals-delta.md) → [Disk coordinate, anti-origin, hemispheres](disk-coordinate-anti-origin.md) → modules `ConformalShadow`, `CayleyShadowAdjointBridge`.

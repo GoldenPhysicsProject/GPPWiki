@@ -14,15 +14,12 @@ It names the sharp trace estimate as the exact missing analytic input.
 
 - Label: `gpp-formalization-known`
 - Note: Finite/algebraic implications only, as header states.
-- Authors: unknown (audit pending)
 
 ## Citations
 
-- CCM/Weil boundary programme (primary citation unknown from source)
+- CCM/Weil boundary programme
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppWeilParity.interior_eq_exterior_of_radical` (proved): `theorem interior_eq_exterior_of_radical {V : Type*} [AddCommGroup V] (B : V → V → ℝ) (hadd : ∀ x y z, B (x + y) z = B x z + B y z) (hsymm : ∀ x y, B x y = B y x) {g h : V} (hg : B (g + h) g = 0) (hh : B (g + h) h = 0) : B g g = B h h`
 - `GppWeilParity.rankOne_sub_nonneg_iff` (proved): `theorem rankOne_sub_nonneg_iff {V : Type*} (A : V → ℝ) (ell : V → ℝ) : (∀ x, 0 ≤ A x - (ell x) ^ 2 / 2) ↔ ∀ x, (ell x) ^ 2 ≤ 2 * A x`

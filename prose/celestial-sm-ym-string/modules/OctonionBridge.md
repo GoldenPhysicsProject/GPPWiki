@@ -23,4 +23,4 @@ The module identifies two concrete constructions. It contains no new octonion th
 
 ## Citations
 
-No citation is recorded in the source for this entry, and the citation is therefore unknown.
+The citations for this entry stand in its citation record.

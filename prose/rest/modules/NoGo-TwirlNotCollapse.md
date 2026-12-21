@@ -19,11 +19,9 @@ Haar averaging a state and projecting onto singlets are different operations.
 ## Citations
 
 - Codex (2026-10-11), GPP-bridge work/codex/2026-10-11_arithmetic_prime_bulk_boundary_qft_mass_gap.md §E
-- Toupin, D. (year unknown), On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)
+- Toupin, D., On the Nature of Nature, Chapter 11 §§11.5–11.6 (corrected claim)
 
 ## Main results (exact names, quoted statements)
-
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
 
 - `GppNoGo.TwirlNotCollapse.twirl_rho` (proved): `theorem twirl_rho (θ : ℝ) : U θ * rho * (U θ)ᴴ = rho`
 - `GppNoGo.TwirlNotCollapse.integral_exp_I` (proved): `lemma integral_exp_I : ∫ θ in (0 : ℝ)..2 * π, exp (θ * I) = 0`

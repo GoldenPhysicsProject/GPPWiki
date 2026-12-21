@@ -22,7 +22,7 @@ The following items are proved: `autocorr_core_lag_ge` (core autocorrelations va
 
 ## Citations
 
-- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is prime sewing in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record); arXiv/DOI unknown — audit flag.
+- Daniel Toupin (2026), *s = Δ: The Riemann CFT*. Its relation to this article is prime sewing in the s = Δ programme. Unpublished GPP preprint (v12 at 2026-12-16 record) — audit flag.
 
 ## Reading path
 [e_corr sewing identity](e-corr-sewing-identity.md) → modules `ECorrFinitePacketNoGo`, `SewingFormSpec`, `LatticeShadowPrimeDelay`, `AlternatingHarmonicLog2`.

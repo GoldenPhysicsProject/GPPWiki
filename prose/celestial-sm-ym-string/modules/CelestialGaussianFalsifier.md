@@ -24,4 +24,4 @@ The subject of this module is Gaussian factor G = exp(Σ(Δᵢ−1)²): entire, 
 The module refutes uniqueness under the three stated hypotheses at trivial weights. It does not refute uniqueness with soft-residue or other extra input. The search terms for this module are Gaussian falsifier, coefficient uniqueness, shadow covariance.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (version cited, year not given in source)), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.
+- Daniel Toupin (Golden Physics Project), *Why String Theory Works (v4/v5 as cited in module headers)*. It is a GPP manuscript cited in StringTheory module headers.

@@ -27,4 +27,4 @@ The subject of this module is the target statement record plus rational arithmet
 Existence and the mass gap form an open Millennium problem carried as True stubs. The quantized level k = 4π/g² is recorded as unverified source input. The theorems are about ratio functions and are not about a physical mass. The search terms for this module are Yang-Mills mass gap, Sugawara, Casimir, Kac-Moody level.
 
 ## Citations
-- Daniel Toupin (Golden Physics Project) (unknown (not given in source)), *Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)*. It is a GPP manuscript cited in MassGap.lean header.
+- Daniel Toupin (Golden Physics Project), *Yang-Mills Theory via Celestial Holography and Kac-Moody Algebras (YM_PAPER35.tex)*. It is a GPP manuscript cited in MassGap.lean header.

@@ -67,12 +67,14 @@ class FixtureGeneration(unittest.TestCase):
                 self.assertEqual(
                     entry["provenance_label"], "definition-construction")
             elif not entry["citations"]:
-                # Proved with no prose-supplied label: unknown, in words.
+                # Proved with no prose-supplied label: the note states
+                # the entry's place in GPPVerify positively (canon
+                # 2026-12-21), with no not-claimed litany.
                 self.assertEqual(
                     entry["provenance_label"], "unclassified-audit-pending")
-                self.assertIn("The provenance of this entry is unknown.",
-                              entry["provenance_note"])
-                self.assertIn("unknown", entry["search_text"])
+                self.assertIn("is part of GPPVerify", entry["provenance_note"])
+                self.assertNotIn("no claim", entry["provenance_note"])
+                self.assertNotIn("unknown", entry["provenance_note"])
 
     def test_fixture_prose_citations_aliases_provenance(self):
         fixed = self.by_slug["gpp-verify-shadow-fixed-line-iff"]

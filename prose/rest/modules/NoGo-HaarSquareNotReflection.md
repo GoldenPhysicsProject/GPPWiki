@@ -22,8 +22,6 @@ Positive type and reflection positivity are different conditions, and only the s
 
 ## Main results (exact names, quoted statements)
 
-Hypotheses are those named in each quoted statement; a result with a hypothesis binder is conditional on it. Stub entries are labelled and are not proved results.
-
 - `GppNoGo.HaarSquareNotReflection.autocorr_posType` (proved): `theorem autocorr_posType (S : Finset ℤ) (u : ℤ → ℝ) (hu : ∀ k ∉ S, u k = 0) {N : ℕ} (p : Fin N → ℤ) (v : Fin N → ℝ) : 0 ≤ ∑ i, ∑ j, v i * v j * autocorr S u (p i - p j)`
 - `GppNoGo.HaarSquareNotReflection.u_support` (proved): `theorem u_support (c : ℝ) : ∀ k ∉ ({0, 1} : Finset ℤ), u c k = 0`
 - `GppNoGo.HaarSquareNotReflection.C_zero` (proved): `theorem C_zero (c : ℝ) : C c 0 = 1 + c ^ 2`
